@@ -1411,5 +1411,14 @@
     "related_thread": null,
     "related_source": null,
     "related_evidence": null
+  },
+  {
+    "note_id": "NOTE-0158",
+    "timestamp": "2026-12-01T00:00:00Z",
+    "activity_type": "Decision",
+    "text": "Automated DFAPTA Pass 2 sub-pass. Git state at session start: HEAD detached from refs/heads/main at a stale local commit, 10 commits behind origin/main (Factualism-audit automation commits SR-621 through SR-624 and unrelated DFAPTI-NSW-AIS source-archive additions, none touching this case). `git checkout main && git merge --ff-only origin/main` brought local main current with a clean working tree throughout, nothing at risk. RUN-0218 (the DFAPTI-BB-FF-2026-00001 sibling's own 2026-12-01 pass) is the highest run_id anywhere in the repository, so this pass continues that shared sequence as RUN-0219.\n\nRead source_register.json in full (96 entries, unchanged since 2026-08-25) and DEC-0106 through DEC-0115/NOTE-0149 through NOTE-0157/RUN-0199 through RUN-0218 in full before treating anything as new, per DEC-0009/DEC-0010's standing correction. Independently recomputed, from scratch against the live files: 848 evidence items (unchanged); 103 paths/46 cross-path observations both contiguous; 740/848 anchors (87.3%) unchanged; 347 determinations; the same 108-item unanchored set (first EV-0033, last EV-0845) ten prior sub-passes have already re-verified unchanged. Both case-facing HTML files confirmed to still state 103 paths/740 of 848/87.3% verbatim.\n\nThis pass's own distinct contribution: a full schema/data-integrity audit of dfapta/analysis.json's own internal consistency - a lens not among those DEC-0113/DEC-0114 already ran. Checked, for all 103 paths: every anchors[] entry matches the EV-#### pattern and exists in evidence_register.json (zero invalid or dangling entries); no path's anchors[] array contains an internal duplicate; every determinations[] sub-identifier is correctly prefixed with its own path's id with no cross-path mismatch or collision across the full 347-entry set; every path has a non-empty analysis, determinations, boundary and anchors field. Independently recomputed counts.analytical_determinations (347), counts.cross_path_observations (46) and counts.disclosure_requests (12) directly from the live arrays and confirmed all three match the stated counts object exactly. Zero defects found, across the full set rather than a sample. node scripts/validate.js run before this pass's own log entries: the same 7 pre-existing, case-scoped validation errors recorded since DEC-0078 (870 repository-wide), unchanged. See DEC-0116/RUN-0219 for the full record.",
+    "related_thread": null,
+    "related_source": null,
+    "related_evidence": null
   }
 ]
