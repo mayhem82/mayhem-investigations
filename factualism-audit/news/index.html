@@ -5,7 +5,7 @@
 <title>Factualism News | MAYHEM</title>
 <meta name="description" content="Australian Factualism Doctrine bulletins and verified Macleay community news, with sources.">
 <meta name="theme-color" content="#100647">
-<link rel="manifest" href="./manifest.webmanifest">
+<link rel="manifest" href="./manifest.webmanifest?v=radio-install-2">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/news-bush-192.png">
 <link rel="stylesheet" href="news.css">
 <script src="news.js" defer></script>
@@ -18,6 +18,11 @@
 <h1>Factualism News</h1>
 <p class="lede">Confirmed Australian news and community reporting from the Macleay.</p>
 <details><summary>Install on Android</summary><p>In Chrome, tap the three-dot menu, then <strong>Add to Home screen</strong> or <strong>Install app</strong>. The icon opens the latest edition. Audio still needs an internet connection.</p></details>
+<section id="share-station" aria-label="Share Factualism News">
+<div><button id="share-radio" type="button" hidden>Share station</button> <button id="copy-radio" type="button" hidden>Copy link</button></div>
+<p>Station link: <a id="station-url" style="overflow-wrap:anywhere;user-select:text" href="https://mayhem82.github.io/mayhem-investigations/factualism-audit/news/">https://mayhem82.github.io/mayhem-investigations/factualism-audit/news/</a></p>
+<p id="share-radio-status" role="status" aria-live="polite"></p>
+</section>
 <nav aria-label="Sections"><a href="#latest">Latest edition</a><a href="#local">Around the Macleay</a><a href="#schedule">Radio guide</a><a href="#music">Music</a><a href="#editions">Edition archive</a><a href="../">Full audit archive</a></nav>
 </div></header>
 <main id="main" class="wrap">
@@ -56,4 +61,32 @@
 <section id="editions" aria-labelledby="editions-heading"><h2 id="editions-heading">Edition archive</h2><ul id="edition-list"></ul><p>Past audit reports and evidence stay in the <a href="../">full audit archive</a>.</p></section>
 <footer><p id="radio-status">Continuous live radio is not connected. Recorded editions can be played here once published.</p><p>Corrections are dated and linked to the earlier edition. Primary source links remain visible in each story.</p></footer>
 </main>
+<script>
+'use strict';
+function wireShare(doc,nav,win){
+  const link=doc.getElementById('station-url'),share=doc.getElementById('share-radio'),copy=doc.getElementById('copy-radio'),status=doc.getElementById('share-radio-status');
+  if(!link||!share||!copy||!status)return;
+  const url=link.href;
+  async function copyURL(){
+    try{
+      if(!nav.clipboard?.writeText)throw Error('Clipboard unavailable');
+      await nav.clipboard.writeText(url);status.textContent='Link copied.';
+    }catch{
+      try{const range=doc.createRange();range.selectNodeContents(link);const selection=win.getSelection();selection.removeAllRanges();selection.addRange(range);}catch{}
+      status.textContent='Touch and hold the station link to copy it.';
+    }
+  }
+  copy.hidden=false;copy.addEventListener('click',copyURL);
+  share.hidden=false;share.addEventListener('click',async()=>{
+    if(typeof nav.share==='function'){
+      try{await nav.share({title:'Factualism News',url});return;}
+      catch(error){if(error?.name==='AbortError')return;}
+    }
+    await copyURL();
+  });
+}
+if(typeof module!=='undefined')module.exports={wireShare};
+if(typeof document!=='undefined')wireShare(document,navigator,window);
+
+</script>
 </body></html>
