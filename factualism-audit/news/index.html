@@ -8,6 +8,56 @@
 <link rel="manifest" href="./manifest.webmanifest?v=radio-install-2">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/news-bush-192.png">
 <link rel="stylesheet" href="news.css">
+<script>
+'use strict';
+function radioInstall(win,nav,doc){
+  let pending=null,booted=false;
+  const ui=()=>({button:doc.getElementById('install-radio'),help:doc.getElementById('install-radio-help'),status:doc.getElementById('install-radio-status')});
+  function reveal(message){
+    const {help,status}=ui();
+    if(help)help.open=true;
+    if(status)status.textContent=message;
+  }
+  function standalone(){return Boolean(win.matchMedia?.('(display-mode: standalone)').matches);}
+  win.addEventListener('beforeinstallprompt',event=>{event.preventDefault();pending=event;});
+  win.addEventListener('appinstalled',()=>{
+    pending=null;
+    const {status}=ui();
+    if(status)status.textContent='Install request accepted. Look for Factualism News in your Android apps.';
+  });
+  function boot(){
+    if(booted)return;
+    booted=true;
+    const {button,status}=ui();
+    if(!button)return;
+    if(standalone()){if(status)status.textContent='Factualism News is already open as an installed app.';return;}
+    button.hidden=false;
+    button.addEventListener('click',async()=>{
+      button.disabled=true;
+      if(status)status.textContent='';
+      try{
+        if(pending){
+          const request=pending;
+          pending=null;
+          const result=await request.prompt();
+          const choice=(result?.outcome ? result : await request.userChoice)?.outcome;
+          if(choice==='accepted'){if(status)status.textContent='Install request accepted. Check your Android apps for Factualism News.';}
+          else if(choice==='dismissed')reveal('Install was cancelled. You can still create a home-screen shortcut.');
+          else reveal('Chrome did not confirm the request. Try creating a home-screen shortcut.');
+        }else if(typeof nav.install==='function'){
+          await nav.install();
+          if(status)status.textContent='Check your Android apps for Factualism News.';
+        }else reveal('Chrome hasn’t made an install prompt available here. Use the shortcut steps below.');
+      }catch(error){
+        reveal(error?.name==='AbortError'?'Install was cancelled. You can still create a home-screen shortcut.':'Chrome could not start the install. Try the home-screen shortcut below.');
+      }finally{button.disabled=false;}
+    });
+  }
+  if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+}
+if(typeof module!=='undefined')module.exports=radioInstall;
+if(typeof window!=='undefined')radioInstall(window,navigator,document);
+</script>
 <script src="news.js" defer></script>
 <script src="queue-music.js" defer></script>
 </head>
@@ -17,7 +67,9 @@
 <p class="eyebrow">MAYHEM · AUSTRALIAN FACTUALISM DOCTRINE</p>
 <h1>Factualism News</h1>
 <p class="lede">Confirmed Australian news and community reporting from the Macleay.</p>
-<details><summary>Install on Android</summary><p>Open this page in Chrome. Tap the three-dot menu, then <strong>Install and create shortcut</strong>. Choose <strong>Install</strong> for the standalone app, or <strong>Create shortcut</strong> and tap <strong>Add</strong> for a home-screen link that opens in Chrome. A shortcut does not appear in Android Settings → Apps. Audio still needs an internet connection.</p></details>
+<p><button type="button" id="install-radio" style="font:inherit;min-height:44px;padding:0.45rem 0.8rem;cursor:pointer" hidden>Install on Android</button></p>
+<p id="install-radio-status" role="status" aria-live="polite"></p>
+<details id="install-radio-help"><summary>Android install and shortcut help</summary><p>Open this page in Chrome. Tap the three-dot menu, then <strong>Install and create shortcut</strong>. Choose <strong>Install</strong> for the standalone app, or <strong>Create shortcut</strong> and tap <strong>Add</strong> for a home-screen link that opens in Chrome. A shortcut does not appear in Android Settings → Apps. Audio still needs an internet connection.</p></details>
 <section id="share-station" aria-label="Share Factualism News">
 <div><button id="share-radio" type="button" hidden>Share station</button> <button id="copy-radio" type="button" hidden>Copy link</button></div>
 <p>Station link: <a id="station-url" style="overflow-wrap:anywhere;user-select:text" href="https://mayhem82.github.io/mayhem-investigations/factualism-audit/news/">https://mayhem82.github.io/mayhem-investigations/factualism-audit/news/</a></p>
