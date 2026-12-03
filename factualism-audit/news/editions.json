@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "editions": [
+    {
+      "id": "2026-12-04-pilot",
+      "label": "Pilot bulletin",
+      "publishedDate": "2026-12-04",
+      "voice": "Old Trucker Girl",
+      "durationSeconds": 70.4,
+      "audio": "audio/2026-12-04-pilot.mp3",
+      "intro": "This is Factualism News. Here are two confirmed findings from the Australian Factualism Doctrine audit.",
+      "outro": "That’s Factualism News.",
+      "stories": [
+        {
+          "audit": "SR-660",
+          "candidate": "A01",
+          "title": "Auditor-General finds delays in child support objections",
+          "text": "Australia’s Auditor-General has found Services Australia’s use of its powers to recover child support debt was partly effective. In the 2024 to 2025 financial year, fewer than three in ten finalised domestic objections were decided within the sixty-day statutory timeframe. That’s down from nearly eight in ten three years earlier. Services Australia accepted all four recommendations. That acceptance does not establish that the delays have improved.",
+          "sources": [
+            "https://www.anao.gov.au/work/performance-audit/child-support-debt-recovery-enforcement-powers"
+          ]
+        },
+        {
+          "audit": "SR-675",
+          "candidate": "A03",
+          "title": "Commonwealth gathers aged care backup-power information",
+          "text": "The federal health department is gathering information about backup power at residential aged care homes in Tasmania. It says the information is for emergency planning and keeping services running during prolonged outages. The collection itself does not tell us which homes could keep operating through a blackout.",
+          "sources": [
+            "https://consultations.health.gov.au/service-delivery-division/backup-power-arrangements/"
+          ]
+        }
+      ],
+      "audioSha256": "23a3d595b7e75f460a7e6d1e8ffd381271d878f456aa3d7cbfb97e163d804aff",
+      "transcriptSha256": "a851a68837e57e2715a6ede0593f1259871aa5c6c21a81f42696c324595282ae"
+    }
+  ]
+}

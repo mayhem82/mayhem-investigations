@@ -1,0 +1,71 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const test=require('node:test');
+const news=path.resolve(__dirname,'../factualism-audit/news');
+const archive=path.dirname(news);
+const get=(filename)=>JSON.parse(fs.readFileSync(filename,'utf8'));
+function admittedBlock(report,candidate){
+  const lines=report.split(/\r?\n/);
+  const start=lines.findIndex(line=>/^##\s+.*(?:accepted candidate|accepted evidence)/i.test(line));
+  if(start<0)return '';
+  let index=-1;
+  for(let i=start+1;i<lines.length&&!/^##\s/.test(lines[i]);i++){
+    if(new RegExp('^###\\s+'+candidate+'(?:\\s|[.:])').test(lines[i])){index=i;break;}
+  }
+  if(index<0)return '';
+  let end=index+1;
+  while(end<lines.length&&!/^#{2,3}\s/.test(lines[end]))end++;
+  const block=lines.slice(index,end).join('\n');
+  return /\bACCEPTED\b/.test(block.split('\n').slice(0,4).join('\n'))?block:'';
+}
+test('an accepted heading outside the accepted section cannot pass',()=>{
+  assert.equal(admittedBlock('## Rejected candidates\n### A01 — ACCEPTED\nhttps://example.com','A01'),'');
+  assert.equal(admittedBlock('## Analysis — Accepted candidates\n### A01 — REJECTED\nhttps://example.com','A01'),'');
+  assert.equal(admittedBlock('## Analysis — accepted candidate\n### A01 — Test\nACCEPTED — original source','A01').includes('original source'),true);
+});
+test('only confirmed candidates with source links and matching audio enter news',()=>{
+  const {schema,editions}=get(path.join(news,'editions.json'));
+  const {records}=get(path.join(archive,'register.json'));
+  assert.equal(schema,1);
+  assert.ok(Array.isArray(editions));
+  const ids=new Set();
+  for(const e of editions){
+    assert.match(e.id,/^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/);
+    assert.ok(!ids.has(e.id),'duplicate edition');
+    ids.add(e.id);
+    assert.equal(e.id.slice(0,10),e.publishedDate);
+    assert.equal(e.voice,'Old Trucker Girl');
+    assert.equal(e.audio,'audio/'+e.id+'.mp3');
+    assert.ok(Number.isFinite(e.durationSeconds)&&e.durationSeconds>0);
+    assert.ok(e.stories.length,'an empty bulletin must not publish');
+    const audio=fs.readFileSync(path.join(news,e.audio));
+    assert.ok(audio.length>1000,'missing audio data');
+    assert.equal(crypto.createHash('sha256').update(audio).digest('hex'),e.audioSha256);
+    const script=[e.intro,...e.stories.map(s=>s.text),e.outro].join('\n\n');
+    assert.equal(crypto.createHash('sha256').update(script).digest('hex'),e.transcriptSha256);
+    const storyKeys=new Set();
+    for(const story of e.stories){
+      assert.match(story.audit,/^SR-\d+$/);
+      assert.match(story.candidate,/^A\d+$/);
+      const key=story.audit+' '+story.candidate;
+      assert.ok(!storyKeys.has(key),'duplicate story within edition');storyKeys.add(key);
+      const record=records.find(r=>r.id===story.audit);
+      assert.equal(record?.status,'full',story.audit+' must have an original full report');
+      assert.equal(record.path,'reports/'+story.audit+'.md');
+      assert.ok(story.title.trim()&&story.text.trim());
+      const block=admittedBlock(fs.readFileSync(path.join(archive,record.path),'utf8'),story.candidate);
+      assert.ok(block,key+' needs an explicit accepted disposition in the accepted section');
+      assert.ok(story.sources.length>0,key+' needs primary source URLs');
+      for(const source of story.sources){
+        assert.match(source,/^https:\/\/[^\s]+$/);
+        assert.ok(block.includes(source),source+' must be cited by '+key);
+      }
+    }
+  }
+  for(const [i,e] of editions.entries())for(const target of e.corrects??[]){
+    assert.ok(editions.slice(i+1).some(older=>older.id===target),'a correction must point backwards to a previous edition');
+  }
+});
