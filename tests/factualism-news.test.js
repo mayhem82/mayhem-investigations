@@ -92,3 +92,18 @@ test('community notices have separate dated, attributed sources',()=>{
     for(const u of item.sources)assert.match(u,/^https:\/\/[^\s]+$/);
   }
 });
+
+test('the community recording matches its dated script and ordered source ledger',()=>{
+  const {items,programme}=get(path.join(news,'community.json'));
+  if(!programme)return;
+  const expectedPath='audio/'+programme.date+'-around-the-macleay.mp3';
+  assert.equal(programme.audio,expectedPath);
+  assert.equal(programme.voice,'Old Trucker Girl');
+  assert.ok(Number.isFinite(programme.durationSeconds)&&programme.durationSeconds>0);
+  assert.ok(programme.itemIds.length>0);
+  assert.equal(programme.itemIds.length,new Set(programme.itemIds).size);
+  const spoken=programme.itemIds.map(id=>{const item=items.find(x=>x.id===id);assert.ok(item,id);return item.text;});
+  const script=[programme.intro,...spoken,programme.outro].join('\n\n');
+  assert.equal(crypto.createHash('sha256').update(script).digest('hex'),programme.transcriptSha256);
+  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,programme.audio))).digest('hex'),programme.audioSha256);
+});

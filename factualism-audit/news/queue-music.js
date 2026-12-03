@@ -1,18 +1,30 @@
 'use strict';
-function wireAfterBulletin(bulletin,song,notice,fallback){
+function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,localFallback){
   if(!bulletin||!song||!notice||!fallback)return;
-  function clearNotice(){notice.textContent='';fallback.hidden=true;}
-  bulletin.addEventListener('play',()=>{song.pause();clearNotice();});
-  song.addEventListener('play',()=>{bulletin.pause();clearNotice();});
+  let nextDate='';
+  function clear(n,f){if(n)n.textContent='';if(f)f.hidden=true;}
+  function start(media,n,f,msg){
+    media.currentTime=0;
+    const blocked=()=>{if(n)n.textContent=msg;if(f)f.hidden=false;};
+    try{const p=media.play();if(p&&typeof p.catch==='function')p.catch(blocked);}
+    catch{blocked();}
+  }
+  bulletin.addEventListener('play',()=>{nextDate='';song.pause();local?.pause();clear(notice,fallback);clear(localNotice,localFallback);});
+  song.addEventListener('play',()=>{bulletin.pause();local?.pause();clear(notice,fallback);clear(localNotice,localFallback);});
+  local?.addEventListener('play',()=>{bulletin.pause();song.pause();clear(localNotice,localFallback);});
   bulletin.addEventListener('ended',()=>{
     if(!bulletin.getAttribute('src')||bulletin.closest('[hidden]'))return;
-    song.currentTime=0;
-    const showFallback=()=>{notice.textContent='The bulletin has ended. Tap to play Read the Fine Print.';fallback.hidden=false;};
-    try{const promise=song.play();if(promise&&typeof promise.catch==='function')promise.catch(showFallback);}
-    catch{showFallback();}
+    nextDate=bulletin.dataset.editionDate??'';
+    start(song,notice,fallback,'The bulletin has ended. Tap to play Read the Fine Print.');
+  });
+  song.addEventListener('ended',()=>{
+    if(!nextDate||!local?.getAttribute('src')||local.closest('[hidden]')||local.dataset.programmeDate!==nextDate)return;
+    nextDate='';
+    start(local,localNotice,localFallback,'The song has ended. Tap to play Around the Macleay.');
   });
 }
 if(typeof module!=='undefined')module.exports={wireAfterBulletin};
 if(typeof document!=='undefined'){
-  wireAfterBulletin(document.getElementById('audio'),document.getElementById('closing-song'),document.getElementById('music-after-note'),document.getElementById('music-after-link'));
+  const get=id=>document.getElementById(id);
+  wireAfterBulletin(get('audio'),get('closing-song'),get('music-after-note'),get('music-after-link'),get('community-audio'),get('community-after-note'),get('community-after-link'));
 }

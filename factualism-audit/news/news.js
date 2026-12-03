@@ -5,7 +5,7 @@ const el=(tag,value='',cls)=>{const node=document.createElement(tag);node.textCo
 const anchor=(url,label=url)=>{const a=el('a',label);a.href=url;return a;};
 const date=(iso)=>new Intl.DateTimeFormat('en-AU',{dateStyle:'long',timeZone:'Australia/Sydney'}).format(new Date(iso+'T12:00:00Z'));
 async function json(path){const res=await fetch(path,{cache:'no-cache'});if(!res.ok)throw Error(path);return res.json();}
-function setSpeed(){const n=Number(speed.value);if(![.75,.9,1,1.1,1.25,1.5].includes(n))return;audio.defaultPlaybackRate=n;audio.playbackRate=n;audio.preservesPitch=true;}
+function setSpeed(){const n=Number(speed.value);if(![.75,.9,1,1.1,1.25,1.5].includes(n))return;audio.defaultPlaybackRate=n;audio.playbackRate=n;audio.preservesPitch=true;const local=get("community-audio");if(local){local.defaultPlaybackRate=n;local.playbackRate=n;local.preservesPitch=true;}}
 try{const saved=localStorage.getItem('factualism-news-speed');if([...speed.options].some(o=>o.value===saved))speed.value=saved;}catch{}
 speed.addEventListener('change',()=>{setSpeed();try{localStorage.setItem('factualism-news-speed',speed.value);}catch{}});
 audio.addEventListener('loadedmetadata',setSpeed);
@@ -21,6 +21,7 @@ function story(s){const article=el('article');article.append(el('p',[s.area,s.au
 function selectEdition(e,editions){
   const announcedCorrection=editions.find(other=>(other.corrects??[]).includes(e.id));
   audio.pause();
+  audio.dataset.editionDate=e.publishedDate;
   const hasAudio=typeof e.audio==='string'&&!announcedCorrection;
   get('player').hidden=!hasAudio;
   if(hasAudio){audio.src=e.audio;get('download').href=e.audio;setSpeed();}
@@ -48,7 +49,19 @@ function selectEdition(e,editions){
   window.addEventListener('hashchange',open);open();
 })().catch(()=>{status.textContent='The edition could not load. The full audit archive is still available.';});
 (async()=>{
-  const {items}=await json('community.json');
-  for(const item of items){const article=el('article');article.append(el('p',[date(item.date),item.category,item.publisher].join(' · '),'meta'),el('h3',item.title),el('p',item.text),sources(item.sources));get('community-list').append(article);}
-  if(!items.length)get('community-list').append(el('p','No verified community notice available.'));
+  const {items,programme}=await json('community.json');
+  const list=get('community-list');
+  function card(item){const article=el('article');article.append(el('p',[date(item.date),item.category,item.publisher].join(' · '),'meta'),el('h3',item.title),el('p',item.text),sources(item.sources));return article;}
+  const recorded=new Set(programme?.itemIds??[]);
+  if(programme&&programme.audio){
+    const local=get('community-audio');local.src=programme.audio;local.dataset.programmeDate=programme.date;setSpeed();local.addEventListener('loadedmetadata',setSpeed);
+    get('community-player-date').textContent=date(programme.date)+' · Read by Old Trucker Girl';get('community-player').hidden=false;
+    get('community-download').href=programme.audio;get('community-intro').textContent=programme.intro;
+    for(const id of programme.itemIds){const item=items.find(x=>x.id===id);if(item)list.append(card(item));}
+    get('community-outro').textContent=programme.outro;
+  }
+  const extra=items.filter(i=>!recorded.has(i.id));
+  if(extra.length&&recorded.size)list.append(el('h3','Additional community notices'));
+  for(const item of extra)list.append(card(item));
+  if(!items.length)list.append(el('p','No verified community notice available.'));
 })().catch(()=>{get('community-list').append(el('p','Community notices could not load.'));});

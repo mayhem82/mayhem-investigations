@@ -3,16 +3,20 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const {wireAfterBulletin}=require('../factualism-audit/news/queue-music');
 function media(){
-  return {events:{},source:'clip.mp3',currentTime:25,played:0,paused:0,hidden:false,addEventListener(k,fn){this.events[k]=fn;},getAttribute(){return this.source;},closest(){return this.hidden?{}:null;},play(){this.played++;return Promise.resolve();},pause(){this.paused++;}};
+  return {events:{},dataset:{editionDate:'2026-12-04',programmeDate:'2026-12-04'},source:'clip.mp3',currentTime:25,played:0,paused:0,hidden:false,addEventListener(k,fn){this.events[k]=fn;},getAttribute(){return this.source;},closest(){return this.hidden?{}:null;},play(){this.played++;return Promise.resolve();},pause(){this.paused++;}};
 }
-test('closing song starts only on the end of a playable bulletin',()=>{
-  const b=media(),s=media(),n={textContent:''},a={hidden:true};
-  wireAfterBulletin(b,s,n,a);assert.equal(s.played,0);
+test('dated programme plays bulletin, then song, then local audio',()=>{
+  const b=media(),s=media(),l=media(),n={textContent:''},a={hidden:true};
+  wireAfterBulletin(b,s,n,a,l,n,a);assert.equal(s.played,0);
+  s.events.ended();assert.equal(l.played,0,'direct song playback does not start a programme');
   b.events.play();assert.equal(s.paused,1);assert.equal(s.played,0);
   b.source='';b.events.ended();assert.equal(s.played,0);
   b.source='available.mp3';b.hidden=true;b.events.ended();assert.equal(s.played,0);
   b.hidden=false;b.events.ended();assert.equal(s.played,1);assert.equal(s.currentTime,0);
   s.events.play();assert.equal(b.paused,1);assert.equal(a.hidden,true);
+  l.dataset.programmeDate='2026-12-05';s.events.ended();assert.equal(l.played,0);
+  l.dataset.programmeDate='2026-12-04';s.events.ended();assert.equal(l.played,1);
+  s.events.ended();assert.equal(l.played,1);
 });
 test('manual song link appears if automatic playback is blocked',async()=>{
   const b=media(),s=media(),n={textContent:''},a={hidden:true};

@@ -6,7 +6,7 @@
       "label": "Friday news edition",
       "publishedDate": "2026-12-04",
       "voice": "Old Trucker Girl",
-      "format": "text",
+      "format": "audio",
       "intro": "This is Factualism News for Friday, 4 December. Today: Toose Road’s bridge tender, a second term at the competition regulator, a change to national energy reporting, and what the federal health department is checking about aged care backup power. Then, from the audit archive, the Auditor-General’s findings on child support objection delays.",
       "stories": [
         {
@@ -62,7 +62,11 @@
           "text": "From the audit archive, the Auditor-General’s report published on 3 December found that Services Australia’s use of its child support debt recovery powers was partly effective. Of the domestic objections finalised in the 2024 to 2025 financial year, 29.9 per cent were completed within the 60-day statutory timeframe. The comparable figure three years earlier was 79.1 per cent. Those figures cover finalised domestic objections, not every objection lodged. Services Australia accepted all four recommendations. The audit did not verify that waiting times had since improved."
         }
       ],
-      "outro": "That’s Factualism News."
+      "outro": "That’s Factualism News.",
+      "audio": "audio/2026-12-04-daily.mp3",
+      "durationSeconds": 251.256,
+      "audioSha256": "3c8ebd274e606f341f23c9e8d882f621cc3d4d1815e430bd907846dab46b2494",
+      "transcriptSha256": "3035e546917470b97e5352f70e4ed913289cffa838df44010f50f6328c1f9b8f"
     }
   ]
 }
