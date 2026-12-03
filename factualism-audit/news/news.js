@@ -5,7 +5,7 @@ const el=(tag,value='',cls)=>{const node=document.createElement(tag);node.textCo
 const anchor=(url,label=url)=>{const a=el('a',label);a.href=url;return a;};
 const date=(iso)=>new Intl.DateTimeFormat('en-AU',{dateStyle:'long',timeZone:'Australia/Sydney'}).format(new Date(iso+'T12:00:00Z'));
 async function json(path){const res=await fetch(path,{cache:'no-cache'});if(!res.ok)throw Error(path);return res.json();}
-function setSpeed(){const n=Number(speed.value);if(![.75,.9,1,1.1,1.25,1.5].includes(n))return;audio.defaultPlaybackRate=n;audio.playbackRate=n;audio.preservesPitch=true;const local=get("community-audio");if(local){local.defaultPlaybackRate=n;local.playbackRate=n;local.preservesPitch=true;}}
+function setSpeed(){const n=Number(speed.value);if(![.75,.9,1,1.1,1.25,1.5].includes(n))return;audio.defaultPlaybackRate=n;audio.playbackRate=n;audio.preservesPitch=true;for(const id of ["community-audio","community-stories-audio","local-notices-audio"]){const local=get(id);if(local){local.defaultPlaybackRate=n;local.playbackRate=n;local.preservesPitch=true;}}}
 try{const saved=localStorage.getItem('factualism-news-speed');if([...speed.options].some(o=>o.value===saved))speed.value=saved;}catch{}
 speed.addEventListener('change',()=>{setSpeed();try{localStorage.setItem('factualism-news-speed',speed.value);}catch{}});
 audio.addEventListener('loadedmetadata',setSpeed);
@@ -56,6 +56,13 @@ function selectEdition(e,editions){
   if(programme&&programme.audio){
     const local=get('community-audio');local.src=programme.audio;local.dataset.programmeDate=programme.date;setSpeed();local.addEventListener('loadedmetadata',setSpeed);
     get('community-player-date').textContent=date(programme.date)+' · Read by Old Trucker Girl';get('community-player').hidden=false;
+    const radio=programme.radio;
+    if(radio?.stories?.audio&&radio?.notices?.audio){
+      for(const [id,asset] of [['community-stories-audio',radio.stories],['local-notices-audio',radio.notices]]){
+        const clip=get(id);clip.src=asset.audio;clip.dataset.programmeDate=programme.date;clip.addEventListener('loadedmetadata',setSpeed);
+      }
+      get('radio-parts').hidden=false;setSpeed();
+    }
     get('community-download').href=programme.audio;get('community-intro').textContent=programme.intro;
     for(const id of programme.itemIds){const item=items.find(x=>x.id===id);if(item)list.append(card(item));}
     get('community-outro').textContent=programme.outro;
@@ -65,3 +72,4 @@ function selectEdition(e,editions){
   for(const item of extra)list.append(card(item));
   if(!items.length)list.append(el('p','No verified community notice available.'));
 })().catch(()=>{get('community-list').append(el('p','Community notices could not load.'));});
+

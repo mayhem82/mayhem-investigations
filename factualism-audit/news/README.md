@@ -9,3 +9,7 @@ Each audit story needs an explicitly accepted candidate from a full report, the 
 The programme guide is a proposed live schedule, not a running broadcast. Live delivery needs a separately configured stream host and permitted audio assets. Keep music distinct from news, and verify the correct source and permission before adding it.
 
 Run `node --test tests/factualism-news.test.js`. The existing Pages deploy uses that test suite. List only genuine published editions in the production menu.
+
+## Radio running order
+
+10 am NSW: full bulletin, Read the Fine Print, community good news, Wielded Derangement, Upper Macleay events, Police, then SES. The two replays remain proposed. Preserve the original recording and transcript. Optional programme.radio lists the dated stories clip, interlude and notices clip with audio URL, duration and SHA-256. Split only at a verified boundary, without re-generating the voice. With no prepared split for a later edition, the uncut local recording still plays after the first song.

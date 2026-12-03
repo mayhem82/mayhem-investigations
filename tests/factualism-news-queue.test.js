@@ -25,3 +25,34 @@ test('manual song link appears if automatic playback is blocked',async()=>{
   await Promise.resolve();
   assert.match(n.textContent,/Read the Fine Print/);assert.equal(a.hidden,false);
 });
+test('same-date local programme queues stories, interlude and notices, preserving standalone song',()=>{
+  const b=media(),s=media(),l=media(),stories=media(),interlude=media(),notices=media();
+  const n={textContent:''},a={hidden:true};
+  wireAfterBulletin(b,s,n,a,l,n,a,{stories,interlude,notices});
+  interlude.events.ended();assert.equal(notices.played,0);
+  b.events.ended();s.events.play();s.events.ended();stories.events.play();stories.events.ended();
+  assert.equal(stories.played,1);assert.equal(l.played,0);assert.equal(interlude.played,1);
+  interlude.events.play();interlude.events.ended();interlude.events.ended();assert.equal(notices.played,1);
+});
+test('interlude does not queue a different date and provides a manual link when blocked',async()=>{
+  const b=media(),s=media(),l=media(),stories=media(),interlude=media(),notices=media();
+  const n={textContent:''},a={hidden:true};
+  interlude.play=()=>Promise.reject(Error('Blocked'));
+  wireAfterBulletin(b,s,n,a,l,n,a,{stories,interlude,notices,interludeNote:n,interludeLink:a});
+  stories.events.ended();await Promise.resolve();
+  assert.equal(a.hidden,false);assert.match(n.textContent,/Wielded Derangement/);
+  notices.dataset.programmeDate='2026-12-05';interlude.events.ended();assert.equal(notices.played,0);
+});
+test('radio clips match the programme manifest and preserve the narrated source',()=>{
+  const fs=require('node:fs'), crypto=require('node:crypto'), path=require('node:path');
+  const root=path.resolve(__dirname,'../factualism-audit/news');
+  const {programme}=JSON.parse(fs.readFileSync(path.join(root,'community.json'),'utf8'));
+  if(!programme?.radio)return;
+  const {stories,interlude,notices,splitAtSeconds}=programme.radio;
+  assert.ok(splitAtSeconds>0&&splitAtSeconds<programme.durationSeconds);
+  assert.ok(Math.abs(stories.durationSeconds+notices.durationSeconds-programme.durationSeconds)<0.25);
+  for(const {audio,sha256} of [stories,interlude,notices]){
+    assert.match(audio,/^(?:audio|music)\/[a-z\d-]+\.mp3$/);
+    assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,audio))).digest('hex'),sha256);
+  }
+});

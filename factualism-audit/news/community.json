@@ -85,6 +85,24 @@
       "bellbrook-hotel-dec26",
       "macleay-police-dec3",
       "macleay-ses-warning-links"
-    ]
+    ],
+    "radio": {
+      "stories": {
+        "audio": "audio/2026-12-04-community-stories.mp3",
+        "durationSeconds": 48.48,
+        "sha256": "e96161ad346ca3e0d30be6b5e4f1af08a513f201afcc729718195193fd506557"
+      },
+      "interlude": {
+        "audio": "music/wielded-derangement.mp3",
+        "durationSeconds": 269.388,
+        "sha256": "925b49e39389640fc8f58dc6b4f7d165118efe768d6952d4c806292482fdc98d"
+      },
+      "notices": {
+        "audio": "audio/2026-12-04-local-notices.mp3",
+        "durationSeconds": 87.672,
+        "sha256": "22f4f572f98a151b4594adc98db9a7beffb3b3f1e5d7cb4bb9ca83216e3dd37b"
+      },
+      "splitAtSeconds": 48.42
+    }
   }
 }
