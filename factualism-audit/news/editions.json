@@ -2,36 +2,67 @@
   "schema": 1,
   "editions": [
     {
-      "id": "2026-12-04-pilot",
-      "label": "Pilot bulletin",
+      "id": "2026-12-04-daily",
+      "label": "Friday news edition",
       "publishedDate": "2026-12-04",
       "voice": "Old Trucker Girl",
-      "durationSeconds": 70.4,
-      "audio": "audio/2026-12-04-pilot.mp3",
-      "intro": "This is Factualism News. Here are two confirmed findings from the Australian Factualism Doctrine audit.",
-      "outro": "That’s Factualism News.",
+      "format": "text",
+      "intro": "This is Factualism News for Friday, 4 December. Today: Toose Road’s bridge tender, a second term at the competition regulator, a change to national energy reporting, and what the federal health department is checking about aged care backup power. Then, from the audit archive, the Auditor-General’s findings on child support objection delays.",
       "stories": [
         {
-          "audit": "SR-660",
+          "audit": "SR-675",
           "candidate": "A01",
-          "title": "Auditor-General finds delays in child support objections",
-          "text": "Australia’s Auditor-General has found Services Australia’s use of its powers to recover child support debt was partly effective. In the 2024 to 2025 financial year, fewer than three in ten finalised domestic objections were decided within the sixty-day statutory timeframe. That’s down from nearly eight in ten three years earlier. Services Australia accepted all four recommendations. That acceptance does not establish that the delays have improved.",
+          "area": "Upper Macleay",
+          "title": "Toose Road: tendering is not a contract award",
           "sources": [
-            "https://www.anao.gov.au/work/performance-audit/child-support-debt-recovery-enforcement-powers"
-          ]
+            "https://www.kempsey.nsw.gov.au/Your-Valley/Ongoing-works-in-the-shire/Toose-Road-landslip-updates/Toose-Road-landslip-update-bridge-project-moves-to-tender-stage",
+            "https://www.kempsey.nsw.gov.au/Your-Valley/Ongoing-works-in-the-shire/Major-projects/Current-works/Toose-Road-landslip"
+          ],
+          "text": "We start in the Upper Macleay. Kempsey Shire Council’s Toose Road update describes a tender for the design and construction of the first stage of the access project. The published concept is a 135-metre, single-lane bridge with approaches. Council listed the invitation as opening on 2 September and closing on 19 October. Those dates tell residents when companies could bid. They do not identify who will build it, when work will start or what the final contract will cost. Council’s project page puts about 21 million dollars in government funding against the broader access solution. That is not a confirmed price for the bridge alone."
+        },
+        {
+          "audit": "SR-676",
+          "candidate": "A02",
+          "area": "Australia",
+          "title": "Competition regulator confirms a second term for its chair",
+          "sources": [
+            "https://www.accc.gov.au/media-release/gina-cass-gottlieb-reappointed-accc-chair-for-further-five-years"
+          ],
+          "text": "Australia’s competition and consumer regulator says Gina Cass-Gottlieb has been reappointed as chair for another five years. Her second term is due to start on 21 March 2027 and run to 20 March 2032. She identified supermarkets, telecommunications and digital services as priorities. The appointment sets out who will lead the regulator and for how long. It does not announce a new enforcement action or guarantee an outcome for consumers in any of those sectors."
+        },
+        {
+          "audit": "SR-672",
+          "candidate": "A02",
+          "area": "Australia",
+          "title": "Energy regulator moves from one annual report to updates through the year",
+          "sources": [
+            "https://www.aer.gov.au/news/articles/communications/new-way-access-aers-state-energy-market-reporting",
+            "https://www.aer.gov.au/publications/state-energy-market"
+          ],
+          "text": "The Australian Energy Regulator has changed how it publishes its State of the Energy Market reporting. From 2026 it is replacing the single annual report with updates through the year. The new hub separates wholesale electricity and gas, networks and pipelines, and retail markets. If you are comparing one year with another, check each report’s date and the period its figures cover. The change is in how the regulator publishes its information; it is not a new finding about what households are paying."
         },
         {
           "audit": "SR-675",
           "candidate": "A03",
-          "title": "Commonwealth gathers aged care backup-power information",
-          "text": "The federal health department is gathering information about backup power at residential aged care homes in Tasmania. It says the information is for emergency planning and keeping services running during prolonged outages. The collection itself does not tell us which homes could keep operating through a blackout.",
+          "area": "Tasmania",
+          "title": "Health department asks aged care homes about backup power",
           "sources": [
             "https://consultations.health.gov.au/service-delivery-division/backup-power-arrangements/"
-          ]
+          ],
+          "text": "The federal health department is collecting information about backup power at residential aged care homes in Tasmania. It says the information will be used to help coordinate an emergency response and understand how facilities are prepared for extended power outages. The survey confirms the department is asking facilities what they have in place. It does not show which homes were tested, how long their equipment can run or what facilities could keep operating through an outage."
+        },
+        {
+          "audit": "SR-660",
+          "candidate": "A01",
+          "area": "Australia",
+          "title": "From the audit archive: delays in child support objections",
+          "sources": [
+            "https://www.anao.gov.au/work/performance-audit/child-support-debt-recovery-enforcement-powers"
+          ],
+          "text": "From the audit archive, the Auditor-General’s report published on 3 December found that Services Australia’s use of its child support debt recovery powers was partly effective. Of the domestic objections finalised in the 2024 to 2025 financial year, 29.9 per cent were completed within the 60-day statutory timeframe. The comparable figure three years earlier was 79.1 per cent. Those figures cover finalised domestic objections, not every objection lodged. Services Australia accepted all four recommendations. The audit did not verify that waiting times had since improved."
         }
       ],
-      "audioSha256": "23a3d595b7e75f460a7e6d1e8ffd381271d878f456aa3d7cbfb97e163d804aff",
-      "transcriptSha256": "a851a68837e57e2715a6ede0593f1259871aa5c6c21a81f42696c324595282ae"
+      "outro": "That’s Factualism News."
     }
   ]
 }

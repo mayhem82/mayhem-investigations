@@ -1,23 +1,44 @@
 <!doctype html>
 <html lang="en-AU">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Factualism News | MAYHEM</title>
-<style>
-:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#111915;color:#f2f0e9;font:18px/1.58 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:clamp(16px,4vw,40px)}h1{font-size:clamp(2.55rem,9vw,4.6rem);line-height:1.03;margin:.25em 0}h2{font-size:1.55rem;line-height:1.23}h3{font-size:1.2rem;line-height:1.3}.meta{color:#c8cbc3}.tag,a{color:#d8ff3e}a{overflow-wrap:anywhere}.box{background:#202a24;border:1px solid #84918a;border-left:4px solid #d8ff3e;padding:16px;border-radius:10px}audio{display:block;width:100%;margin:0 0 16px}select{font:inherit;min-height:48px;max-width:100%;background:#111915;color:#f2f0e9;padding:8px;border:1px solid #a9b5aa;border-radius:6px}label{font-weight:700;display:block;margin:0 0 6px}article,footer{border-top:1px solid #84918a;padding:14px 0;margin-top:16px}.links{font-size:1rem}.links a{display:block;margin:3px 0 12px}:focus-visible{outline:3px solid white;outline-offset:3px}[hidden]{display:none!important}p{margin:.65em 0}
-</style></head>
-<body><main>
-<header><a href="../">Australian Factualism Audit archive</a><p class="tag">MAYHEM / AUSTRALIAN FACTUALISM DOCTRINE</p><h1>Factualism News</h1><p>Confirmed audit findings, read by Old Trucker Girl.</p></header>
-<p id="status" role="status">Loading the bulletin…</p>
-<noscript><p>Turn on JavaScript to open the editions and set playback speed.</p></noscript>
-<section id="bulletin" aria-labelledby="edition-heading" hidden>
-<label for="edition-select">Edition</label><select id="edition-select"></select>
-<h2 id="edition-heading"></h2>
-<div class="box" id="player"><audio id="audio" controls preload="metadata" aria-label="Play Factualism News"></audio>
-<label for="speed">Playback speed</label>
-<select id="speed">
-<option value=".75">0.75× (slower)</option><option value=".9">0.9×</option><option value="1" selected>1× (original)</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5× (faster)</option>
-</select><p><a id="download" download>Download MP3</a></p></div>
-<h2>Transcript and sources</h2><div id="transcript"></div>
+<meta name="description" content="Australian Factualism Doctrine bulletins and verified Macleay community news, with sources.">
+<link rel="stylesheet" href="news.css">
+<script src="news.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#latest">Skip to the latest edition</a>
+<header class="mast"><div class="wrap">
+<p class="eyebrow">MAYHEM · AUSTRALIAN FACTUALISM DOCTRINE</p>
+<h1>Factualism News</h1>
+<p class="lede">Confirmed Australian news and community reporting from the Macleay.</p>
+<nav aria-label="Sections"><a href="#latest">Latest edition</a><a href="#local">Around the Macleay</a><a href="#schedule">Radio guide</a><a href="#editions">Edition archive</a><a href="../">Full audit archive</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<section id="latest" aria-labelledby="latest-heading">
+<div class="sectionline"><h2 id="latest-heading">Latest edition</h2><span class="badge">Daily programme · 10 am NSW</span></div>
+<p id="status" role="status">Loading the edition…</p>
+<noscript><p>JavaScript is off. Read the <a href="editions.json">published edition text</a> or open the <a href="community.json">community notices</a>.</p></noscript>
+<div id="bulletin" hidden>
+<p id="edition-meta" class="meta"></p><h3 id="edition-heading" class="edition-heading"></h3>
+<div class="player" id="player" hidden><audio id="audio" controls preload="metadata" aria-label="Play Factualism News"></audio>
+<label for="speed">Playback speed</label><select id="speed"><option value=".75">0.75× (slower)</option><option value=".9">0.9×</option><option value="1" selected>1× (original)</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5× (faster)</option></select>
+<p><a id="download" download>Download MP3</a></p></div>
+<div id="transcript" aria-label="Edition transcript and sources"></div>
+</div>
 </section>
-<footer><p>Only confirmed findings enter the bulletin. Rejected candidates and unresolved questions remain in the <a href="../">audit archive</a>. Corrections are published as new editions, without overwriting the original record.</p></footer>
-</main><script src="news.js" defer></script></body></html>
+<section id="local" aria-labelledby="local-heading"><h2 id="local-heading">Around the Macleay</h2><p class="meta">Community notices and verified local stories. Separate from formal audits.</p><div id="community-list"></div></section>
+<section id="schedule" aria-labelledby="schedule-heading"><h2 id="schedule-heading">Radio programme guide</h2>
+<p class="meta">Proposed daily schedule, NSW local time. The live stream is not connected yet.</p>
+<ul class="guide">
+<li><strong>10 am · Factualism News.</strong> The full edition with all chosen confirmed audit stories.</li>
+<li><strong>After the news · Around the Macleay.</strong> Verified community stories, practical notices and local events.</li>
+<li><strong>12:30 pm · Lunchtime replay.</strong> The morning programme, clearly marked as a replay.</li>
+<li><strong>6 pm · Evening replay.</strong> The day’s programme, followed by a dated archive story when available.</li>
+</ul><p>Music can run between programmes once tracks are cleared for the station. There is no music in rotation yet.</p>
+</section>
+<section id="editions" aria-labelledby="editions-heading"><h2 id="editions-heading">Edition archive</h2><ul id="edition-list"></ul><p>Past audit reports and evidence stay in the <a href="../">full audit archive</a>.</p></section>
+<footer><p id="radio-status">Continuous live radio is not connected. Recorded editions can be played here once published.</p><p>Corrections are dated and linked to the earlier edition. Primary source links remain visible in each story.</p></footer>
+</main>
+</body></html>

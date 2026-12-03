@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "kempsey-rolls-2026-12",
+      "date": "2026-12-04",
+      "category": "Community notice",
+      "title": "Kempsey by-election: check enrolment by Monday",
+      "text": "The NSW Electoral Commission says the residential and non-residential rolls for the Kempsey Shire Council by-election close at 6 pm NSW time on Monday, 7 December. The vote is on Saturday, 16 January 2027, for one council seat. Use the Commission’s election page to check enrolment and voting options.",
+      "publisher": "NSW Electoral Commission",
+      "sources": [
+        "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+        "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-1"
+      ]
+    }
+  ]
+}

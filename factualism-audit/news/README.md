@@ -1,9 +1,11 @@
-# Factualism News publishing
+# Factualism News
 
-The audit remains the original record. This directory is a separate news edition and does not admit or modify audit evidence. The page reads `editions.json`, newest first.
+This production service publishes verified editorial editions and separate Macleay community notices. The full audit archive is unchanged. The test pilot is not a production edition.
 
-For a new bulletin, use only identified accepted candidates from full audit reports and check each spoken fact against the primary source. Report exactly what is confirmed; e.g. a regulator opened an investigation, not that the allegation is proven. Rejected or pending candidates, unsupported claims and recovered-only extracts must not enter. If there is no new confirmed story, do not publish.
+Edit `editions.json` newest first. Use the Australia/Sydney date and stable edition ID. A written edition has `format: "text"`, with no audio fields. When generating or uploading approved narration of that same edition, keep its ID and exact script, change to `format: "audio"`, and add its verified duration, `audio/<edition-id>.mp3`, audio SHA-256 and transcript SHA-256. The transcript hash covers intro, each story text in order, and outro separated by two LF characters. Do not create a duplicate same-day entry just to add audio. The player never substitutes a different voice. Do not publish keys or signed media URLs.
 
-Add a new edition with date in Australia/Sydney, audit and candidate identifiers, plain primary-source URLs, exact narrated text and an Old Trucker Girl MP3 under `audio/`. Generate from the exact intro, story paragraphs in order and outro, joined with two LF characters. Record SHA-256 hashes of that text and the actual MP3. Listen before publication; the hashes help detect drift after review, not prove what the recording says. Do not publish API credentials or expiring media links. To correct an earlier recording, prepend a new narrated edition with `corrects` containing the old edition ID. Keep the old transcript and show a link to the correction; the public player removes superseded audio from playback. 
+Each audit story needs an explicitly accepted candidate from a full report, the precise confirmed finding and the original primary-source URLs included in that candidate block. A later correction uses the `corrects` list pointing to prior edition IDs, without overwriting the original transcript. A separate `community.json` entry needs a date, publisher, notice category and verified source links. Do not present community leads as audit findings, and do not import private Facebook content.
 
-Run `node --test tests/factualism-news.test.js`. The existing Pages deploy already runs this test suite. Nothing regenerates or spends credits when a visitor listens, changes speed or opens the archive. Recurring narration is not configured by this change.
+The programme guide is a proposed live schedule, not a running broadcast. Live delivery needs a separately configured stream host and permitted audio assets. Keep music distinct from news, and verify the correct source and permission before adding it.
+
+Run `node --test tests/factualism-news.test.js`. The existing Pages deploy uses that test suite. List only genuine published editions in the production menu.

@@ -9,7 +9,7 @@ const archive=path.dirname(news);
 const get=(filename)=>JSON.parse(fs.readFileSync(filename,'utf8'));
 function admittedBlock(report,candidate){
   const lines=report.split(/\r?\n/);
-  const start=lines.findIndex(line=>/^##\s+.*(?:accepted candidate|accepted evidence)/i.test(line));
+  const start=lines.findIndex(line=>/^##\s+.*(?:accepted(?: candidates?| evidence)?\s*$)/i.test(line));
   if(start<0)return '';
   let index=-1;
   for(let i=start+1;i<lines.length&&!/^##\s/.test(lines[i]);i++){
@@ -22,6 +22,7 @@ function admittedBlock(report,candidate){
   return /\bACCEPTED\b/.test(block.split('\n').slice(0,4).join('\n'))?block:'';
 }
 test('an accepted heading outside the accepted section cannot pass',()=>{
+  assert.equal(admittedBlock('## 2. ANALYSIS — Accepted\n\n### A07 — ACCEPTED: official publication\nPrimary source.','A07').includes('Primary source.'),true);
   assert.equal(admittedBlock('## Rejected candidates\n### A01 — ACCEPTED\nhttps://example.com','A01'),'');
   assert.equal(admittedBlock('## Analysis — Accepted candidates\n### A01 — REJECTED\nhttps://example.com','A01'),'');
   assert.equal(admittedBlock('## Analysis — accepted candidate\n### A01 — Test\nACCEPTED — original source','A01').includes('original source'),true);
@@ -38,14 +39,21 @@ test('only confirmed candidates with source links and matching audio enter news'
     ids.add(e.id);
     assert.equal(e.id.slice(0,10),e.publishedDate);
     assert.equal(e.voice,'Old Trucker Girl');
-    assert.equal(e.audio,'audio/'+e.id+'.mp3');
-    assert.ok(Number.isFinite(e.durationSeconds)&&e.durationSeconds>0);
+    assert.ok(!e.id.endsWith('-pilot'),'a test pilot cannot enter the production lineup');
     assert.ok(e.stories.length,'an empty bulletin must not publish');
-    const audio=fs.readFileSync(path.join(news,e.audio));
-    assert.ok(audio.length>1000,'missing audio data');
-    assert.equal(crypto.createHash('sha256').update(audio).digest('hex'),e.audioSha256);
-    const script=[e.intro,...e.stories.map(s=>s.text),e.outro].join('\n\n');
-    assert.equal(crypto.createHash('sha256').update(script).digest('hex'),e.transcriptSha256);
+    assert.ok(e.intro.trim()&&e.outro.trim(),'missing full edition script');
+    if(e.format==='text'){
+      assert.equal(e.audio,undefined,'a written edition must not advertise audio');
+      assert.equal(e.durationSeconds,undefined);
+    }else{
+      assert.equal(e.audio,'audio/'+e.id+'.mp3');
+      assert.ok(Number.isFinite(e.durationSeconds)&&e.durationSeconds>0);
+      const audio=fs.readFileSync(path.join(news,e.audio));
+      assert.ok(audio.length>1000,'missing audio data');
+      assert.equal(crypto.createHash('sha256').update(audio).digest('hex'),e.audioSha256);
+      const script=[e.intro,...e.stories.map(s=>s.text),e.outro].join('\n\n');
+      assert.equal(crypto.createHash('sha256').update(script).digest('hex'),e.transcriptSha256);
+    }
     const storyKeys=new Set();
     for(const story of e.stories){
       assert.match(story.audit,/^SR-\d+$/);
@@ -67,5 +75,20 @@ test('only confirmed candidates with source links and matching audio enter news'
   }
   for(const [i,e] of editions.entries())for(const target of e.corrects??[]){
     assert.ok(editions.slice(i+1).some(older=>older.id===target),'a correction must point backwards to a previous edition');
+  }
+});
+test('community notices have separate dated, attributed sources',()=>{
+  const {schema,items}=get(path.join(news,'community.json'));
+  assert.equal(schema,1);
+  const ids=new Set();
+  for(const item of items){
+    assert.match(item.id,/^[a-z0-9-]+$/);
+    assert.ok(!ids.has(item.id));
+    ids.add(item.id);
+    assert.match(item.date,/^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(item.category.trim()&&item.publisher.trim()&&item.title.trim()&&item.text.trim());
+    assert.equal(item.audit,undefined,'not a formal audit admission');
+    assert.ok(item.sources.length);
+    for(const u of item.sources)assert.match(u,/^https:\/\/[^\s]+$/);
   }
 });
