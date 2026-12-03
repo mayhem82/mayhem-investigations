@@ -1,0 +1,23 @@
+'use strict';
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const {wireAfterBulletin}=require('../factualism-audit/news/queue-music');
+function media(){
+  return {events:{},source:'clip.mp3',currentTime:25,played:0,paused:0,hidden:false,addEventListener(k,fn){this.events[k]=fn;},getAttribute(){return this.source;},closest(){return this.hidden?{}:null;},play(){this.played++;return Promise.resolve();},pause(){this.paused++;}};
+}
+test('closing song starts only on the end of a playable bulletin',()=>{
+  const b=media(),s=media(),n={textContent:''},a={hidden:true};
+  wireAfterBulletin(b,s,n,a);assert.equal(s.played,0);
+  b.events.play();assert.equal(s.paused,1);assert.equal(s.played,0);
+  b.source='';b.events.ended();assert.equal(s.played,0);
+  b.source='available.mp3';b.hidden=true;b.events.ended();assert.equal(s.played,0);
+  b.hidden=false;b.events.ended();assert.equal(s.played,1);assert.equal(s.currentTime,0);
+  s.events.play();assert.equal(b.paused,1);assert.equal(a.hidden,true);
+});
+test('manual song link appears if automatic playback is blocked',async()=>{
+  const b=media(),s=media(),n={textContent:''},a={hidden:true};
+  s.play=()=>Promise.reject(Error('User gesture required'));
+  wireAfterBulletin(b,s,n,a);b.events.ended();
+  await Promise.resolve();
+  assert.match(n.textContent,/Read the Fine Print/);assert.equal(a.hidden,false);
+});

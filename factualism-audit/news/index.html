@@ -6,6 +6,7 @@
 <meta name="description" content="Australian Factualism Doctrine bulletins and verified Macleay community news, with sources.">
 <link rel="stylesheet" href="news.css">
 <script src="news.js" defer></script>
+<script src="queue-music.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#latest">Skip to the latest edition</a>
@@ -24,7 +25,7 @@
 <p id="edition-meta" class="meta"></p><h3 id="edition-heading" class="edition-heading"></h3>
 <div class="player" id="player" hidden><audio id="audio" controls preload="metadata" aria-label="Play Factualism News"></audio>
 <label for="speed">Playback speed</label><select id="speed"><option value=".75">0.75× (slower)</option><option value=".9">0.9×</option><option value="1" selected>1× (original)</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5× (faster)</option></select>
-<p><a id="download" download>Download MP3</a></p></div>
+<p><a id="download" download>Download MP3</a></p><p id="music-after-note" role="status"></p><a href="#music" id="music-after-link" hidden>Go to the song player</a></div>
 <div id="transcript" aria-label="Edition transcript and sources"></div>
 </div>
 </section>
@@ -32,15 +33,15 @@
 <section id="schedule" aria-labelledby="schedule-heading"><h2 id="schedule-heading">Radio programme guide</h2>
 <p class="meta">Proposed daily schedule, NSW local time. The live stream is not connected yet.</p>
 <ul class="guide">
-<li><strong>10 am · Factualism News.</strong> The full edition with all chosen confirmed audit stories.</li>
-<li><strong>After the news · Around the Macleay.</strong> Verified community stories, practical notices and local events.</li>
+<li><strong>10 am · Factualism News.</strong> The full edition with all chosen confirmed audit stories, followed by “Read the Fine Print.”</li>
+<li><strong>After the song · Around the Macleay.</strong> Verified community stories, practical notices and local events.</li>
 <li><strong>12:30 pm · Lunchtime replay.</strong> The morning programme, clearly marked as a replay.</li>
 <li><strong>6 pm · Evening replay.</strong> The day’s programme, followed by a dated archive story when available.</li>
 </ul><p>The station’s music is available on demand below. It is not on live rotation yet.</p>
 </section>
 <section id="music" aria-labelledby="music-heading"><h2 id="music-heading">Music</h2>
-<p class="meta">On demand · Separate from the news</p>
-<article><p class="eyebrow">First track · Political satire</p><h3>Read the Fine Print</h3><p>ARCHITECT of MAYHEM · 3 min 56 sec</p><audio controls preload="none" aria-label="Play Read the Fine Print"><source src="music/read-the-fine-print.mp3" type="audio/mpeg"></audio><p><a href="music/read-the-fine-print.mp3" download>Download the song</a></p></article></section>
+<p class="meta">On demand · Also plays after the narrated bulletin</p>
+<article><p class="eyebrow">First track · Political satire</p><h3>Read the Fine Print</h3><p>ARCHITECT of MAYHEM · 3 min 56 sec</p><audio id="closing-song" controls preload="none" aria-label="Play Read the Fine Print"><source src="music/read-the-fine-print.mp3" type="audio/mpeg"></audio><p><a href="music/read-the-fine-print.mp3" download>Download the song</a></p></article></section>
 <section id="editions" aria-labelledby="editions-heading"><h2 id="editions-heading">Edition archive</h2><ul id="edition-list"></ul><p>Past audit reports and evidence stay in the <a href="../">full audit archive</a>.</p></section>
 <footer><p id="radio-status">Continuous live radio is not connected. Recorded editions can be played here once published.</p><p>Corrections are dated and linked to the earlier edition. Primary source links remain visible in each story.</p></footer>
 </main>
