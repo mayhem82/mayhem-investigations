@@ -1,8 +1,8 @@
 {
   "name": "Factualism News",
-  "short_name": "Factualism",
+  "short_name": "Factualism News",
   "description": "Factualism News and Around the Macleay",
-  "id": "./",
+  "id": "/mayhem-investigations/factualism-audit/news/",
   "start_url": "./#latest",
   "scope": "./",
   "display": "standalone",
