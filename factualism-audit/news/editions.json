@@ -6,7 +6,7 @@
       "publishedDate": "2026-12-05",
       "label": "Saturday 5 December · Australian Factualism News",
       "voice": "Old Trucker Girl",
-      "format": "text",
+      "format": "audio",
       "intro": "This is Factualism News for Saturday, the fifth of December, New South Wales time. Today we look at how public offices keep the record when an AI tool or an outage changes the way they work, what a court did and did not decide about social security debts, and what new hospital buildings mean for people who need care.",
       "stories": [
         {
@@ -227,7 +227,11 @@
           ]
         }
       ],
-      "outro": "That’s Factualism News. The source links and original audits are with each story. Next is We Build the Bridge, followed by Around the Macleay, with community good news, the second remaster, and local notices."
+      "outro": "That’s Factualism News. The source links and original audits are with each story. Next is We Build the Bridge, followed by Around the Macleay, with community good news, the second remaster, and local notices.",
+      "audio": "audio/2026-12-05-daily.mp3",
+      "durationSeconds": 707.265306,
+      "audioSha256": "8c01572e34605ff2e928d25ad28c42bf9850c6af44a078136053ab2276e7ae2d",
+      "transcriptSha256": "e51a84dcadf3ebc016fd926defe9e23def7f664b077673752bd6a8f208a8093f"
     },
     {
       "id": "2026-12-04-daily",

@@ -30,7 +30,7 @@
       "category": "Upper Macleay events",
       "publisher": "Bellbrook Hotel",
       "title": "Live music in Bellbrook next Saturday",
-      "text": "Up river, Bellbrook Hotel lists Dan Farrawell from four thirty to seven thirty in the evening on Saturday the twelfth of December. This is the hotel’s event, separate from the hall programme.",
+      "text": "Now, the community notices, local events and agency updates.\n\nUp river, Bellbrook Hotel lists Dan Farrawell from four thirty to seven thirty on Saturday evening, the twelfth of December.",
       "sources": [
         "https://bellbrookhotel.com.au/events/dan-farrawell",
         "https://bellbrookhotel.com.au/events"
@@ -64,7 +64,7 @@
       "category": "Wider Macleay community notices",
       "publisher": "West Kempsey Hotel",
       "title": "West Kempsey Hotel’s 160th",
-      "text": "West Kempsey Hotel says it will celebrate its one hundred and sixtieth birthday next Friday, the eleventh, with a DJ from four and a band from eight in the evening.",
+      "text": "On Friday the eleventh, West Kempsey Hotel marks its one hundred and sixtieth birthday with a DJ at four and band at eight.",
       "sources": [
         "https://westkempseyhotel.com.au/top-pub-160th-birthday-celebration/"
       ]
@@ -86,7 +86,7 @@
       "category": "Civic follow-through",
       "publisher": "Kempsey Shire Council",
       "title": "Toose Road tender is not an award",
-      "text": "Council’s Toose Road bridge tender page lists three respondents. Council’s September update had expected a report at the November meeting, but the posted draft minutes do not show an award. The respondent list is not an award and does not settle whether a decision was made elsewhere.",
+      "text": "Council lists three respondents to the Toose Road bridge tender. The November draft minutes show no award. That does not rule out a decision elsewhere.",
       "sources": [
         "https://www.kempsey.nsw.gov.au/Business/Doing-business-with-Council/Current-tenders-EOI",
         "https://www.kempsey.nsw.gov.au/Your-Valley/Ongoing-works-in-the-shire/Toose-Road-landslip-updates/Toose-Road-landslip-update-bridge-project-moves-to-tender-stage",
@@ -110,12 +110,52 @@
       "category": "NSW State Emergency Service",
       "publisher": "NSW State Emergency Service",
       "title": "Check current official warnings",
-      "text": "Finally, for live warnings, check Hazards Near Me or the New South Wales State Emergency Service warning map. This programme is not a live warning service. Check the Bureau of Meteorology for the latest weather forecast and warnings before travelling.",
+      "text": "For current weather, check the Bureau of Meteorology. For emergency warnings use Hazards Near Me or the New South Wales State Emergency Service warning map. This recording is not a live warning service.",
       "sources": [
         "https://www.ses.nsw.gov.au/during-emergency",
         "https://www.bom.gov.au/places/nsw/kempsey/forecast",
         "https://www.bom.gov.au/weather-and-climate/warnings-and-alerts"
       ]
     }
-  ]
+  ],
+  "programme": {
+    "date": "2026-12-05",
+    "voice": "Old Trucker Girl",
+    "intro": "Around the Macleay. First, some good news from our community.",
+    "outro": "That’s Around the Macleay for Saturday the fifth of December.",
+    "itemIds": [
+      "durri-noelene-brown",
+      "macleay-big-day-out",
+      "bellbrook-dan-farrawell-dec12",
+      "jann-kesby-open-studio-dec5",
+      "big-summer-read-kempsey",
+      "top-pub-160-year",
+      "kempsey-rolls-dec7",
+      "toose-road-tender-followup-dec5",
+      "police-kempsey-alleged-breakins-dec4",
+      "ses-live-warnings-dec5"
+    ],
+    "audio": "audio/2026-12-05-around-the-macleay.mp3",
+    "durationSeconds": 178.782041,
+    "audioSha256": "0199a41522c1b885f4eafc2b87d76ceebf92d1c9d9a024e9a7577b8df89701bd",
+    "transcriptSha256": "686c5f27c77ff1979ddcbcd22f1402c43881525efe240bdf04400bb5336a6ea3",
+    "radio": {
+      "stories": {
+        "audio": "audio/2026-12-05-community-stories.mp3",
+        "durationSeconds": 48.326531,
+        "audioSha256": "a96cf834297059648ae9c5e6d12ab422b27cad7dfc798ba820ab137e8240e0e0"
+      },
+      "interlude": {
+        "title": "Light Against the Grey (Remastered)",
+        "audio": "music/light-against-the-grey-remastered.mp3",
+        "durationSeconds": 244,
+        "audioSha256": "e9f38d8c5b1017f11e19c92cc0d6bffc34c9f1024cfabfeb0d07db7137c092fd"
+      },
+      "notices": {
+        "audio": "audio/2026-12-05-local-notices.mp3",
+        "durationSeconds": 130.481633,
+        "audioSha256": "39fc0982c09a7b5f09b2b9dd3a1dbf962871fe1d263f4e6e47518f8f79743bcb"
+      }
+    }
+  }
 }
