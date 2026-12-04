@@ -1,7 +1,7 @@
 'use strict';
 function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,localFallback,parts){
   if(!bulletin||!song||!notice||!fallback)return;
-  let nextDate='',resumeDate='';
+  let nextDate='',resumeDate='',editionRevision=0;
   const {stories,interlude,notices,interludeNote,interludeLink,noticesNote,noticesLink}=parts??{};
   const media=[bulletin,song,local,stories,interlude,notices].filter(Boolean);
   const ready=(m,date)=>Boolean(date&&m?.getAttribute('src')&&!m.closest('[hidden]')&&m.dataset.programmeDate===date);
@@ -21,9 +21,18 @@ function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,local
     start(notices,noticesNote,noticesLink,'The song has ended. Tap to play events, Police and SES.');
   });
   function clear(n,f){if(n)n.textContent='';if(f)f.hidden=true;}
+  bulletin.addEventListener('radioeditionchange',()=>{
+    editionRevision++;nextDate='';
+    resetSplit();clear(notice,fallback);clear(localNotice,localFallback);
+    const panel=local?.closest('details');if(panel)panel.open=false;
+  });
   function start(media,n,f,msg){
+    const revision=editionRevision,date=bulletin.dataset.editionDate;
     media.currentTime=0;
-    const blocked=()=>{if(n)n.textContent=msg;if(f)f.hidden=false;};
+    const blocked=()=>{
+      if(revision!==editionRevision||date!==bulletin.dataset.editionDate)return;
+      if(n)n.textContent=msg;if(f)f.hidden=false;
+    };
     try{const p=media.play();if(p&&typeof p.catch==='function')p.catch(blocked);}
     catch{blocked();}
   }

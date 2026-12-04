@@ -56,3 +56,32 @@ test('radio clips match the programme manifest and preserve the narrated source'
     assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,audio))).digest('hex'),sha256);
   }
 });
+
+test('edition switching cancels old pending and visible fallback prompts',async()=>{
+  const b=media(),s=media(),l=media(),stories=media(),interlude=media(),notices=media();
+  const a={hidden:true}, c={hidden:true}, n={textContent:''}, localFeedback={textContent:''};
+  wireAfterBulletin(b,s,n,a,l,localFeedback,c,{stories,interlude,notices});
+  let finish;
+  stories.play=()=>new Promise((_,reject)=>{finish=reject;});
+  b.events.ended();s.events.play();s.events.ended();
+  assert.equal(typeof finish,'function');
+  b.events.radioeditionchange();b.dataset.editionDate='2026-12-03';
+  finish(Error('Old request'));await Promise.resolve();
+  assert.equal(localFeedback.textContent,'');assert.equal(c.hidden,true);
+  b.events.radioeditionchange();b.dataset.editionDate='2026-12-04';
+  stories.play=()=>Promise.reject(Error('Current request'));
+  b.events.ended();s.events.play();s.events.ended();await Promise.resolve();
+  assert.match(localFeedback.textContent,/Around the Macleay/);assert.equal(c.hidden,false);
+  b.events.radioeditionchange();
+  assert.equal(localFeedback.textContent,'');assert.equal(c.hidden,true);
+  assert.equal(a.hidden,true);
+});
+test('switch away and back invalidates pending work even when the final date matches',async()=>{
+  const b=media(),s=media(),n={textContent:''},a={hidden:true};
+  let finish;s.play=()=>new Promise((_,reject)=>{finish=reject;});
+  wireAfterBulletin(b,s,n,a);b.events.ended();
+  b.events.radioeditionchange();b.dataset.editionDate='2026-12-03';
+  b.events.radioeditionchange();b.dataset.editionDate='2026-12-04';
+  finish(Error('Old request'));await Promise.resolve();
+  assert.equal(a.hidden,true);assert.equal(n.textContent,'');
+});

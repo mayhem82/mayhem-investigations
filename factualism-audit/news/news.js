@@ -52,6 +52,7 @@ function showArchiveAudits(){
   panel.append(details);
 }
 function selectEdition(e,editions){
+  audio.dispatchEvent(new Event('radioeditionchange'));
   const announcedCorrection=editions.find(other=>(other.corrects??[]).includes(e.id));
   for(const id of Object.keys(mediaNames))get(id).pause();
   currentDate=e.publishedDate;get('programme-edition').value=e.id;showDatedParts();showArchiveAudits();
