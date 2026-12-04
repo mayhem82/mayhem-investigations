@@ -262,9 +262,24 @@
           },
           {
             "title": "Bulletin Part 1",
-            "audio": "audio/2026-12-05-part-1.mp3",
-            "audioSha256": "6777efc45e9900653d3aff10f1b17e2ad23e8faf36de1b5a3909661d7505e64e",
-            "durationSeconds": 241.266939
+            "audio": "audio/2026-12-05-part-1-before-song.mp3",
+            "audioSha256": "9fd269b4622c3a92e8ea0b395b374ec502b29322d35559692c02f04b634a7290",
+            "durationSeconds": 139.049796,
+            "transcript": "Here’s We Build the Bridge. We’ll pick up the bulletin where we left off after the song.",
+            "transcriptLabel": "Read the song introduction"
+          },
+          {
+            "title": "We Build the Bridge (Remastered)",
+            "audio": "music/we-build-the-bridge-remastered.mp3",
+            "audioSha256": "21d35b996cc8b5c21a601adf480a54284d7553ab3e0ad994de6a88c96a401ff5",
+            "durationSeconds": 195.912,
+            "kind": "first-song"
+          },
+          {
+            "title": "Bulletin Part 1 continued",
+            "audio": "audio/2026-12-05-part-1-after-song.mp3",
+            "audioSha256": "715a62a6083a9aaeef86b0d1f130a15589dae3e97959fcab20071a731f463b80",
+            "durationSeconds": 107.911837
           },
           {
             "title": "Station break 1",
@@ -288,9 +303,9 @@
           },
           {
             "title": "Bulletin Part 3",
-            "audio": "audio/2026-12-05-part-3.mp3",
-            "audioSha256": "394ffec07a4138566eaf441fe57b4d2a0d1d7b3d0690499ffc3b5702da2bd0f7",
-            "durationSeconds": 216.058776
+            "audio": "audio/2026-12-05-part-3-bulletin-close.mp3",
+            "audioSha256": "a115e04ac88a61ab4b22fc10333e187e3398521943672ca1ea0ca0b771671a50",
+            "durationSeconds": 205.087347
           }
         ]
       }

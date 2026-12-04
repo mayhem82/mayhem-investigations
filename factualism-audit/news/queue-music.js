@@ -7,6 +7,7 @@ function bindSeparateRadioClips(player,panel,clips,prefix){
     const clip=clips[i];
     player.src=prefix+clip.audio;
     player.dataset.trackTitle=clip.title;
+    player.dataset.radioClipKind=clip.kind??'speech';
     player.setAttribute('aria-label','Play '+clip.title);
     panel.querySelectorAll('button[data-clip]').forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
   };
@@ -27,9 +28,12 @@ function bindSeparateRadioClips(player,panel,clips,prefix){
   const cleanup=()=>{
     player.removeEventListener('ended',advance,true);
     delete player.dataset.trackTitle;
+    delete player.dataset.radioClipKind;
+    delete player.dataset.inlineFirstSong;
     player.setAttribute('aria-label','Play Factualism News');
   };
   activeRadioClips.set(player,cleanup);
+  if(clips.some(c=>c.kind==='first-song'))player.dataset.inlineFirstSong='true';
   show(0);
 }
 function renderBulletinChapters(edition,player,prefix=''){
@@ -38,6 +42,8 @@ function renderBulletinChapters(edition,player,prefix=''){
   activeRadioClips.get(player)?.();activeRadioClips.delete(player);
   panel.replaceChildren();panel.hidden=true;
   const radio=edition?.radioBulletin;
+  const firstSong=document.getElementById('closing-song');
+  if(firstSong?.closest('li'))firstSong.closest('li').hidden=Boolean(radio?.clips?.some(c=>c.kind==='first-song'));
   if(radio?.clips?.length){
     const duration=s=>{const n=Math.round(s);return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');};
     const list=document.createElement('ol');
@@ -52,12 +58,12 @@ function renderBulletinChapters(edition,player,prefix=''){
       item.append(button,document.createTextNode(' '),download);
       if(clip.transcript){
         const detail=document.createElement('details'),summary=document.createElement('summary'),script=document.createElement('p');
-        summary.textContent='Read ad transcript';script.textContent=clip.transcript;
+        summary.textContent=clip.transcriptLabel??'Read ad transcript';script.textContent=clip.transcript;
         detail.append(summary,script);item.append(detail);
       }
       list.append(item);
     }
-    const hint=document.createElement('p');hint.textContent='Three separate bulletin recordings. Start with the fanfare and station ad, or choose any part.';
+    const hint=document.createElement('p');hint.textContent=radio.clips.some(c=>c.kind==='first-song')?'Start with the fanfare and station ad. The first song plays midway through Part 1, then the bulletin continues.':'Three separate bulletin recordings. Start with the fanfare and station ad, or choose any part.';
     const status=document.createElement('p');status.setAttribute('role','status');
     panel.append(hint,list,status);panel.hidden=false;
     bindSeparateRadioClips(player,panel,radio.clips,prefix);
@@ -153,17 +159,19 @@ function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,local
   bulletin.addEventListener('ended',()=>{
     if(!bulletin.getAttribute('src')||bulletin.closest('[hidden]'))return;
     nextDate=bulletin.dataset.editionDate??'';
+    if(bulletin.dataset.inlineFirstSong==='true'){advanceLocal('The bulletin has ended. Tap to play Around the Macleay.');return;}
     start(song,notice,fallback,'The bulletin has ended. Tap to play '+(song.dataset.trackTitle||'Read the Fine Print')+'.');
   });
-  song.addEventListener('ended',()=>{
+  function advanceLocal(message){
     if(bulletin.dataset.editionDate!==nextDate)return;
     const next=ready(stories,nextDate)?stories:ready(local,nextDate)?local:null;
     if(!next)return;
     nextDate='';
     if(localFallback)localFallback.href=next===stories?'#radio-parts':'#community-player';
     if(next===local){const panel=local.closest('details');if(panel)panel.open=true;}
-    start(next,localNotice,localFallback,'The song has ended. Tap to play Around the Macleay.');
-  });
+    start(next,localNotice,localFallback,message);
+  }
+  song.addEventListener('ended',()=>advanceLocal('The song has ended. Tap to play Around the Macleay.'));
 }
 if(typeof module!=='undefined')module.exports={wireAfterBulletin,musicForEdition,bindSeparateRadioClips};
 if(typeof document!=='undefined'){

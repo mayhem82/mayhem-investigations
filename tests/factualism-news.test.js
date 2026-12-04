@@ -135,12 +135,12 @@ test('the Saturday radio cut has three navigable sections without replacing the 
 });
 
 
-test('Saturday lists three separate bulletin MP3s and two reusable breaks',()=>{
+test('Saturday places the original song between both halves of Part 1',()=>{
   const e=get(path.join(news,'editions.json')).editions.find(e=>e.id==='2026-12-05-daily');
   const c=e.radioBulletin.clips;
-  assert.deepEqual(c.map(x=>x.title),['Opening fanfare and station ad','Bulletin Part 1','Station break 1','Bulletin Part 2','MAYHEM ACCOUNTABILITY','Bulletin Part 3']);
-  assert.equal(new Set([c[1].audio,c[3].audio,c[5].audio,e.audio]).size,4);
-  assert.equal(c[0].audio,c[2].audio);assert.notEqual(c[0].audio,c[4].audio);assert.match(c[4].transcript,/who signed off on it/);assert.doesNotMatch(c[4].transcript,/fictional/i);assert.equal(c[4].voice,'Parasite');
+  assert.deepEqual(c.map(x=>x.title),['Opening fanfare and station ad','Bulletin Part 1','We Build the Bridge (Remastered)','Bulletin Part 1 continued','Station break 1','Bulletin Part 2','MAYHEM ACCOUNTABILITY','Bulletin Part 3']);
+  assert.equal(new Set([c[1].audio,c[3].audio,c[5].audio,c[7].audio,e.audio]).size,5);
+  assert.equal(c[0].audio,c[4].audio);assert.equal(c[2].kind,'first-song');assert.match(c[1].transcript,/after the song/);assert.match(c[6].transcript,/who signed off on it/);assert.equal(c[6].voice,'Parasite');
   for(const x of c)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,x.audio))).digest('hex'),x.audioSha256);
 });
 test('separate files advance before song handoff and can be selected directly',()=>{
@@ -156,6 +156,22 @@ test('separate files advance before song handoff and can be selected directly',(
   const end={stopImmediatePropagation(){blocked=true;}};
   onEnd(end);assert.equal(blocked,true);assert.equal(player.src,'../news/'+c[1].audio);
   onEnd(end);assert.equal(player.src,'../news/'+c[2].audio);
-  buttons[5].click();assert.equal(player.src,'../news/'+c[5].audio);
-  blocked=false;onEnd(end);assert.equal(blocked,false);assert.equal(plays,3);
+  assert.equal(player.dataset.radioClipKind,'first-song');
+  onEnd(end);assert.equal(player.src,'../news/'+c[3].audio);assert.equal(player.dataset.radioClipKind,'speech');
+  buttons[7].click();assert.equal(player.src,'../news/'+c[7].audio);
+  blocked=false;onEnd(end);assert.equal(blocked,false);assert.equal(plays,4);
+});
+
+test('Saturday with an inline first song goes from Part 3 straight to community stories',()=>{
+  const {wireAfterBulletin}=require('../factualism-audit/news/queue-music.js');
+  const day='2026-12-05';
+  function media(dataset={}){
+    const events={};
+    return {dataset,plays:0,paused:true,getAttribute(name){return name==='src'?'test.mp3':null;},closest(){return null;},addEventListener(name,fn){events[name]=fn;},fire(name){events[name]();},play(){this.plays++;return Promise.resolve();},pause(){}};
+  }
+  const bulletin=media({editionDate:day,inlineFirstSong:'true'});
+  const song=media(),stories=media({programmeDate:day});
+  wireAfterBulletin(bulletin,song,{}, {},null,{}, {},{stories});
+  bulletin.fire('ended');
+  assert.equal(song.plays,0);assert.equal(stories.plays,1);
 });

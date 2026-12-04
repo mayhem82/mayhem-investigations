@@ -42,7 +42,7 @@ async function start(){
     const rate=Number(speed.value);
     if(![.75,.9,1,1.1,1.25,1.5].includes(rate))return;
     for(const id of ['audio','community-audio','community-stories-audio','local-notices-audio']){
-      const player=get(id);player.defaultPlaybackRate=rate;player.playbackRate=rate;player.preservesPitch=true;
+      const player=get(id),actualRate=player.dataset.radioClipKind==='first-song'?1:rate;player.defaultPlaybackRate=actualRate;player.playbackRate=actualRate;player.preservesPitch=true;
     }
   }
   try{const saved=localStorage.getItem('factualism-news-speed');if([...speed.options].some(o=>o.value===saved))speed.value=saved;}catch{}
