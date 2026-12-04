@@ -13,3 +13,6 @@ Run `node --test tests/factualism-news.test.js`. The existing Pages deploy uses 
 ## Radio running order
 
 10 am NSW: full bulletin, Read the Fine Print, community good news, Wielded Derangement, Upper Macleay events, Police, then SES. The two replays remain proposed. Preserve the original recording and transcript. Optional programme.radio lists the dated stories clip, interlude and notices clip with audio URL, duration and SHA-256. Split only at a verified boundary, without re-generating the voice. With no prepared split for a later edition, the uncut local recording still plays after the first song.
+
+
+The four 30 November–3 December archive editions may use their explicitly assigned AI guest presenters; the texts stay unchanged. The daily voice remains Old Trucker Girl. Guest-presenter names appear on the station for those dated editions only.

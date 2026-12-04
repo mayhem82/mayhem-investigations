@@ -6,6 +6,7 @@ const crypto=require('node:crypto');
 const test=require('node:test');
 const news=path.resolve(__dirname,'../factualism-audit/news');
 const archive=path.dirname(news);
+const guestPresenters={"2026-11-30-archive":"Lee","2026-12-01-archive":"Charlotte","2026-12-02-archive":"Stuart","2026-12-03-archive":"Bronwyn"};
 const get=(filename)=>JSON.parse(fs.readFileSync(filename,'utf8'));
 function admittedBlock(report,candidate){
   const lines=report.split(/\r?\n/);
@@ -38,7 +39,8 @@ test('only confirmed candidates with source links and matching audio enter news'
     assert.ok(!ids.has(e.id),'duplicate edition');
     ids.add(e.id);
     assert.equal(e.id.slice(0,10),e.publishedDate);
-    assert.equal(e.voice,'Old Trucker Girl');
+    if(e.guestPresenter){assert.equal(e.format,'audio');assert.ok(Object.hasOwn(guestPresenters,e.id));assert.equal(e.voice,guestPresenters[e.id]);}
+    else assert.equal(e.voice,'Old Trucker Girl');
     assert.ok(!e.id.endsWith('-pilot'),'a test pilot cannot enter the production lineup');
     assert.ok(e.stories.length,'an empty bulletin must not publish');
     assert.ok(e.intro.trim()&&e.outro.trim(),'missing full edition script');

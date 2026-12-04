@@ -115,8 +115,8 @@ function selectEdition(e,editions){
   if(hasAudio){audio.src=e.audio;get('download').href=e.audio;setSpeed();}
   else{audio.removeAttribute('src');audio.load();}
   get('edition-heading').textContent=e.label;
-  get('edition-meta').textContent=date(e.publishedDate)+' · '+(hasAudio?'Read by Old Trucker Girl':'Written edition');
-  status.textContent=announcedCorrection?'Superseded by a later correction.':hasAudio?'On-demand recording available.':'Full written edition available. Old Trucker Girl’s recording has not been published yet.';
+  get('edition-meta').textContent=date(e.publishedDate)+' · '+(hasAudio?(e.guestPresenter?'AI guest presenter: ':'Read by ')+e.voice:'Written edition');
+  status.textContent=announcedCorrection?'Superseded by a later correction.':hasAudio?'On-demand recording available.':'Full written edition available. Narration has not been published yet.';
   const transcript=get('transcript');transcript.replaceChildren(el('p',e.intro));
   if(announcedCorrection){const p=el('p');p.append(anchor('#'+announcedCorrection.id,'Read the correction'));transcript.prepend(p);}
   for(const s of e.stories)transcript.append(story(s));

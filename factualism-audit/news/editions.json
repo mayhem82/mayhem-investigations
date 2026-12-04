@@ -72,8 +72,8 @@
       "id": "2026-12-03-archive",
       "publishedDate": "2026-12-03",
       "label": "Archive edition",
-      "voice": "Old Trucker Girl",
-      "format": "text",
+      "voice": "Bronwyn",
+      "format": "audio",
       "intro": "This is Factualism News, archive edition for Thursday, 3 December 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
       "stories": [
         {
@@ -163,14 +163,19 @@
           ]
         }
       ],
-      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page.",
+      "guestPresenter": true,
+      "audio": "audio/2026-12-03-archive.mp3",
+      "durationSeconds": 238.896,
+      "audioSha256": "9627a180d6bc034b1155cdf371ea92522a6a6c9be30d808472853cac1a2f6642",
+      "transcriptSha256": "fb09016297d9bbabb22f81f088ba750df9ec69c2c529df3add4c898a360eacf1"
     },
     {
       "id": "2026-12-02-archive",
       "publishedDate": "2026-12-02",
       "label": "Archive edition",
-      "voice": "Old Trucker Girl",
-      "format": "text",
+      "voice": "Stuart",
+      "format": "audio",
       "intro": "This is Factualism News, archive edition for Wednesday, 2 December 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
       "stories": [
         {
@@ -247,14 +252,19 @@
           ]
         }
       ],
-      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page.",
+      "guestPresenter": true,
+      "audio": "audio/2026-12-02-archive.mp3",
+      "durationSeconds": 203.832,
+      "audioSha256": "886b66924a7215779896fa080021a7242aa964881539b2112346283ec60fa069",
+      "transcriptSha256": "90352adaf8701d40585ae1b71ce112709d74127634eea94685c17880ee0068a8"
     },
     {
       "id": "2026-12-01-archive",
       "publishedDate": "2026-12-01",
       "label": "Archive edition",
-      "voice": "Old Trucker Girl",
-      "format": "text",
+      "voice": "Charlotte",
+      "format": "audio",
       "intro": "This is Factualism News, archive edition for Tuesday, 1 December 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
       "stories": [
         {
@@ -333,14 +343,19 @@
           ]
         }
       ],
-      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page.",
+      "guestPresenter": true,
+      "audio": "audio/2026-12-01-archive.mp3",
+      "durationSeconds": 257.52,
+      "audioSha256": "4414cea105314b82bae1095e72633b8cf0c100bd02c70ad195b23541db26cf9e",
+      "transcriptSha256": "59e9461123fed46ff32d1077b07f87aee45c299c42c3e451a3fd666b8ca121b9"
     },
     {
       "id": "2026-11-30-archive",
       "publishedDate": "2026-11-30",
       "label": "Archive edition",
-      "voice": "Old Trucker Girl",
-      "format": "text",
+      "voice": "Lee",
+      "format": "audio",
       "intro": "This is Factualism News, archive edition for Monday, 30 November 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
       "stories": [
         {
@@ -419,7 +434,12 @@
           ]
         }
       ],
-      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page.",
+      "guestPresenter": true,
+      "audio": "audio/2026-11-30-archive.mp3",
+      "durationSeconds": 213.456,
+      "audioSha256": "cb8d08c1ad115f63927d0d2b89b2bd2cb5d2e8e28ee5f98f12c269b1517919bb",
+      "transcriptSha256": "c129e3d5ae27d62b372df00f22f380dd8e1409271b69c3167bd908726f105ca5"
     },
     {
       "id": "2026-11-29-archive",
