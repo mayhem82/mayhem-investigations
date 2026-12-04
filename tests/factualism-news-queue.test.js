@@ -112,12 +112,13 @@ test('Play queue navigation preserves active week playback, while explicit editi
       {id:'2026-11-29-archive',publishedDate:'2026-11-29',format:'text',label:'Sunday',stories:[]},
       {id:'2026-11-28-archive',publishedDate:'2026-11-28',format:'text',label:'Saturday',stories:[]},
       {id:'2026-11-27-archive',publishedDate:'2026-11-27',format:'text',label:'Friday archive',stories:[]}];
+    const published=[...editions];let reloads=0;location.reload=()=>reloads++;
     vm.runInNewContext(code,{document:{getElementById:get,createElement:make,createTextNode:make,querySelectorAll:()=>[],addEventListener(k,fn){events[k]=fn;}},
       window:{addEventListener(k,fn){events[k]=fn;}},location,Date:StationDate,setInterval(fn){tick=fn;},
       history:{replaceState(_state,_title,next){location.hash=next;}},Event:class{constructor(type){this.type=type;}},
-      fetch:async name=>({ok:true,json:async()=>name==='editions.json'?{editions}:name==='community.json'?{items:[]}:{} })});
+      fetch:async name=>({ok:true,json:async()=>name==='editions.json'?{editions:[...published]}:name==='community.json'?{items:[]}:{} })});
     await new Promise(setImmediate);
-    return {get,advance(utc,event){now=utc;if(event)events[event]();else tick();},navigate(next){location.hash=next;events.hashchange();}};
+    return {get,publish(e){published.push(e);},reloads:()=>reloads,advance(utc,event){now=utc;if(event)events[event]();else tick();},navigate(next){location.hash=next;events.hashchange();}};
   }
   const {get,navigate}=await setup('#latest');
   assert.equal(get('audio').src,'friday.mp3','a fresh link still opens the latest edition');
@@ -131,6 +132,21 @@ test('Play queue navigation preserves active week playback, while explicit editi
   assert.match(get('week-play-status').textContent,/1 of 5/);
   navigate('#2026-11-30-archive');
   assert.equal(get('audio').pauseCount,paused,'back to the current day does not reload audio');
+  assert.equal(get('new-edition').dataset.found,undefined);
+  const bulletin={id:'2026-12-05-daily',publishedDate:'2026-12-05',format:'audio',audio:'saturday.mp3',stories:[]};
+  // Make a genuine manifest change while the Monday clip is still playing.
+  // The notice must not load a new player or alter its progress.
+  const ongoing=await setup('#latest','2026-12-04T22:59:30Z');
+  ongoing.get('audio').play();
+  const playing=ongoing.get('audio').pauseCount;
+  ongoing.publish(bulletin);
+  ongoing.advance('2026-12-04T23:00:00Z','focus');await new Promise(setImmediate);
+  assert.equal(ongoing.get('new-edition').hidden,false);
+  assert.equal(ongoing.get('audio').src,'friday.mp3');
+  assert.equal(ongoing.get('audio').pauseCount,playing);
+  assert.equal(ongoing.reloads(),0);
+  ongoing.get('load-latest-editions').fire('click');
+  assert.equal(ongoing.reloads(),1);
   get('closing-song').fire('ended');
   assert.equal(get('audio').src,'tuesday.mp3');
   assert.match(get('week-play-status').textContent,/2 of 5/);

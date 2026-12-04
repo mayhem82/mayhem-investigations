@@ -32,6 +32,10 @@ test('dated archive deep links select the original audio without autoplay and su
   const code=fs.readFileSync(path.join(root,'factualism-news-archive/archive.js'),'utf8');
   const edition={id:'2026-11-30-archive',publishedDate:'2026-11-30',label:'30 November',audio:'audio/monday.mp3',voice:'Lee',guestPresenter:true,stories:[],intro:'Intro',outro:'Outro'};
   const written={id:'2026-11-29-archive',publishedDate:'2026-11-29',label:'29 November',stories:[]};
+  const local={programme:{date:'2026-11-30',audio:'audio/local.mp3',itemIds:['said'],intro:'Local intro',outro:'Local outro'},items:[
+    {id:'said',date:'2026-11-30',title:'Recorded local story',text:'Recorded text',sources:['https://example.org/recorded']},
+    {id:'extra',date:'2026-11-30',title:'Written local notice',text:'This was not read',sources:['https://example.org/additional']}
+  ]};
   let now='2026-12-06T13:00:00Z', tick, hashChange;
   class StationDate extends Date{constructor(...args){super(...(args.length?args:[now]));}}
   const nodes=new Map();
@@ -46,19 +50,27 @@ test('dated archive deep links select the original audio without autoplay and su
   const location={hash:'#'+edition.id};
   vm.runInNewContext(code,{Date:StationDate,location,document:{getElementById:id=>id.endsWith('-archive')?null:get(id),createElement:make,addEventListener(){}},
     window:{addEventListener(_name,fn){hashChange=fn;}},Event:class{},URL,setInterval(fn){tick=fn;},
-    fetch:async url=>({ok:true,json:async()=>url.endsWith('editions.json')?{editions:[edition,written]}:{}})});
+    fetch:async url=>({ok:true,json:async()=>url.endsWith('editions.json')?{editions:[edition,written]}:url.endsWith('/2026-11-30.json')?local:{}})});
   await new Promise(setImmediate);
   const audio=get('audio');
   assert.equal(audio.src,'../factualism-audit/news/audio/monday.mp3');
   assert.match(get('edition-meta').textContent,/AI guest presenter: Lee/);
   assert.equal(audio.playCount,0);
   assert.equal(get('edition-text').children[0].textContent,'Intro');
+  const notes=get('local-source-notes').children;
+  assert.equal(get('local-sources').hidden,false);
+  assert.equal(notes[3].children[1].textContent,'Recorded local story');
+  assert.equal(notes[3].children[3].children[1].children[0].href,'https://example.org/recorded');
+  assert.equal(notes[5].textContent,'Additional notices · Not in the recording');
+  assert.equal(notes[6].children[1].textContent,'Written local notice');
   audio.play();
   const pauses=audio.pauseCount;
   now='2026-12-07T13:00:00Z';tick();await new Promise(setImmediate);
   assert.equal(audio.pauseCount,pauses);
   location.hash='#'+written.id;hashChange();
   assert.equal(audio.src,undefined);
+  assert.equal(get('local-sources').hidden,true);
+  assert.deepEqual(get('local-source-notes').children,[]);
   assert.equal(get('player').hidden,true);
   assert.match(get('play-status').textContent,/No audio was published/);
 });

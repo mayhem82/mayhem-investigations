@@ -59,7 +59,7 @@ function radioInstall(win,nav,doc){
 if(typeof module!=='undefined')module.exports=radioInstall;
 if(typeof window!=='undefined')radioInstall(window,navigator,document);
 </script>
-<script src="news.js?v=separate-archive-2" defer></script>
+<script src="news.js?v=next-edition-1" defer></script>
 <script src="queue-music.js?v=archive-queue-2" defer></script>
 </head>
 <body>
@@ -86,6 +86,7 @@ if(typeof window!=='undefined')radioInstall(window,navigator,document);
 <p id="selected-archive-label" class="meta" hidden>Selected from the archive: <span id="selected-archive-date"></span>. <a id="standalone-archive-edition" href="../../factualism-news-archive/">Open in the archive site</a>.</p>
 <label id="programme-edition-label" for="programme-edition">Choose a recent edition</label><select id="programme-edition" aria-label="Choose Factualism News edition"></select>
 <p id="status" role="status">Loading the edition…</p>
+<p id="new-edition" role="status" hidden>A new edition or recording is available. <button id="load-latest-editions" type="button" style="font:inherit;min-height:44px">Open the latest edition</button></p>
 <div id="week-listen" hidden><button id="play-from-monday" type="button" style="font:inherit;min-height:44px">Play week from Monday</button> <button id="play-from-oldest" type="button" style="font:inherit;min-height:44px">Play recent editions</button> <button id="stop-week" type="button" hidden style="font:inherit;min-height:44px">Stop week playback</button><p id="week-play-status" role="status"></p></div>
 <p id="programme-playing" role="status">Press Play to start. Nothing autoplays on opening.</p>
 <label for="speed">Playback speed</label><select id="speed"><option value=".75">0.75× (slower)</option><option value=".9">0.9×</option><option value="1" selected>1× (original)</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5× (faster)</option></select>

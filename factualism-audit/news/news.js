@@ -175,10 +175,31 @@ function selectEdition(e,editions){
   const refresh=()=>programmeWindow(editions);
   refresh();
   bindWeek(editions);
-  // Reclassify at the NSW date change without replacing the currently playing edition.
-  setInterval(refresh,15000);
-  document.addEventListener('visibilitychange',refresh);
-  window.addEventListener('focus',refresh);
+  // Discover newly published editions without changing the current URL, clip or playback position.
+  const signature=rows=>JSON.stringify(rows.map(e=>[e.id,e.audio??null,e.transcriptSha256??null,e.corrects??[]]).sort((a,b)=>a[0].localeCompare(b[0])));
+  const loaded=signature(editions);
+  let lastCheck=new Date().getTime(), checking=false;
+  async function checkForEdition(){
+    if(document.hidden||checking||get('new-edition').dataset.found)return;
+    checking=true;lastCheck=new Date().getTime();
+    try{
+      const {editions:latest}=await json('editions.json');
+      if(Array.isArray(latest)&&latest.length&&signature(latest)!==loaded){
+        const notice=get('new-edition');notice.dataset.found='yes';notice.hidden=false;
+      }
+    }catch{}finally{checking=false;}
+  }
+  const foreground=()=>{refresh();if(!document.hidden)void checkForEdition();};
+  setInterval(()=>{
+    const before=stationDay;refresh();
+    if(before!==stationDay||new Date().getTime()-lastCheck>=120000)void checkForEdition();
+  },15000);
+  document.addEventListener('visibilitychange',foreground);
+  window.addEventListener('focus',foreground);
+  get('load-latest-editions').addEventListener('click',()=>{
+    history.replaceState(null,'','#latest');
+    location.reload();
+  });
   picker.addEventListener('change',()=>{if(weekIndex>=0)stopWeek('Week playback stopped when you changed edition.');location.hash=picker.value;});
   const open=()=>{
     const id=location.hash.slice(1);

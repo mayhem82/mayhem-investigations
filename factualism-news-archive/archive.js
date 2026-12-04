@@ -82,7 +82,29 @@ async function start(){
     }
     return details;
   }
+  function showLocalNotes(snapshot,p){
+    const section=get('local-sources'),notes=get('local-source-notes');
+    section.hidden=false;
+    notes.append(make('p',fmt(p.date)+' · Original source notes. Not a current notice or alert service.'));
+    const byId=new Map((snapshot.items??[]).map(item=>[item.id,item]));
+    const recorded=new Set(p.itemIds??[]);
+    const card=item=>{
+      const article=make('article');
+      article.append(make('p',[fmt(item.date),item.category,item.publisher].filter(Boolean).join(' · ')),make('h3',item.title),make('p',item.text),sources(item.sources));
+      return article;
+    };
+    notes.append(make('h3','From the recorded programme'),make('p',p.intro));
+    for(const id of recorded){const item=byId.get(id);if(item)notes.append(card(item));}
+    if(recorded.size&&!snapshot.items?.length)notes.append(make('p','The dated source entries were not preserved with this recording.'));
+    notes.append(make('p',p.outro));
+    const additional=[...byId.values()].filter(item=>!recorded.has(item.id));
+    if(additional.length){
+      notes.append(make('h3','Additional notices · Not in the recording'));
+      for(const item of additional)notes.append(card(item));
+    }
+  }
   function clearLocal(){
+    get('local-sources').hidden=true;get('local-source-notes').replaceChildren();
     for(const id of ['community-player','radio-parts','wielded-derangement','local-notices-track'])get(id).hidden=true;
     for(const id of ['community-audio','community-stories-audio','local-notices-audio']){
       const m=get(id);m.removeAttribute('src');m.dataset.programmeDate='';m.load();
@@ -143,8 +165,14 @@ async function start(){
       for(const r of record.reports){const row=make('li');row.append(link('../factualism-audit/'+(r.path||'#'+r.id),r.id+' · '+(r.title??'Metadata only')));list.append(row);}
       details.append(list);coverage.append(details);
     });
-    if(playable)Promise.all([optional(NEWS+'programmes/'+date+'.json'),currentLocal]).then(([historical,current])=>{
-      if(token===revision)applyLocal(programmeForDate(historical,date)||programmeForDate(current,date));
+    Promise.all([optional(NEWS+'programmes/'+date+'.json'),currentLocal]).then(([historical,current])=>{
+      if(token!==revision)return;
+      const snapshot=programmeForDate(historical,date)?historical:current;
+      const p=programmeForDate(snapshot,date);
+      if(p){
+        showLocalNotes(snapshot,p);
+        if(playable)applyLocal(p);
+      }
     });
     for(const a of archiveList.querySelectorAll('[data-edition]')){
       if(a.dataset.edition===e.id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
