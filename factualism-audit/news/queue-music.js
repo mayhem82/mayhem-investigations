@@ -1,4 +1,32 @@
 'use strict';
+function renderBulletinChapters(edition,player,prefix=''){
+  const panel=document.getElementById('bulletin-chapters');
+  if(!panel)return;
+  panel.replaceChildren();panel.hidden=true;
+  const radio=edition?.radioBulletin;
+  if(!radio?.parts?.length)return;
+  panel.hidden=false;
+  const hint=document.createElement('p');
+  hint.textContent='Three parts, with two short station breaks. Play from the start or jump to a part:';
+  panel.append(hint);
+  const row=document.createElement('div');
+  row.style.cssText='display:flex;flex-wrap:wrap;gap:.5rem';
+  for(const [i,part] of radio.parts.entries()){
+    const b=document.createElement('button');b.type='button';
+    const time=s=>{const seconds=Math.round(s);return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');};
+    b.textContent='Part '+(i+1)+' · '+time(part.durationSeconds);
+    b.addEventListener('click',()=>{
+      const seek=()=>{if(player.dataset.editionDate===edition.publishedDate)player.currentTime=part.startSeconds;};
+      if(player.readyState>=1)seek();else player.addEventListener('loadedmetadata',seek,{once:true});
+      player.play()?.catch(()=>{});
+    });
+    row.append(b);
+  }
+  panel.append(row);
+  const foot=document.createElement('p'),dl=document.createElement('a');
+  dl.href=prefix+edition.audio;dl.textContent='Download the original without station breaks';dl.download='';
+  foot.append(dl);panel.append(foot);
+}
 const datedMusic={'2026-12-05':[["We Build the Bridge (Remastered)","3:16","we-build-the-bridge-remastered.mp3","21d35b996cc8b5c21a601adf480a54284d7553ab3e0ad994de6a88c96a401ff5"],["Light Against the Grey (Remastered)","4:04","light-against-the-grey-remastered.mp3","e9f38d8c5b1017f11e19c92cc0d6bffc34c9f1024cfabfeb0d07db7137c092fd"]]};
 function musicForEdition(date){return datedMusic[date]??null;}
 function bindEditionSongs(bulletin,players){

@@ -135,7 +135,7 @@ async function start(){
     clearLocal();
     audio.removeAttribute('src');audio.load();
     get('presentation').hidden=!e;get('transcript').hidden=!e;
-    if(!e)return;
+    if(!e){renderBulletinChapters(null,audio,NEWS);return;}
     const correction=all.find(x=>(x.corrects??[]).includes(e.id));
     const playable=Boolean(e.audio&&!correction);
     const date=e.publishedDate;
@@ -148,7 +148,8 @@ async function start(){
     get('music').hidden=!(playable||hasDatedMusic);
     if(hasDatedMusic)get('wielded-derangement').hidden=false;
     get('play-status').textContent=playable?'Original recording. Press Play to listen.':correction?'This edition was superseded. The original text is retained below.':'Written presentation only. No audio was published.';
-    if(playable){audio.src=NEWS+e.audio;get('download').href=NEWS+e.audio;setSpeed();}
+    if(playable){audio.src=NEWS+(e.radioBulletin?.audio??e.audio);get('download').href=audio.src;setSpeed();}
+    renderBulletinChapters(playable?e:null,audio,NEWS);
     const body=get('edition-text');
     body.replaceChildren(make('p',e.intro));
     if(correction){const p=make('p');p.append(link(NEWS+'#'+correction.id,'Read the later correction'));body.prepend(p);}

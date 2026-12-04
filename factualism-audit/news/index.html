@@ -59,8 +59,8 @@ function radioInstall(win,nav,doc){
 if(typeof module!=='undefined')module.exports=radioInstall;
 if(typeof window!=='undefined')radioInstall(window,navigator,document);
 </script>
-<script src="news.js?v=dec5-notes-1" defer></script>
-<script src="queue-music.js?v=dated-music-2" defer></script>
+<script src="queue-music.js?v=bulletin-parts-1" defer></script>
+<script src="news.js?v=bulletin-parts-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#latest">Skip to the latest edition</a>
@@ -91,7 +91,7 @@ if(typeof window!=='undefined')radioInstall(window,navigator,document);
 <p id="programme-playing" role="status">Press Play to start. Nothing autoplays on opening.</p>
 <label for="speed">Playback speed</label><select id="speed"><option value=".75">0.75× (slower)</option><option value=".9">0.9×</option><option value="1" selected>1× (original)</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option><option value="1.5">1.5× (faster)</option></select>
 <ol id="programme-queue" class="guide" aria-label="Playback order">
-<li id="bulletin-track"><h3>Factualism bulletin</h3><div class="player" id="player" hidden><audio id="audio" controls preload="metadata" aria-label="Play Factualism News"></audio><p><a id="download" download>Download bulletin</a></p><p id="music-after-note" role="status"></p><a href="#music" id="music-after-link" hidden>Go to the first song</a></div>
+<li id="bulletin-track"><h3>Factualism bulletin</h3><div class="player" id="player" hidden><audio id="audio" controls preload="metadata" aria-label="Play Factualism News"></audio><p><a id="download" download>Download bulletin</a></p><div id="bulletin-chapters" aria-label="Bulletin parts" hidden></div><p id="music-after-note" role="status"></p><a href="#music" id="music-after-link" hidden>Go to the first song</a></div>
 <p id="bulletin-unavailable" hidden>Narration pending. <a href="#edition-text">Read the full edition</a>.</p></li>
 <li id="music"><h3>Read the Fine Print</h3><p class="meta">ARCHITECT of MAYHEM · 3:56</p><audio id="closing-song" controls preload="none" aria-label="Play Read the Fine Print"><source src="music/read-the-fine-print.mp3" type="audio/mpeg"></audio><p><a href="music/read-the-fine-print.mp3" download>Download song</a></p><p id="community-after-note" role="status"></p><a href="#radio-parts" id="community-after-link" hidden>Go to community audio</a></li>
 <li id="radio-parts"><h3>Community stories</h3><p id="stories-unavailable">No community recording for this edition.</p><audio id="community-stories-audio" controls preload="none" aria-label="Play community stories" hidden></audio><p id="interlude-note" role="status"></p><a href="#wielded-derangement" id="interlude-link" hidden>Go to the second song</a></li>

@@ -231,7 +231,29 @@
       "audio": "audio/2026-12-05-daily.mp3",
       "durationSeconds": 707.265306,
       "audioSha256": "8c01572e34605ff2e928d25ad28c42bf9850c6af44a078136053ab2276e7ae2d",
-      "transcriptSha256": "e51a84dcadf3ebc016fd926defe9e23def7f664b077673752bd6a8f208a8093f"
+      "transcriptSha256": "e51a84dcadf3ebc016fd926defe9e23def7f664b077673752bd6a8f208a8093f",
+      "radioBulletin": {
+        "audio": "audio/2026-12-05-daily-radio.mp3",
+        "audioSha256": "4dc4b908e660c556e5836306906d52f816590f9b11a414d85750d15e49c86be3",
+        "durationSeconds": 721.528163,
+        "breakSeconds": 7.12415,
+        "breakLabel": "Factualism News station promo",
+        "breakVoice": "Lee",
+        "parts": [
+          {
+            "startSeconds": 0,
+            "durationSeconds": 241.24
+          },
+          {
+            "startSeconds": 248.36415,
+            "durationSeconds": 249.96999999999997
+          },
+          {
+            "startSeconds": 505.4583,
+            "durationSeconds": 216.05530600000003
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-04-daily",

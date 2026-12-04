@@ -156,8 +156,9 @@ function selectEdition(e,editions){
   const hasAudio=typeof e.audio==='string'&&!announcedCorrection;
   get('player').hidden=!hasAudio;
   get('bulletin-unavailable').hidden=hasAudio;
-  if(hasAudio){audio.src=e.audio;get('download').href=e.audio;setSpeed();}
+  if(hasAudio){audio.src=e.radioBulletin?.audio??e.audio;get('download').href=e.radioBulletin?.audio??e.audio;setSpeed();}
   else{audio.removeAttribute('src');audio.load();}
+  renderBulletinChapters(hasAudio?e:null,audio);
   get('edition-heading').textContent=e.label;
   get('edition-meta').textContent=date(e.publishedDate)+' · '+(hasAudio?(e.guestPresenter?'AI guest presenter: ':'Read by ')+e.voice:'Written edition');
   status.textContent=announcedCorrection?'Superseded by a later correction.':hasAudio?'On-demand recording available.':'Full written edition available. Narration has not been published yet.';
@@ -176,7 +177,7 @@ function selectEdition(e,editions){
   refresh();
   bindWeek(editions);
   // Discover newly published editions without changing the current URL, clip or playback position.
-  const signature=rows=>JSON.stringify(rows.map(e=>[e.id,e.audio??null,e.transcriptSha256??null,e.corrects??[]]).sort((a,b)=>a[0].localeCompare(b[0])));
+  const signature=rows=>JSON.stringify(rows.map(e=>[e.id,e.audio??null,e.transcriptSha256??null,e.radioBulletin?.audioSha256??null,e.corrects??[]]).sort((a,b)=>a[0].localeCompare(b[0])));
   const loaded=signature(editions);
   let lastCheck=new Date().getTime(), checking=false;
   async function checkForEdition(){

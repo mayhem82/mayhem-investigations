@@ -120,3 +120,16 @@ test('5 December has its own two verified music masters and leaves other dates u
     assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,'music',file))).digest('hex'),sha);
   }
 });
+
+test('the Saturday radio cut has three navigable sections without replacing the original',()=>{
+  const e=get(path.join(news,'editions.json')).editions.find(e=>e.id==='2026-12-05-daily');
+  const r=e.radioBulletin;
+  assert.equal(r.parts.length,3);
+  assert.equal(r.parts[0].startSeconds,0);
+  assert.equal(e.audio,'audio/2026-12-05-daily.mp3');
+  assert.notEqual(r.audio,e.audio);
+  assert.ok(r.parts.every(p=>p.durationSeconds>190&&p.durationSeconds<270));
+  for(let i=1;i<3;i++)assert.ok(r.parts[i].startSeconds>r.parts[i-1].startSeconds+r.parts[i-1].durationSeconds);
+  assert.ok(Math.abs(r.durationSeconds-e.durationSeconds-2*r.breakSeconds)<.3);
+  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,r.audio))).digest('hex'),r.audioSha256);
+});
