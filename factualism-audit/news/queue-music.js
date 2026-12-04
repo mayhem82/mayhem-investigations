@@ -1,4 +1,26 @@
 'use strict';
+const datedMusic={'2026-12-05':[["We Build the Bridge (Remastered)","3:16","we-build-the-bridge-remastered.mp3","21d35b996cc8b5c21a601adf480a54284d7553ab3e0ad994de6a88c96a401ff5"],["Light Against the Grey (Remastered)","4:04","light-against-the-grey-remastered.mp3","e9f38d8c5b1017f11e19c92cc0d6bffc34c9f1024cfabfeb0d07db7137c092fd"]]};
+function musicForEdition(date){return datedMusic[date]??null;}
+function bindEditionSongs(bulletin,players){
+  const defaults=players.map(player=>{
+    const row=player.closest('li');
+    return {player,heading:row.querySelector('h3'),meta:row.querySelector('.meta'),download:row.querySelector('a[download]')};
+  }).map(x=>({...x,title:x.heading.textContent,description:x.meta.textContent,label:x.player.getAttribute('aria-label'),url:x.download.href}));
+  let previous=null;
+  bulletin.addEventListener('radioeditionchange',()=>{
+    const tracks=musicForEdition(bulletin.dataset.editionDate);
+    if(tracks===previous)return;previous=tracks;
+    defaults.forEach((x,i)=>{
+      const item=tracks?.[i];
+      const url=item?new URL(item[2],x.url).href:x.url;
+      x.heading.textContent=item?item[0]:x.title;
+      x.meta.textContent=item?'ARCHITECT of MAYHEM · '+item[1]:x.description;
+      x.player.dataset.trackTitle=x.heading.textContent;
+      x.player.setAttribute('aria-label',item?'Play '+item[0]:x.label);
+      x.player.src=url;x.download.href=url;
+    });
+  });
+}
 function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,localFallback,parts){
   if(!bulletin||!song||!notice||!fallback)return;
   let nextDate='',resumeDate='',editionRevision=0;
@@ -13,7 +35,7 @@ function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,local
   stories?.addEventListener('ended',()=>{
     if(!interlude||!ready(stories,stories.dataset.programmeDate)||bulletin.dataset.editionDate!==stories.dataset.programmeDate)return;
     resumeDate=stories.dataset.programmeDate;
-    start(interlude,interludeNote,interludeLink,'The community stories have ended. Tap to play Wielded Derangement.');
+    start(interlude,interludeNote,interludeLink,'The community stories have ended. Tap to play '+(interlude.dataset.trackTitle||'Wielded Derangement')+'.');
   });
   interlude?.addEventListener('ended',()=>{
     const date=resumeDate;resumeDate='';
@@ -42,7 +64,7 @@ function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,local
   bulletin.addEventListener('ended',()=>{
     if(!bulletin.getAttribute('src')||bulletin.closest('[hidden]'))return;
     nextDate=bulletin.dataset.editionDate??'';
-    start(song,notice,fallback,'The bulletin has ended. Tap to play Read the Fine Print.');
+    start(song,notice,fallback,'The bulletin has ended. Tap to play '+(song.dataset.trackTitle||'Read the Fine Print')+'.');
   });
   song.addEventListener('ended',()=>{
     if(bulletin.dataset.editionDate!==nextDate)return;
@@ -54,9 +76,10 @@ function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,local
     start(next,localNotice,localFallback,'The song has ended. Tap to play Around the Macleay.');
   });
 }
-if(typeof module!=='undefined')module.exports={wireAfterBulletin};
+if(typeof module!=='undefined')module.exports={wireAfterBulletin,musicForEdition};
 if(typeof document!=='undefined'){
   const get=id=>document.getElementById(id);
+  bindEditionSongs(get('audio'),[get('closing-song'),get('second-song')]);
   wireAfterBulletin(get('audio'),get('closing-song'),get('music-after-note'),get('music-after-link'),get('community-audio'),get('community-after-note'),get('community-after-link'),{
     stories:get('community-stories-audio'),interlude:get('second-song'),notices:get('local-notices-audio'),
     interludeNote:get('interlude-note'),interludeLink:get('interlude-link'),

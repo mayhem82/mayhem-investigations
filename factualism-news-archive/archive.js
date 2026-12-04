@@ -129,6 +129,7 @@ async function start(){
     if(e===selected)return;
     selected=e;
     const token=++revision;
+    audio.dataset.editionDate=e?.publishedDate??'';
     audio.dispatchEvent(new Event('radioeditionchange'));
     for(const id of mediaIds)get(id).pause();
     clearLocal();
@@ -143,7 +144,9 @@ async function start(){
     get('edition-meta').textContent=fmt(date)+' · '+(playable?(e.guestPresenter?'AI guest presenter: ':'Read by ')+e.voice:correction?'Superseded edition':'Written edition');
     get('original').href=NEWS+'#'+e.id;
     get('player').hidden=!playable;get('bulletin-unavailable').hidden=playable;
-    get('music').hidden=!playable;
+    const hasDatedMusic=Boolean(musicForEdition(date));
+    get('music').hidden=!(playable||hasDatedMusic);
+    if(hasDatedMusic)get('wielded-derangement').hidden=false;
     get('play-status').textContent=playable?'Original recording. Press Play to listen.':correction?'This edition was superseded. The original text is retained below.':'Written presentation only. No audio was published.';
     if(playable){audio.src=NEWS+e.audio;get('download').href=NEWS+e.audio;setSpeed();}
     const body=get('edition-text');

@@ -109,3 +109,14 @@ test('the community recording matches its dated script and ordered source ledger
   assert.equal(crypto.createHash('sha256').update(script).digest('hex'),programme.transcriptSha256);
   assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,programme.audio))).digest('hex'),programme.audioSha256);
 });
+
+test('5 December has its own two verified music masters and leaves other dates unchanged',()=>{
+  const {musicForEdition}=require('../factualism-audit/news/queue-music.js');
+  assert.equal(musicForEdition('2026-12-04'),null);
+  assert.equal(musicForEdition('2026-12-06'),null);
+  const tracks=musicForEdition('2026-12-05');
+  assert.deepEqual(tracks.map(x=>x[0]),["We Build the Bridge (Remastered)","Light Against the Grey (Remastered)"]);
+  for(const [, , file, sha] of tracks){
+    assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,'music',file))).digest('hex'),sha);
+  }
+});

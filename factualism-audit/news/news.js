@@ -5,7 +5,7 @@ let currentDate='',communityProgramme=null,coverage=null;
 const mediaNames={'audio':'Factualism bulletin','closing-song':'Read the Fine Print','community-stories-audio':'Community stories','second-song':'Wielded Derangement','local-notices-audio':'Public notices, events, Police and SES','community-audio':'Uncut Around the Macleay'};
 for(const [id,label] of Object.entries(mediaNames)){
   const media=get(id);const row=media.closest('li');
-  media.addEventListener('playing',()=>{for(const li of document.querySelectorAll('#programme-queue [aria-current]'))li.removeAttribute('aria-current');row?.setAttribute('aria-current','true');get('programme-playing').textContent='Playing: '+label;});
+  media.addEventListener('playing',()=>{for(const li of document.querySelectorAll('#programme-queue [aria-current]'))li.removeAttribute('aria-current');row?.setAttribute('aria-current','true');get('programme-playing').textContent='Playing: '+(media.dataset.trackTitle||label);});
   for(const k of ['pause','ended','error'])media.addEventListener(k,()=>{row?.removeAttribute('aria-current');if(!Object.keys(mediaNames).some(id=>!get(id).paused&&!get(id).ended))get('programme-playing').textContent='Not playing. Choose a clip to listen.';});
 }
 const el=(tag,value='',cls)=>{const node=document.createElement(tag);node.textContent=value;if(cls)node.className=cls;return node;};
@@ -148,11 +148,11 @@ function bindWeek(all){
 }
 function selectEdition(e,editions){
   selectedEdition=e;
+  audio.dataset.editionDate=e.publishedDate;
   audio.dispatchEvent(new Event('radioeditionchange'));
   const announcedCorrection=editions.find(other=>(other.corrects??[]).includes(e.id));
   for(const id of Object.keys(mediaNames))get(id).pause();
   currentDate=e.publishedDate;showEditionChoices();showDatedParts();showArchiveAudits();
-  audio.dataset.editionDate=e.publishedDate;
   const hasAudio=typeof e.audio==='string'&&!announcedCorrection;
   get('player').hidden=!hasAudio;
   get('bulletin-unavailable').hidden=hasAudio;
