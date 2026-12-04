@@ -16,3 +16,10 @@ Run `node --test tests/factualism-news.test.js`. The existing Pages deploy uses 
 
 
 The four 30 November–3 December archive editions may use their explicitly assigned AI guest presenters; the texts stay unchanged. The daily voice remains Old Trucker Girl. Guest-presenter names appear on the station for those dated editions only.
+
+
+## Standalone archive
+
+The Factualism News Archive lives at `/mayhem-investigations/factualism-news-archive/`. It reads the same edition manifest and original assets. The station displays the latest seven NSW calendar dates, including today. The archive displays all earlier dates; existing station edition hashes remain valid.
+
+When replacing a published local programme in `community.json`, preserve the existing published JSON (or at least its complete `programme` object inside a JSON object) in `programmes/YYYY-MM-DD.json`. Keep its linked audio in place. The archive uses that dated copy and never substitutes another date's community audio.

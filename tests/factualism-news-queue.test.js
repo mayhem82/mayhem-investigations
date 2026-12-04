@@ -143,11 +143,9 @@ test('Play queue navigation preserves active week playback, while explicit editi
   const ids=()=>rolling.get('programme-edition').children.map(o=>o.value);
   assert.equal(rolling.get('audio').src,'tuesday.mp3','future NSW editions do not appear early');
   assert.ok(ids().includes('2026-11-27-archive'),'27 November is still in the seven-date window');
-  assert.equal(rolling.get('edition-list').children.length,0);
   rolling.advance('2026-12-03T13:00:00Z');
   assert.equal(ids().includes('2026-11-27-archive'),false,'oldest date ages out at NSW midnight');
   assert.ok(ids().includes('2026-12-04-daily'));
-  assert.equal(rolling.get('edition-list').children[0].children[1].children[0].children[0].href,'#2026-11-27-archive');
   rolling.navigate('#2026-11-30-archive');
   rolling.get('audio').play();
   const beforeMidnight=rolling.get('audio').pauseCount;
@@ -155,6 +153,7 @@ test('Play queue navigation preserves active week playback, while explicit editi
   assert.equal(rolling.get('audio').pauseCount,beforeMidnight,'midnight does not pause the selected programme');
   assert.equal(rolling.get('audio').src,'monday.mp3');
   assert.equal(rolling.get('selected-archive-label').hidden,false);
+  assert.equal(rolling.get('standalone-archive-edition').href,'../factualism-news-archive/#2026-11-30-archive');
   rolling.navigate('#latest');
   assert.equal(rolling.get('audio').src,'friday.mp3');
   assert.equal(ids().includes('2026-11-30-archive'),false);

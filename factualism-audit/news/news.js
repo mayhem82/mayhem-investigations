@@ -78,7 +78,10 @@ function showEditionChoices(){
   else if(recent.length)picker.value=recent[0].id;
   const archived=older.includes(selectedEdition);
   get('selected-archive-label').hidden=!archived;
-  if(archived)get('selected-archive-date').textContent=date(selectedEdition.publishedDate);
+  if(archived){
+    get('selected-archive-date').textContent=date(selectedEdition.publishedDate);
+    get('standalone-archive-edition').href='../factualism-news-archive/#'+selectedEdition.id;
+  }
 }
 function programmeWindow(all,today=sydneyDay()){
   if(stationDay===today)return;
@@ -89,7 +92,6 @@ function programmeWindow(all,today=sydneyDay()){
   showEditionChoices();
   get('recent-dates').textContent=date(cutoff)+' to '+date(today)+' · NSW local dates';
   get('recent-empty').hidden=recent.length>0;
-  get('archive-empty').hidden=older.length>0;
   const first=recent.at(-1)?.publishedDate;
   const last=recent[0]?.publishedDate;
   const monday=currentMonday(today);
@@ -98,24 +100,6 @@ function programmeWindow(all,today=sydneyDay()){
   if(first)from.textContent='Play recent editions from '+date(first);
   weekButton.hidden=!last||last<monday;
   get('week-listen').hidden=!recent.length&&weekIndex<0;
-  const list=get('edition-list'), months=new Map();
-  list.replaceChildren();
-  for(const e of older){
-    const month=e.publishedDate.slice(0,7);
-    if(!months.has(month))months.set(month,[]);
-    months.get(month).push(e);
-  }
-  for(const [month,entries] of months){
-    const group=el('details','','archive-month');
-    group.open=list.childElementCount===0;
-    const label=new Intl.DateTimeFormat('en-AU',{month:'long',year:'numeric',timeZone:'Australia/Sydney'}).format(new Date(month+'-15T12:00:00Z'));
-    group.append(el('summary',label+' ('+entries.length+')'));
-    const rows=el('ul','','guide');
-    for(const e of entries){
-      const row=el('li');row.append(anchor('#'+e.id,date(e.publishedDate)+' · '+e.label),el('span',e.audio?' · Audio and transcript':' · Written edition','meta'));rows.append(row);
-    }
-    group.append(rows);list.append(group);
-  }
 }
 function currentMonday(today){
   const day=new Date(today+'T12:00:00Z');

@@ -8,7 +8,7 @@
 <link rel="manifest" href="./manifest.webmanifest?v=radio-install-2">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/news-bush-192.png">
 <link rel="stylesheet" href="news.css">
-<style>#programme-queue li{padding:.75rem 0;border-bottom:1px solid #ffffff35}#programme-queue h3{margin:.2rem 0 .45rem}#programme-queue audio,#community-player audio{width:100%;max-width:36rem}#programme-edition{display:block;min-height:44px;max-width:100%;font:inherit;margin:.35rem 0}#programme-queue li[aria-current="true"] h3::after{content:" · Playing"}#programme-queue a{overflow-wrap:anywhere}#archive-audits a{overflow-wrap:anywhere}.archive-month{margin:.7rem 0}.archive-month summary{padding:.6rem .25rem;min-height:44px;cursor:pointer}.archive-month li a{display:inline-block;padding:.45rem 0}</style>
+<style>#programme-queue li{padding:.75rem 0;border-bottom:1px solid #ffffff35}#programme-queue h3{margin:.2rem 0 .45rem}#programme-queue audio,#community-player audio{width:100%;max-width:36rem}#programme-edition{display:block;min-height:44px;max-width:100%;font:inherit;margin:.35rem 0}#programme-queue li[aria-current="true"] h3::after{content:" · Playing"}#programme-queue a{overflow-wrap:anywhere}#archive-audits a{overflow-wrap:anywhere}</style>
 <script>
 'use strict';
 function radioInstall(win,nav,doc){
@@ -59,7 +59,7 @@ function radioInstall(win,nav,doc){
 if(typeof module!=='undefined')module.exports=radioInstall;
 if(typeof window!=='undefined')radioInstall(window,navigator,document);
 </script>
-<script src="news.js?v=rolling-archive-1" defer></script>
+<script src="news.js?v=separate-archive-1" defer></script>
 <script src="queue-music.js?v=archive-queue-2" defer></script>
 </head>
 <body>
@@ -76,14 +76,14 @@ if(typeof window!=='undefined')radioInstall(window,navigator,document);
 <p>Station link: <a id="station-url" style="overflow-wrap:anywhere;user-select:text" href="https://mayhem82.github.io/mayhem-investigations/factualism-audit/news/">https://mayhem82.github.io/mayhem-investigations/factualism-audit/news/</a></p>
 <p id="share-radio-status" role="status" aria-live="polite"></p>
 </section>
-<nav aria-label="Sections"><a href="#latest">Play queue</a><a href="#local">Around the Macleay</a><a href="#schedule">Radio guide</a><a href="#music">Music</a><a href="#editions">Edition archive</a><a href="#continuity">Coverage and continuity</a><a href="../">Full audit archive</a></nav>
+<nav aria-label="Sections"><a href="#latest">Play queue</a><a href="#local">Around the Macleay</a><a href="#schedule">Radio guide</a><a href="#music">Music</a><a href="../factualism-news-archive/">Archive site</a><a href="#continuity">Coverage and continuity</a><a href="../">Full audit archive</a></nav>
 </div></header>
 <main id="main" class="wrap">
 <section id="latest" aria-labelledby="latest-heading">
 <div class="sectionline"><h2 id="latest-heading">Now playing &amp; queue</h2><span class="badge">Daily programme · 10 am NSW</span></div>
 <p id="recent-dates" class="meta">Last seven NSW dates, including today.</p>
-<p id="recent-empty" hidden>No recent editions. <a href="#editions">Browse older presentations</a>.</p>
-<p id="selected-archive-label" class="meta" hidden>Selected from the archive: <span id="selected-archive-date"></span>. <a href="#editions">Back to older presentations</a>.</p>
+<p id="recent-empty" hidden>No recent editions. <a href="../factualism-news-archive/">Browse older presentations</a>.</p>
+<p id="selected-archive-label" class="meta" hidden>Selected from the archive: <span id="selected-archive-date"></span>. <a id="standalone-archive-edition" href="../factualism-news-archive/">Open in the archive site</a>.</p>
 <label id="programme-edition-label" for="programme-edition">Choose a recent edition</label><select id="programme-edition" aria-label="Choose Factualism News edition"></select>
 <p id="status" role="status">Loading the edition…</p>
 <div id="week-listen" hidden><button id="play-from-monday" type="button" style="font:inherit;min-height:44px">Play week from Monday</button> <button id="play-from-oldest" type="button" style="font:inherit;min-height:44px">Play recent editions</button> <button id="stop-week" type="button" hidden style="font:inherit;min-height:44px">Stop week playback</button><p id="week-play-status" role="status"></p></div>
@@ -122,13 +122,9 @@ if(typeof window!=='undefined')radioInstall(window,navigator,document);
 <li><strong>6 pm · Evening replay.</strong> The day’s programme, followed by a dated archive story when available.</li>
 </ul><p>The station’s music is available on demand below. It is not on live rotation yet.</p>
 </section>
-<section id="editions" aria-labelledby="editions-heading">
-<h2 id="editions-heading">Edition archive · Older presentations</h2>
-<p>Presentations older than the last seven NSW dates move here at midnight. Open any date to play its original recording if available, or read its transcript and sources.</p>
-<p id="archive-empty" hidden>No presentations older than seven NSW dates yet.</p>
-<div id="edition-list"></div>
-<p>Original audit reports and evidence stay in the <a href="../">full audit archive</a>.</p>
-</section>
+<section id="editions" aria-labelledby="editions-heading"><h2 id="editions-heading">Older presentations</h2>
+<p>The archive has its own site. It keeps the original recordings, transcripts and sources as editions leave the seven-day station window.</p>
+<p><a href="../factualism-news-archive/">Open the Factualism News Archive</a></p></section>
 <footer><p id="radio-status">Continuous live radio is not connected. Recorded editions can be played here once published.</p><p>Corrections are dated and linked to the earlier edition. Primary source links remain visible in each story.</p></footer>
 </main>
 <script>
