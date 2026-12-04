@@ -134,8 +134,10 @@ function selectEdition(e,editions){
   const open=()=>{
     const id=location.hash.slice(1);
     const selected=editions.find(e=>e.id===id);
-    if(selected){selectEdition(selected,editions);get('latest').scrollIntoView();}
-    else if(!get('edition-heading').textContent||id==='latest'){selectEdition(editions[0],editions);}
+    if(selected){
+      if(selected!==selectedEdition)selectEdition(selected,editions);
+      get('latest').scrollIntoView();
+    }else if(!selectedEdition||(id==='latest'&&weekIndex<0)){selectEdition(editions[0],editions);}
   };
   window.addEventListener('hashchange',()=>{if(weekIndex>=0&&editions.some(e=>e.id===location.hash.slice(1)&&e.id!==selectedEdition?.id))stopWeek('Week playback stopped when you changed edition.');open();});open();
 })().catch(()=>{status.textContent='The edition could not load. The full audit archive is still available.';});

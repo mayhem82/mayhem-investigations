@@ -85,3 +85,53 @@ test('switch away and back invalidates pending work even when the final date mat
   finish(Error('Old request'));await Promise.resolve();
   assert.equal(a.hidden,true);assert.equal(n.textContent,'');
 });
+
+
+test('Play queue navigation preserves active week playback, while explicit edition changes stop it',async()=>{
+  const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+  const code=fs.readFileSync(path.resolve(__dirname,'../factualism-audit/news/news.js'),'utf8');
+  async function setup(hash){
+    const nodes=new Map(),events={};
+    function make(){
+      const handlers={};
+      return {dataset:{},textContent:'',value:'1',paused:true,pauseCount:0,options:[],
+        addEventListener(k,fn){(handlers[k]??=[]).push(fn);},
+        fire(k){for(const fn of handlers[k]??[])fn();}, dispatchEvent(ev){this.fire(ev.type);},
+        closest(){return null;},append(){},replaceChildren(){},scrollIntoView(){},
+        play(){this.paused=false;this.fire('playing');return Promise.resolve();},
+        pause(){this.paused=true;this.pauseCount++;}};
+    }
+    const get=id=>{if(!nodes.has(id))nodes.set(id,make());return nodes.get(id);};
+    const location={hash};
+    const editions=[
+      {id:'2026-12-04-daily',publishedDate:'2026-12-04',format:'audio',audio:'friday.mp3',stories:[]},
+      {id:'2026-12-01-archive',publishedDate:'2026-12-01',format:'audio',audio:'tuesday.mp3',stories:[]},
+      {id:'2026-11-30-archive',publishedDate:'2026-11-30',format:'audio',audio:'monday.mp3',stories:[]}];
+    vm.runInNewContext(code,{document:{getElementById:get,createElement:make,createTextNode:make,querySelectorAll:()=>[]},
+      window:{addEventListener(k,fn){events[k]=fn;}},location,
+      history:{replaceState(_state,_title,next){location.hash=next;}},Event:class{constructor(type){this.type=type;}},
+      fetch:async name=>({ok:true,json:async()=>name==='editions.json'?{editions}:name==='community.json'?{items:[]}:{} })});
+    await new Promise(setImmediate);
+    return {get,navigate(next){location.hash=next;events.hashchange();}};
+  }
+  const {get,navigate}=await setup('#latest');
+  assert.equal(get('audio').src,'friday.mp3','a fresh link still opens the latest edition');
+  get('play-from-monday').fire('click');
+  assert.equal(get('audio').src,'monday.mp3');
+  const paused=get('audio').pauseCount;
+  navigate('#latest');
+  assert.equal(get('audio').src,'monday.mp3');
+  assert.equal(get('audio').pauseCount,paused);
+  assert.equal(get('audio').paused,false);
+  assert.match(get('week-play-status').textContent,/1 of 5/);
+  navigate('#2026-11-30-archive');
+  assert.equal(get('audio').pauseCount,paused,'back to the current day does not reload audio');
+  get('closing-song').fire('ended');
+  assert.equal(get('audio').src,'tuesday.mp3');
+  assert.match(get('week-play-status').textContent,/2 of 5/);
+  navigate('#2026-12-04-daily');
+  assert.equal(get('audio').src,'friday.mp3');
+  assert.equal(get('audio').paused,true);
+  assert.equal(get('stop-week').hidden,true);
+  assert.match(get('week-play-status').textContent,/stopped/);
+});
