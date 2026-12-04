@@ -1,1 +1,1575 @@
-{"schema":1,"notes":"Acceptances are archive register classifications, not a deduplicated story count. Broadcast selections are separate. All other material remains in its full audit. Metadata-only entries are listed but never used as source reports.","days":{"2026-11-27":{"auditCount":17,"acceptedClassifications":127,"selectedStories":7,"reports":[{"id":"SR-500","title":null,"status":"metadata-only","path":null,"accepted":12,"selected":[]},{"id":"SR-501","title":null,"status":"metadata-only","path":null,"accepted":14,"selected":[]},{"id":"SR-502","title":null,"status":"metadata-only","path":null,"accepted":12,"selected":[]},{"id":"SR-503","title":null,"status":"metadata-only","path":null,"accepted":10,"selected":[]},{"id":"SR-504","title":null,"status":"metadata-only","path":null,"accepted":11,"selected":[]},{"id":"SR-505","title":null,"status":"metadata-only","path":null,"accepted":12,"selected":[]},{"id":"SR-506","title":null,"status":"metadata-only","path":null,"accepted":12,"selected":[]},{"id":"SR-507","title":"Enforcement follow-through, coordinated care and accessible participation","status":"full","path":"reports/SR-507.md","accepted":8,"selected":[]},{"id":"SR-508","title":"Governance delegation, electoral accessibility and measurement substitution","status":"full","path":"reports/SR-508.md","accepted":7,"selected":["A07"]},{"id":"SR-509","title":"Procedural correction, data breach severity and regional care pathways","status":"full","path":"reports/SR-509.md","accepted":8,"selected":["A06"]},{"id":"SR-510","title":"Reporting granularity, baseline integrity and lived-experience capture","status":"full","path":"reports/SR-510.md","accepted":9,"selected":[]},{"id":"SR-511","title":"Editorial transformation, complaint access and downstream accountability","status":"full","path":"reports/SR-511.md","accepted":8,"selected":["A02","A05"]},{"id":"SR-512","title":"Audit complaint displacement, evidence capture and human outcome measurement","status":"full","path":"reports/SR-512.md","accepted":9,"selected":[]},{"id":"SR-513","title":"Enforcement continuity, delayed correction and regional service capacity","status":"full","path":"reports/SR-513.md","accepted":7,"selected":[]},{"id":"SR-514","title":"Digital ID controls, tribunal verification and service continuity","status":"full","path":"reports/SR-514.md","accepted":7,"selected":[]},{"id":"SR-515","title":"Evidence consideration, adaptive biosecurity and service continuity","status":"full","path":"reports/SR-515.md","accepted":9,"selected":[]},{"id":"SR-516","title":"Evidentiary compliance, historical remediation and fiscal baseline integrity","status":"full","path":"reports/SR-516.md","accepted":8,"selected":[]},{"id":"SR-517","title":"Displaced accessibility burdens, Digital ID counter-evidence and care continuity","status":"full","path":"reports/SR-517.md","accepted":9,"selected":["A04"]},{"id":"SR-518","title":"Procedural safeguards, historical debt remediation and cross-agency oversight","status":"full","path":"reports/SR-518.md","accepted":9,"selected":[]},{"id":"SR-519","title":"Automated debt recovery, systemic escalation and accessible remedies","status":"full","path":"reports/SR-519.md","accepted":7,"selected":["A05"]},{"id":"SR-520","title":"Complaint intelligence, delegated financial advice and oversight quality","status":"full","path":"reports/SR-520.md","accepted":6,"selected":[]},{"id":"SR-521","title":"Evidence discrimination, debt lifecycle, digital access and disaster-recovery continuity","status":"full","path":"reports/SR-521.md","accepted":7,"selected":[]},{"id":"SR-522","title":"Evidence thresholds, drought funding scrutiny and conditional enforcement","status":"full","path":"reports/SR-522.md","accepted":3,"selected":[]},{"id":"SR-523","title":"Electoral disclosure timing, local participation, privacy assurance and care access","status":"full","path":"reports/SR-523.md","accepted":6,"selected":["A02"]}]},"2026-11-28":{"auditCount":24,"acceptedClassifications":83,"selectedStories":7,"reports":[{"id":"SR-524","title":"Regulatory enforcement continuity, public-record visibility and regional access","status":"full","path":"reports/SR-524.md","accepted":7,"selected":[]},{"id":"SR-525","title":"Contractual safeguards, regulatory evidence and corrective follow-through","status":"full","path":"reports/SR-525.md","accepted":6,"selected":[]},{"id":"SR-526","title":"Governance continuity, detection overload and assurance boundaries","status":"full","path":"reports/SR-526.md","accepted":6,"selected":[]},{"id":"SR-527","title":"Interface accessibility, rural road governance and partial public-record recovery","status":"full","path":"reports/SR-527.md","accepted":4,"selected":[]},{"id":"SR-528","title":"Aged-care elapsed time, bank remediation counter-evidence and provisional statistical revisions","status":"full","path":"reports/SR-528.md","accepted":3,"selected":["A01"]},{"id":"SR-529","title":"Lived-experience assurance and time-dependent financial disclosure","status":"full","path":"reports/SR-529.md","accepted":2,"selected":[]},{"id":"SR-530","title":"Public-record recovery, timely transparency and accountability boundaries","status":"full","path":"reports/SR-530.md","accepted":7,"selected":["A02"]},{"id":"SR-531","title":"Preventative risk governance, bounded evidence referral and infrastructure delivery","status":"full","path":"reports/SR-531.md","accepted":3,"selected":[]},{"id":"SR-532","title":"Evidentiary burdens, consent architecture and local oversight","status":"full","path":"reports/SR-532.md","accepted":3,"selected":["A03"]},{"id":"SR-533","title":"Bounded expenditure authorisation and consumer decision-time integrity","status":"full","path":"reports/SR-533.md","accepted":2,"selected":[]},{"id":"SR-534","title":"Electoral delivery dependencies and continuity of regulatory leadership","status":"full","path":"reports/SR-534.md","accepted":2,"selected":[]},{"id":"SR-535","title":"Audited fiscal baselines and consumer enforcement follow-through","status":"full","path":"reports/SR-535.md","accepted":2,"selected":[]},{"id":"SR-536","title":"Operational health capacity and time-dependent electoral accessibility","status":"full","path":"reports/SR-536.md","accepted":2,"selected":[]},{"id":"SR-537","title":"Payment resilience, broadband access conditions and public financial participation","status":"full","path":"reports/SR-537.md","accepted":3,"selected":[]},{"id":"SR-538","title":"Audit assurance boundaries, failed IT expenditure and administrative communication","status":"full","path":"reports/SR-538.md","accepted":2,"selected":[]},{"id":"SR-539","title":"Continuing clearance safeguards, practical care access and disclosure correction","status":"full","path":"reports/SR-539.md","accepted":3,"selected":[]},{"id":"SR-540","title":"Electoral status, transport-dependent public access and transparency service continuity","status":"full","path":"reports/SR-540.md","accepted":3,"selected":[]},{"id":"SR-541","title":"Electoral measurement integrity, continuing protective orders and cross-agency cyber coordination","status":"full","path":"reports/SR-541.md","accepted":3,"selected":["A03"]},{"id":"SR-542","title":"Electoral enforcement safeguards and remediation measurement integrity","status":"full","path":"reports/SR-542.md","accepted":2,"selected":[]},{"id":"SR-543","title":"Disaster recovery completion, council testimony, cash distribution and provisional electoral measurement","status":"full","path":"reports/SR-543.md","accepted":4,"selected":["A02","A01"]},{"id":"SR-544","title":"Disaster-review evidence integrity and provisional electoral measurement","status":"full","path":"reports/SR-544.md","accepted":2,"selected":[]},{"id":"SR-545","title":"Disability oversight reporting, electoral threshold cliffs and accountability infrastructure","status":"full","path":"reports/SR-545.md","accepted":5,"selected":["A05"]},{"id":"SR-546","title":"Toose Road procurement, complaint-access date integrity and provisional electoral measurement","status":"full","path":"reports/SR-546.md","accepted":3,"selected":[]},{"id":"SR-547","title":"AI incident disclosure, parliamentary response tracking, infrastructure obligations and electoral access","status":"full","path":"reports/SR-547.md","accepted":4,"selected":[]}]},"2026-11-29":{"auditCount":23,"acceptedClassifications":61,"selectedStories":7,"reports":[{"id":"SR-548","title":"Protective housing transitions, gambling incentive controls and accountability continuity","status":"full","path":"reports/SR-548.md","accepted":2,"selected":["A01"]},{"id":"SR-549","title":"Complaint evidence transformation, allocation latency and conditional public accessibility","status":"full","path":"reports/SR-549.md","accepted":4,"selected":["A01"]},{"id":"SR-550","title":"Delegated accountability, conflicting administrative deadlines and protective policy trade-offs","status":"full","path":"reports/SR-550.md","accepted":4,"selected":[]},{"id":"SR-551","title":"Grant transparency exceptions, access restrictions and unresolved review jurisdiction","status":"full","path":"reports/SR-551.md","accepted":3,"selected":[]},{"id":"SR-552","title":"Biosecurity deadline conflict, FOI restriction outcomes and procedural safeguards","status":"full","path":"reports/SR-552.md","accepted":4,"selected":["A01"]},{"id":"SR-553","title":"Complaint age reference integrity, local infrastructure dependencies and provisional electoral continuity","status":"full","path":"reports/SR-553.md","accepted":3,"selected":["A02"]},{"id":"SR-554","title":"Automated decision transparency, upstream human reliance and public contestability","status":"full","path":"reports/SR-554.md","accepted":2,"selected":["A02"]},{"id":"SR-555","title":"Supported autonomy, disputed reform completion and practical tribunal participation","status":"full","path":"reports/SR-555.md","accepted":2,"selected":[]},{"id":"SR-556","title":"Community recovery completion labels, Digital ID choice and privacy-preserving verification","status":"full","path":"reports/SR-556.md","accepted":3,"selected":[]},{"id":"SR-557","title":"Crisis-support channel accessibility, audit closure boundaries and provisional electoral continuity","status":"full","path":"reports/SR-557.md","accepted":3,"selected":[]},{"id":"SR-558","title":"Time-limited evidence access, contract disclosure thresholds and duplicate correction","status":"full","path":"reports/SR-558.md","accepted":2,"selected":["A02"]},{"id":"SR-559","title":"Evidence exclusion, pre-investigation safeguards and upfront review costs","status":"full","path":"reports/SR-559.md","accepted":3,"selected":[]},{"id":"SR-560","title":"Independent recommendation-closure assurance and provisional electoral continuity","status":"full","path":"reports/SR-560.md","accepted":2,"selected":[]},{"id":"SR-561","title":"Capital-cost reporting comparability and provisional electoral continuity","status":"full","path":"reports/SR-561.md","accepted":2,"selected":[]},{"id":"SR-562","title":"Gas consultation evidence visibility, archive continuity and provisional electoral statistics","status":"full","path":"reports/SR-562.md","accepted":2,"selected":[]},{"id":"SR-563","title":"Development approval versus land tenure, infrastructure record integrity and provisional electoral continuity","status":"full","path":"reports/SR-563.md","accepted":2,"selected":[]},{"id":"SR-564","title":"Disposal decision maturity and industry-wide safeguard thresholds","status":"full","path":"reports/SR-564.md","accepted":2,"selected":[]},{"id":"SR-565","title":"Whyalla funding availability versus milestone delivery and provisional electoral continuity","status":"full","path":"reports/SR-565.md","accepted":2,"selected":[]},{"id":"SR-566","title":"Open justice access boundaries, conflicting audit deadlines and provisional electoral continuity","status":"full","path":"reports/SR-566.md","accepted":3,"selected":[]},{"id":"SR-567","title":"Aged care measurement boundaries, regional care delivery and oversight schedule reconciliation","status":"full","path":"reports/SR-567.md","accepted":4,"selected":[]},{"id":"SR-568","title":"Nurse prescribing readiness, measurable research grants and provisional electoral continuity","status":"full","path":"reports/SR-568.md","accepted":3,"selected":[]},{"id":"SR-569","title":"Aged care recommendation response boundaries and construction regulatory legacy","status":"full","path":"reports/SR-569.md","accepted":2,"selected":["A01"]},{"id":"SR-570","title":"Charity reporting enforcement and publication timestamp versus substantive change","status":"full","path":"reports/SR-570.md","accepted":2,"selected":[]}]},"2026-11-30":{"auditCount":24,"acceptedClassifications":86,"selectedStories":7,"reports":[{"id":"SR-571","title":"Electoral disclosure enforcement boundaries and Kempsey campaign expenditure limits","status":"full","path":"reports/SR-571.md","accepted":2,"selected":["A02"]},{"id":"SR-572","title":"Regional healthcare travel burdens and reimbursement delivery","status":"full","path":"reports/SR-572.md","accepted":4,"selected":["A01"]},{"id":"SR-573","title":"Directional transport subsidies, unmet demand and displaced journey risk","status":"full","path":"reports/SR-573.md","accepted":5,"selected":[]},{"id":"SR-574","title":"Evidentiary validity, health capital scope changes and unimplemented assurance controls","status":"full","path":"reports/SR-574.md","accepted":3,"selected":[]},{"id":"SR-575","title":"Service transition approval dependencies and industrial-action measurement boundaries","status":"full","path":"reports/SR-575.md","accepted":2,"selected":[]},{"id":"SR-576","title":"Vendor-dependent administrative control, historical governance evidence and publication date integrity","status":"full","path":"reports/SR-576.md","accepted":3,"selected":[]},{"id":"SR-577","title":"Environmental information review, account-scoped monitoring and regulatory visibility","status":"full","path":"reports/SR-577.md","accepted":5,"selected":[]},{"id":"SR-578","title":"Conflicting biosecurity coverage figures and cyber incident escalation thresholds","status":"full","path":"reports/SR-578.md","accepted":2,"selected":[]},{"id":"SR-579","title":"Assistance animal recognition, judicial financial restoration and pesticide compliance measurement","status":"full","path":"reports/SR-579.md","accepted":3,"selected":[]},{"id":"SR-580","title":"NDIS enforcement commencement and safety-critical point-of-use product labelling","status":"full","path":"reports/SR-580.md","accepted":2,"selected":[]},{"id":"SR-581","title":"Provisional electoral revisions, complaint escalation, evidence counterweights and accountability coverage","status":"full","path":"reports/SR-581.md","accepted":5,"selected":[]},{"id":"SR-582","title":"Electoral reporting reconciliation, statutory succession and flood-recovery delivery","status":"full","path":"reports/SR-582.md","accepted":3,"selected":["A03"]},{"id":"SR-583","title":"Conditional energy regulation, electoral rechecking disclosure and NDIS register continuity","status":"full","path":"reports/SR-583.md","accepted":3,"selected":[]},{"id":"SR-584","title":"Digital ID accessibility, audit closure and protection-review payment barriers","status":"full","path":"reports/SR-584.md","accepted":3,"selected":[]},{"id":"SR-585","title":"Disclosure-log implementation, statistical measurement integrity and operational delivery dependencies","status":"full","path":"reports/SR-585.md","accepted":6,"selected":[]},{"id":"SR-586","title":"Judicial access, workplace rights, settlement distribution and preventive regulatory safeguards","status":"full","path":"reports/SR-586.md","accepted":6,"selected":[]},{"id":"SR-587","title":"Trustee succession, conditional advice relief and offshore exposure safeguards","status":"full","path":"reports/SR-587.md","accepted":3,"selected":[]},{"id":"SR-588","title":"Evidentiary uncertainty, complaint scope and aged-care reporting assurance","status":"full","path":"reports/SR-588.md","accepted":6,"selected":["A04"]},{"id":"SR-589","title":"Fuel price baselines, procedural fairness and procurement verification","status":"full","path":"reports/SR-589.md","accepted":4,"selected":[]},{"id":"SR-590","title":"Conflicting energy loan eligibility, aged-care credentials and operational readiness","status":"full","path":"reports/SR-590.md","accepted":4,"selected":["A02"]},{"id":"SR-591","title":"Judicial access during insolvency, infrastructure opening claims and publication-date integrity","status":"full","path":"reports/SR-591.md","accepted":4,"selected":[]},{"id":"SR-592","title":"Medical-device suspension, bounded laboratory assurance and public-sector compliance","status":"full","path":"reports/SR-592.md","accepted":4,"selected":[]},{"id":"SR-593","title":"Energy complaint audit alignment and staged consumer access; Northern NSW flood reconstruction","status":"full","path":"reports/SR-593.md","accepted":2,"selected":["A02","A01"]},{"id":"SR-594","title":"Environmental evidence standards and staged protection; historical duplicate correction","status":"full","path":"reports/SR-594.md","accepted":2,"selected":[]}]},"2026-12-01":{"auditCount":24,"acceptedClassifications":80,"selectedStories":7,"reports":[{"id":"SR-595","title":"Expired indicative audit schedules, judicial remedy futility and justified scientific departures","status":"full","path":"reports/SR-595.md","accepted":3,"selected":[]},{"id":"SR-596","title":"Victorian building reform commencement discrepancy and Western Australian regulatory performance denominators","status":"full","path":"reports/SR-596.md","accepted":2,"selected":[]},{"id":"SR-597","title":"Energy hardship outcomes, benchmarking limitations and oversight capacity","status":"full","path":"reports/SR-597.md","accepted":3,"selected":["A01"]},{"id":"SR-598","title":"Continuity of reporting standards, financial service dependencies and retirement village evidence safeguards","status":"full","path":"reports/SR-598.md","accepted":3,"selected":[]},{"id":"SR-599","title":"Regulatory summary discrepancies, financial market classifications and judicial decision boundaries","status":"full","path":"reports/SR-599.md","accepted":4,"selected":[]},{"id":"SR-600","title":"Construction skills assessment transitions, appeal scope and North Lismore housing recovery","status":"full","path":"reports/SR-600.md","accepted":3,"selected":["A03"]},{"id":"SR-601","title":"Hospital capacity and care continuity; disaster recovery coordination and source chronology","status":"full","path":"reports/SR-601.md","accepted":4,"selected":[]},{"id":"SR-602","title":"Comparative landslip remediation in Kempsey Shire and zoonotic surveillance evidence boundaries","status":"full","path":"reports/SR-602.md","accepted":2,"selected":[]},{"id":"SR-603","title":"Gambling enforcement chronology, judicial evidence thresholds and practical participation","status":"full","path":"reports/SR-603.md","accepted":3,"selected":[]},{"id":"SR-604","title":"Armidale Road contract value, junior wage commencement and regional airfare accessibility","status":"full","path":"reports/SR-604.md","accepted":3,"selected":["A03"]},{"id":"SR-605","title":"Armidale Road historical contract recovery, Youpla payment deadline and electricity reliability instrument status","status":"full","path":"reports/SR-605.md","accepted":3,"selected":[]},{"id":"SR-606","title":"Judicial reasoning and remedy boundaries, NDIS audit independence and Digital ID expansion","status":"full","path":"reports/SR-606.md","accepted":5,"selected":[]},{"id":"SR-607","title":"Capital pipeline oversight, judicial evidence boundaries and NDIS seclusion inquiry","status":"full","path":"reports/SR-607.md","accepted":4,"selected":["A01"]},{"id":"SR-608","title":"AI superannuation lead generation, wage instrument verification, statutory evidence and electoral attribution","status":"full","path":"reports/SR-608.md","accepted":5,"selected":["A03"]},{"id":"SR-609","title":"Electricity retail margin methodology and environmental reform referral-date transition","status":"full","path":"reports/SR-609.md","accepted":2,"selected":[]},{"id":"SR-610","title":"Solar resale price maintenance, redress review errors and authority to receive legal notices","status":"full","path":"reports/SR-610.md","accepted":3,"selected":[]},{"id":"SR-611","title":"Public finances, housing supply and valuation, external accounts, and crisis accommodation","status":"full","path":"reports/SR-611.md","accepted":5,"selected":[]},{"id":"SR-612","title":"Preschool fee and wage conditions, Victorian administrative succession and commodity measurement","status":"full","path":"reports/SR-612.md","accepted":3,"selected":["A01"]},{"id":"SR-613","title":"Judicial evidence recovery, corporate asset ownership, review deadlines and NSW buyback delivery","status":"full","path":"reports/SR-613.md","accepted":4,"selected":[]},{"id":"SR-614","title":"NDIS claim deadline commencement and agricultural production versus farm profitability","status":"full","path":"reports/SR-614.md","accepted":2,"selected":["A01"]},{"id":"SR-615","title":"myGov cross-channel security, facial recognition document-version conflict and regional grant access","status":"full","path":"reports/SR-615.md","accepted":3,"selected":[]},{"id":"SR-616","title":"NSW fiscal pressures, NDIS claim screening, creditor and worker outcomes, and environmental pathways","status":"full","path":"reports/SR-616.md","accepted":5,"selected":[]},{"id":"SR-617","title":"Medicine safety signal management and OAIC conflict-of-interest controls","status":"full","path":"reports/SR-617.md","accepted":2,"selected":[]},{"id":"SR-618","title":"Gas price benchmarks, falls inspection reporting, demolition safety and WA exposure enforcement","status":"full","path":"reports/SR-618.md","accepted":4,"selected":[]}]},"2026-12-02":{"auditCount":24,"acceptedClassifications":78,"selectedStories":7,"reports":[{"id":"SR-619","title":"Early learning enforcement, human rights enquiry access and NSW apartment protection arrangements","status":"full","path":"reports/SR-619.md","accepted":3,"selected":[]},{"id":"SR-620","title":"Regulatory version traceability, charitable credit access and financial regulator accountability","status":"full","path":"reports/SR-620.md","accepted":3,"selected":[]},{"id":"SR-621","title":"Audit oversight quality, material financial restatements and insurer-level disclosure","status":"full","path":"reports/SR-621.md","accepted":2,"selected":[]},{"id":"SR-622","title":"Audit-office decision-making barriers and employee voice","status":"full","path":"reports/SR-622.md","accepted":1,"selected":[]},{"id":"SR-623","title":"Sanctions enforcement closure, reporting accuracy and court-ordered consumer redress","status":"full","path":"reports/SR-623.md","accepted":2,"selected":[]},{"id":"SR-624","title":"Integrity reporting confidence, institutional safeguards and duplicate evidence reconciliation","status":"full","path":"reports/SR-624.md","accepted":1,"selected":[]},{"id":"SR-625","title":"Queensland Unify governance failures and Advance Queensland expenditure oversight","status":"full","path":"reports/SR-625.md","accepted":2,"selected":[]},{"id":"SR-626","title":"Shared financial-system transformation and infrastructure cost-scope accountability","status":"full","path":"reports/SR-626.md","accepted":2,"selected":[]},{"id":"SR-627","title":"Infrastructure assurance exemptions, environmental case ownership and publication-date integrity","status":"full","path":"reports/SR-627.md","accepted":2,"selected":["A02"]},{"id":"SR-628","title":"Matter-specific conflict declaration requirements and historical policy-version integrity","status":"full","path":"reports/SR-628.md","accepted":1,"selected":[]},{"id":"SR-629","title":"Investment suitability, commercial incentives and prudential evidence gates","status":"full","path":"reports/SR-629.md","accepted":2,"selected":[]},{"id":"SR-630","title":"Regulatory safeguard substitution, continuing consumer obligations and scheduled child support audit","status":"full","path":"reports/SR-630.md","accepted":5,"selected":[]},{"id":"SR-631","title":"Economic distribution, custody, electoral accountability and material evidence integrity","status":"full","path":"reports/SR-631.md","accepted":7,"selected":[]},{"id":"SR-632","title":"Evidential error versus legal materiality, employment safeguards and completion chronology","status":"full","path":"reports/SR-632.md","accepted":4,"selected":[]},{"id":"SR-633","title":"Effective penalty burden, unopposed evidentiary determinations, conditional funding and safety readiness","status":"full","path":"reports/SR-633.md","accepted":6,"selected":[]},{"id":"SR-634","title":"Housing transition rights, delivery targets, Crown reserve grant stages and evidence sufficiency","status":"full","path":"reports/SR-634.md","accepted":5,"selected":[]},{"id":"SR-635","title":"Labour hire pricing, qualification assurance and preservation of connected evidence","status":"full","path":"reports/SR-635.md","accepted":3,"selected":[]},{"id":"SR-636","title":"Training pipeline divergence, statistical disclosure, crisis accommodation and inquiry status","status":"full","path":"reports/SR-636.md","accepted":5,"selected":["A04"]},{"id":"SR-637","title":"Road safety evidence integration, renewable tender disclosure reconciliation and retail protection commencement","status":"full","path":"reports/SR-637.md","accepted":3,"selected":["A02"]},{"id":"SR-638","title":"Onshore visa charge, digital infrastructure accountability and judicial debt recovery","status":"full","path":"reports/SR-638.md","accepted":3,"selected":[]},{"id":"SR-639","title":"Restrictive-practice immunity boundary, regulatory disclosure correction, open disclosure and corruption referral measurements","status":"full","path":"reports/SR-639.md","accepted":4,"selected":["A01","A03"]},{"id":"SR-640","title":"Complaint evidence loss, accountable banking operations and surveillance delivery","status":"full","path":"reports/SR-640.md","accepted":3,"selected":[]},{"id":"SR-641","title":"Significant electricity prices, affirmative screening automation, clinical authority and register version discrepancies","status":"full","path":"reports/SR-641.md","accepted":4,"selected":[]},{"id":"SR-642","title":"Flood levee delivery, regional broadband, emergency connectivity, rail near-miss evidence and procurement disclosure","status":"full","path":"reports/SR-642.md","accepted":5,"selected":["A01","A02"]}]},"2026-12-03":{"auditCount":25,"acceptedClassifications":72,"selectedStories":8,"reports":[{"id":"SR-643","title":"Health record access fees, workplace exposure limits and evidence reconciliation","status":"full","path":"reports/SR-643.md","accepted":2,"selected":[]},{"id":"SR-644","title":"Medicine shortage substitution, offshore exposure implementation and evidence continuity","status":"full","path":"reports/SR-644.md","accepted":2,"selected":[]},{"id":"SR-645","title":"Electricity resilience investment, NDIS audit independence and aviation regulatory boundaries","status":"full","path":"reports/SR-645.md","accepted":3,"selected":["A02"]},{"id":"SR-646","title":"Engineering evidence transmission, electrical skills requirements, aviation transition and wind farm prosecution","status":"full","path":"reports/SR-646.md","accepted":4,"selected":[]},{"id":"SR-647","title":"Disclosure completeness, clinical evidence continuity, electricity pricing and separation, NDIS pricing","status":"full","path":"reports/SR-647.md","accepted":5,"selected":["A05"]},{"id":"SR-648","title":"Named ASIC AI cold-call warning and contrasting ACCC merger assessments","status":"full","path":"reports/SR-648.md","accepted":3,"selected":["A02"]},{"id":"SR-649","title":"Indigenous charity guidance review and cross-register administrative barriers","status":"full","path":"reports/SR-649.md","accepted":2,"selected":[]},{"id":"SR-650","title":"Electricity benchmark reconciliation and environmental inquiry deadline provenance","status":"full","path":"reports/SR-650.md","accepted":2,"selected":["A02"]},{"id":"SR-651","title":"Parliamentary entitlement sample integrity, environmental engagement accountability and disclosure-log provenance","status":"full","path":"reports/SR-651.md","accepted":3,"selected":[]},{"id":"SR-652","title":"Child support review closure versus remediation and grant delivery risk","status":"full","path":"reports/SR-652.md","accepted":2,"selected":[]},{"id":"SR-653","title":"Financial advice conflicts and council audit committee recommendation integrity","status":"full","path":"reports/SR-653.md","accepted":2,"selected":[]},{"id":"SR-654","title":"Judicial materiality, environmental assessment responsibility, gas service classification and register-version integrity","status":"full","path":"reports/SR-654.md","accepted":5,"selected":["A02"]},{"id":"SR-655","title":"Market gatekeeper information integrity and national accounts measurement boundaries","status":"full","path":"reports/SR-655.md","accepted":2,"selected":[]},{"id":"SR-656","title":"Prospective funding, statistical measurement boundaries and complaint-access date integrity","status":"full","path":"reports/SR-656.md","accepted":4,"selected":[]},{"id":"SR-657","title":"Community broadcasting governance, meaningful participation and continuing local news obligations","status":"full","path":"reports/SR-657.md","accepted":3,"selected":[]},{"id":"SR-658","title":"Judicial remedies, urgent care relocation and disclosure transition boundaries","status":"full","path":"reports/SR-658.md","accepted":3,"selected":["A02"]},{"id":"SR-659","title":"Medicine supply intelligence, contemporaneous certification evidence and service-target causation","status":"full","path":"reports/SR-659.md","accepted":3,"selected":[]},{"id":"SR-660","title":"Child support enforcement, statutory objection timeliness and oversight integrity","status":"full","path":"reports/SR-660.md","accepted":1,"selected":[]},{"id":"SR-661","title":"Complaint filtering, liquidation safeguards and childcare register representation","status":"full","path":"reports/SR-661.md","accepted":3,"selected":[]},{"id":"SR-662","title":"Centrepay appellate status and scams ombudsman consultation date integrity","status":"full","path":"reports/SR-662.md","accepted":2,"selected":[]},{"id":"SR-663","title":"Creditor evidence readiness, enforcement discretion disclosure and childcare record reconciliation","status":"full","path":"reports/SR-663.md","accepted":3,"selected":[]},{"id":"SR-664","title":"Supply-chain reporting, tribunal access continuity and audit publication reconciliation","status":"full","path":"reports/SR-664.md","accepted":3,"selected":[]},{"id":"SR-665","title":"Privacy enforcement, NDIS screening and digital continuity, and hydrogen finance and employment","status":"full","path":"reports/SR-665.md","accepted":4,"selected":["A01","A02"]},{"id":"SR-666","title":"Police information-access safeguards, integrity survey reporting and rural infrastructure continuity","status":"full","path":"reports/SR-666.md","accepted":3,"selected":[]},{"id":"SR-667","title":"Child support review exposure, goods trade measurement and securitisation boundaries","status":"full","path":"reports/SR-667.md","accepted":3,"selected":[]}]}}}
+{
+  "schema": 1,
+  "notes": "Acceptances are archive register classifications, not a deduplicated story count. Broadcast selections are separate. All other material remains in its full audit. Metadata-only entries are listed but never used as source reports.",
+  "days": {
+    "2026-11-27": {
+      "auditCount": 17,
+      "acceptedClassifications": 127,
+      "selectedStories": 7,
+      "reports": [
+        {
+          "id": "SR-500",
+          "title": null,
+          "status": "metadata-only",
+          "path": null,
+          "accepted": 12,
+          "selected": []
+        },
+        {
+          "id": "SR-501",
+          "title": null,
+          "status": "metadata-only",
+          "path": null,
+          "accepted": 14,
+          "selected": []
+        },
+        {
+          "id": "SR-502",
+          "title": null,
+          "status": "metadata-only",
+          "path": null,
+          "accepted": 12,
+          "selected": []
+        },
+        {
+          "id": "SR-503",
+          "title": null,
+          "status": "metadata-only",
+          "path": null,
+          "accepted": 10,
+          "selected": []
+        },
+        {
+          "id": "SR-504",
+          "title": null,
+          "status": "metadata-only",
+          "path": null,
+          "accepted": 11,
+          "selected": []
+        },
+        {
+          "id": "SR-505",
+          "title": null,
+          "status": "metadata-only",
+          "path": null,
+          "accepted": 12,
+          "selected": []
+        },
+        {
+          "id": "SR-506",
+          "title": null,
+          "status": "metadata-only",
+          "path": null,
+          "accepted": 12,
+          "selected": []
+        },
+        {
+          "id": "SR-507",
+          "title": "Enforcement follow-through, coordinated care and accessible participation",
+          "status": "full",
+          "path": "reports/SR-507.md",
+          "accepted": 8,
+          "selected": []
+        },
+        {
+          "id": "SR-508",
+          "title": "Governance delegation, electoral accessibility and measurement substitution",
+          "status": "full",
+          "path": "reports/SR-508.md",
+          "accepted": 7,
+          "selected": [
+            "A07"
+          ]
+        },
+        {
+          "id": "SR-509",
+          "title": "Procedural correction, data breach severity and regional care pathways",
+          "status": "full",
+          "path": "reports/SR-509.md",
+          "accepted": 8,
+          "selected": [
+            "A06"
+          ]
+        },
+        {
+          "id": "SR-510",
+          "title": "Reporting granularity, baseline integrity and lived-experience capture",
+          "status": "full",
+          "path": "reports/SR-510.md",
+          "accepted": 9,
+          "selected": []
+        },
+        {
+          "id": "SR-511",
+          "title": "Editorial transformation, complaint access and downstream accountability",
+          "status": "full",
+          "path": "reports/SR-511.md",
+          "accepted": 8,
+          "selected": [
+            "A02",
+            "A05"
+          ]
+        },
+        {
+          "id": "SR-512",
+          "title": "Audit complaint displacement, evidence capture and human outcome measurement",
+          "status": "full",
+          "path": "reports/SR-512.md",
+          "accepted": 9,
+          "selected": []
+        },
+        {
+          "id": "SR-513",
+          "title": "Enforcement continuity, delayed correction and regional service capacity",
+          "status": "full",
+          "path": "reports/SR-513.md",
+          "accepted": 7,
+          "selected": []
+        },
+        {
+          "id": "SR-514",
+          "title": "Digital ID controls, tribunal verification and service continuity",
+          "status": "full",
+          "path": "reports/SR-514.md",
+          "accepted": 7,
+          "selected": []
+        },
+        {
+          "id": "SR-515",
+          "title": "Evidence consideration, adaptive biosecurity and service continuity",
+          "status": "full",
+          "path": "reports/SR-515.md",
+          "accepted": 9,
+          "selected": []
+        },
+        {
+          "id": "SR-516",
+          "title": "Evidentiary compliance, historical remediation and fiscal baseline integrity",
+          "status": "full",
+          "path": "reports/SR-516.md",
+          "accepted": 8,
+          "selected": []
+        },
+        {
+          "id": "SR-517",
+          "title": "Displaced accessibility burdens, Digital ID counter-evidence and care continuity",
+          "status": "full",
+          "path": "reports/SR-517.md",
+          "accepted": 9,
+          "selected": [
+            "A04"
+          ]
+        },
+        {
+          "id": "SR-518",
+          "title": "Procedural safeguards, historical debt remediation and cross-agency oversight",
+          "status": "full",
+          "path": "reports/SR-518.md",
+          "accepted": 9,
+          "selected": []
+        },
+        {
+          "id": "SR-519",
+          "title": "Automated debt recovery, systemic escalation and accessible remedies",
+          "status": "full",
+          "path": "reports/SR-519.md",
+          "accepted": 7,
+          "selected": [
+            "A05"
+          ]
+        },
+        {
+          "id": "SR-520",
+          "title": "Complaint intelligence, delegated financial advice and oversight quality",
+          "status": "full",
+          "path": "reports/SR-520.md",
+          "accepted": 6,
+          "selected": []
+        },
+        {
+          "id": "SR-521",
+          "title": "Evidence discrimination, debt lifecycle, digital access and disaster-recovery continuity",
+          "status": "full",
+          "path": "reports/SR-521.md",
+          "accepted": 7,
+          "selected": []
+        },
+        {
+          "id": "SR-522",
+          "title": "Evidence thresholds, drought funding scrutiny and conditional enforcement",
+          "status": "full",
+          "path": "reports/SR-522.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-523",
+          "title": "Electoral disclosure timing, local participation, privacy assurance and care access",
+          "status": "full",
+          "path": "reports/SR-523.md",
+          "accepted": 6,
+          "selected": [
+            "A02"
+          ]
+        }
+      ]
+    },
+    "2026-11-28": {
+      "auditCount": 24,
+      "acceptedClassifications": 83,
+      "selectedStories": 7,
+      "reports": [
+        {
+          "id": "SR-524",
+          "title": "Regulatory enforcement continuity, public-record visibility and regional access",
+          "status": "full",
+          "path": "reports/SR-524.md",
+          "accepted": 7,
+          "selected": []
+        },
+        {
+          "id": "SR-525",
+          "title": "Contractual safeguards, regulatory evidence and corrective follow-through",
+          "status": "full",
+          "path": "reports/SR-525.md",
+          "accepted": 6,
+          "selected": []
+        },
+        {
+          "id": "SR-526",
+          "title": "Governance continuity, detection overload and assurance boundaries",
+          "status": "full",
+          "path": "reports/SR-526.md",
+          "accepted": 6,
+          "selected": []
+        },
+        {
+          "id": "SR-527",
+          "title": "Interface accessibility, rural road governance and partial public-record recovery",
+          "status": "full",
+          "path": "reports/SR-527.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-528",
+          "title": "Aged-care elapsed time, bank remediation counter-evidence and provisional statistical revisions",
+          "status": "full",
+          "path": "reports/SR-528.md",
+          "accepted": 3,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-529",
+          "title": "Lived-experience assurance and time-dependent financial disclosure",
+          "status": "full",
+          "path": "reports/SR-529.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-530",
+          "title": "Public-record recovery, timely transparency and accountability boundaries",
+          "status": "full",
+          "path": "reports/SR-530.md",
+          "accepted": 7,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-531",
+          "title": "Preventative risk governance, bounded evidence referral and infrastructure delivery",
+          "status": "full",
+          "path": "reports/SR-531.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-532",
+          "title": "Evidentiary burdens, consent architecture and local oversight",
+          "status": "full",
+          "path": "reports/SR-532.md",
+          "accepted": 3,
+          "selected": [
+            "A03"
+          ]
+        },
+        {
+          "id": "SR-533",
+          "title": "Bounded expenditure authorisation and consumer decision-time integrity",
+          "status": "full",
+          "path": "reports/SR-533.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-534",
+          "title": "Electoral delivery dependencies and continuity of regulatory leadership",
+          "status": "full",
+          "path": "reports/SR-534.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-535",
+          "title": "Audited fiscal baselines and consumer enforcement follow-through",
+          "status": "full",
+          "path": "reports/SR-535.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-536",
+          "title": "Operational health capacity and time-dependent electoral accessibility",
+          "status": "full",
+          "path": "reports/SR-536.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-537",
+          "title": "Payment resilience, broadband access conditions and public financial participation",
+          "status": "full",
+          "path": "reports/SR-537.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-538",
+          "title": "Audit assurance boundaries, failed IT expenditure and administrative communication",
+          "status": "full",
+          "path": "reports/SR-538.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-539",
+          "title": "Continuing clearance safeguards, practical care access and disclosure correction",
+          "status": "full",
+          "path": "reports/SR-539.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-540",
+          "title": "Electoral status, transport-dependent public access and transparency service continuity",
+          "status": "full",
+          "path": "reports/SR-540.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-541",
+          "title": "Electoral measurement integrity, continuing protective orders and cross-agency cyber coordination",
+          "status": "full",
+          "path": "reports/SR-541.md",
+          "accepted": 3,
+          "selected": [
+            "A03"
+          ]
+        },
+        {
+          "id": "SR-542",
+          "title": "Electoral enforcement safeguards and remediation measurement integrity",
+          "status": "full",
+          "path": "reports/SR-542.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-543",
+          "title": "Disaster recovery completion, council testimony, cash distribution and provisional electoral measurement",
+          "status": "full",
+          "path": "reports/SR-543.md",
+          "accepted": 4,
+          "selected": [
+            "A02",
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-544",
+          "title": "Disaster-review evidence integrity and provisional electoral measurement",
+          "status": "full",
+          "path": "reports/SR-544.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-545",
+          "title": "Disability oversight reporting, electoral threshold cliffs and accountability infrastructure",
+          "status": "full",
+          "path": "reports/SR-545.md",
+          "accepted": 5,
+          "selected": [
+            "A05"
+          ]
+        },
+        {
+          "id": "SR-546",
+          "title": "Toose Road procurement, complaint-access date integrity and provisional electoral measurement",
+          "status": "full",
+          "path": "reports/SR-546.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-547",
+          "title": "AI incident disclosure, parliamentary response tracking, infrastructure obligations and electoral access",
+          "status": "full",
+          "path": "reports/SR-547.md",
+          "accepted": 4,
+          "selected": []
+        }
+      ]
+    },
+    "2026-11-29": {
+      "auditCount": 23,
+      "acceptedClassifications": 61,
+      "selectedStories": 7,
+      "reports": [
+        {
+          "id": "SR-548",
+          "title": "Protective housing transitions, gambling incentive controls and accountability continuity",
+          "status": "full",
+          "path": "reports/SR-548.md",
+          "accepted": 2,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-549",
+          "title": "Complaint evidence transformation, allocation latency and conditional public accessibility",
+          "status": "full",
+          "path": "reports/SR-549.md",
+          "accepted": 4,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-550",
+          "title": "Delegated accountability, conflicting administrative deadlines and protective policy trade-offs",
+          "status": "full",
+          "path": "reports/SR-550.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-551",
+          "title": "Grant transparency exceptions, access restrictions and unresolved review jurisdiction",
+          "status": "full",
+          "path": "reports/SR-551.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-552",
+          "title": "Biosecurity deadline conflict, FOI restriction outcomes and procedural safeguards",
+          "status": "full",
+          "path": "reports/SR-552.md",
+          "accepted": 4,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-553",
+          "title": "Complaint age reference integrity, local infrastructure dependencies and provisional electoral continuity",
+          "status": "full",
+          "path": "reports/SR-553.md",
+          "accepted": 3,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-554",
+          "title": "Automated decision transparency, upstream human reliance and public contestability",
+          "status": "full",
+          "path": "reports/SR-554.md",
+          "accepted": 2,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-555",
+          "title": "Supported autonomy, disputed reform completion and practical tribunal participation",
+          "status": "full",
+          "path": "reports/SR-555.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-556",
+          "title": "Community recovery completion labels, Digital ID choice and privacy-preserving verification",
+          "status": "full",
+          "path": "reports/SR-556.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-557",
+          "title": "Crisis-support channel accessibility, audit closure boundaries and provisional electoral continuity",
+          "status": "full",
+          "path": "reports/SR-557.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-558",
+          "title": "Time-limited evidence access, contract disclosure thresholds and duplicate correction",
+          "status": "full",
+          "path": "reports/SR-558.md",
+          "accepted": 2,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-559",
+          "title": "Evidence exclusion, pre-investigation safeguards and upfront review costs",
+          "status": "full",
+          "path": "reports/SR-559.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-560",
+          "title": "Independent recommendation-closure assurance and provisional electoral continuity",
+          "status": "full",
+          "path": "reports/SR-560.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-561",
+          "title": "Capital-cost reporting comparability and provisional electoral continuity",
+          "status": "full",
+          "path": "reports/SR-561.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-562",
+          "title": "Gas consultation evidence visibility, archive continuity and provisional electoral statistics",
+          "status": "full",
+          "path": "reports/SR-562.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-563",
+          "title": "Development approval versus land tenure, infrastructure record integrity and provisional electoral continuity",
+          "status": "full",
+          "path": "reports/SR-563.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-564",
+          "title": "Disposal decision maturity and industry-wide safeguard thresholds",
+          "status": "full",
+          "path": "reports/SR-564.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-565",
+          "title": "Whyalla funding availability versus milestone delivery and provisional electoral continuity",
+          "status": "full",
+          "path": "reports/SR-565.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-566",
+          "title": "Open justice access boundaries, conflicting audit deadlines and provisional electoral continuity",
+          "status": "full",
+          "path": "reports/SR-566.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-567",
+          "title": "Aged care measurement boundaries, regional care delivery and oversight schedule reconciliation",
+          "status": "full",
+          "path": "reports/SR-567.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-568",
+          "title": "Nurse prescribing readiness, measurable research grants and provisional electoral continuity",
+          "status": "full",
+          "path": "reports/SR-568.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-569",
+          "title": "Aged care recommendation response boundaries and construction regulatory legacy",
+          "status": "full",
+          "path": "reports/SR-569.md",
+          "accepted": 2,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-570",
+          "title": "Charity reporting enforcement and publication timestamp versus substantive change",
+          "status": "full",
+          "path": "reports/SR-570.md",
+          "accepted": 2,
+          "selected": []
+        }
+      ]
+    },
+    "2026-11-30": {
+      "auditCount": 24,
+      "acceptedClassifications": 86,
+      "selectedStories": 7,
+      "reports": [
+        {
+          "id": "SR-571",
+          "title": "Electoral disclosure enforcement boundaries and Kempsey campaign expenditure limits",
+          "status": "full",
+          "path": "reports/SR-571.md",
+          "accepted": 2,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-572",
+          "title": "Regional healthcare travel burdens and reimbursement delivery",
+          "status": "full",
+          "path": "reports/SR-572.md",
+          "accepted": 4,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-573",
+          "title": "Directional transport subsidies, unmet demand and displaced journey risk",
+          "status": "full",
+          "path": "reports/SR-573.md",
+          "accepted": 5,
+          "selected": []
+        },
+        {
+          "id": "SR-574",
+          "title": "Evidentiary validity, health capital scope changes and unimplemented assurance controls",
+          "status": "full",
+          "path": "reports/SR-574.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-575",
+          "title": "Service transition approval dependencies and industrial-action measurement boundaries",
+          "status": "full",
+          "path": "reports/SR-575.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-576",
+          "title": "Vendor-dependent administrative control, historical governance evidence and publication date integrity",
+          "status": "full",
+          "path": "reports/SR-576.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-577",
+          "title": "Environmental information review, account-scoped monitoring and regulatory visibility",
+          "status": "full",
+          "path": "reports/SR-577.md",
+          "accepted": 5,
+          "selected": []
+        },
+        {
+          "id": "SR-578",
+          "title": "Conflicting biosecurity coverage figures and cyber incident escalation thresholds",
+          "status": "full",
+          "path": "reports/SR-578.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-579",
+          "title": "Assistance animal recognition, judicial financial restoration and pesticide compliance measurement",
+          "status": "full",
+          "path": "reports/SR-579.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-580",
+          "title": "NDIS enforcement commencement and safety-critical point-of-use product labelling",
+          "status": "full",
+          "path": "reports/SR-580.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-581",
+          "title": "Provisional electoral revisions, complaint escalation, evidence counterweights and accountability coverage",
+          "status": "full",
+          "path": "reports/SR-581.md",
+          "accepted": 5,
+          "selected": []
+        },
+        {
+          "id": "SR-582",
+          "title": "Electoral reporting reconciliation, statutory succession and flood-recovery delivery",
+          "status": "full",
+          "path": "reports/SR-582.md",
+          "accepted": 3,
+          "selected": [
+            "A03"
+          ]
+        },
+        {
+          "id": "SR-583",
+          "title": "Conditional energy regulation, electoral rechecking disclosure and NDIS register continuity",
+          "status": "full",
+          "path": "reports/SR-583.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-584",
+          "title": "Digital ID accessibility, audit closure and protection-review payment barriers",
+          "status": "full",
+          "path": "reports/SR-584.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-585",
+          "title": "Disclosure-log implementation, statistical measurement integrity and operational delivery dependencies",
+          "status": "full",
+          "path": "reports/SR-585.md",
+          "accepted": 6,
+          "selected": []
+        },
+        {
+          "id": "SR-586",
+          "title": "Judicial access, workplace rights, settlement distribution and preventive regulatory safeguards",
+          "status": "full",
+          "path": "reports/SR-586.md",
+          "accepted": 6,
+          "selected": []
+        },
+        {
+          "id": "SR-587",
+          "title": "Trustee succession, conditional advice relief and offshore exposure safeguards",
+          "status": "full",
+          "path": "reports/SR-587.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-588",
+          "title": "Evidentiary uncertainty, complaint scope and aged-care reporting assurance",
+          "status": "full",
+          "path": "reports/SR-588.md",
+          "accepted": 6,
+          "selected": [
+            "A04"
+          ]
+        },
+        {
+          "id": "SR-589",
+          "title": "Fuel price baselines, procedural fairness and procurement verification",
+          "status": "full",
+          "path": "reports/SR-589.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-590",
+          "title": "Conflicting energy loan eligibility, aged-care credentials and operational readiness",
+          "status": "full",
+          "path": "reports/SR-590.md",
+          "accepted": 4,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-591",
+          "title": "Judicial access during insolvency, infrastructure opening claims and publication-date integrity",
+          "status": "full",
+          "path": "reports/SR-591.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-592",
+          "title": "Medical-device suspension, bounded laboratory assurance and public-sector compliance",
+          "status": "full",
+          "path": "reports/SR-592.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-593",
+          "title": "Energy complaint audit alignment and staged consumer access; Northern NSW flood reconstruction",
+          "status": "full",
+          "path": "reports/SR-593.md",
+          "accepted": 2,
+          "selected": [
+            "A02",
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-594",
+          "title": "Environmental evidence standards and staged protection; historical duplicate correction",
+          "status": "full",
+          "path": "reports/SR-594.md",
+          "accepted": 2,
+          "selected": []
+        }
+      ]
+    },
+    "2026-12-01": {
+      "auditCount": 24,
+      "acceptedClassifications": 80,
+      "selectedStories": 7,
+      "reports": [
+        {
+          "id": "SR-595",
+          "title": "Expired indicative audit schedules, judicial remedy futility and justified scientific departures",
+          "status": "full",
+          "path": "reports/SR-595.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-596",
+          "title": "Victorian building reform commencement discrepancy and Western Australian regulatory performance denominators",
+          "status": "full",
+          "path": "reports/SR-596.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-597",
+          "title": "Energy hardship outcomes, benchmarking limitations and oversight capacity",
+          "status": "full",
+          "path": "reports/SR-597.md",
+          "accepted": 3,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-598",
+          "title": "Continuity of reporting standards, financial service dependencies and retirement village evidence safeguards",
+          "status": "full",
+          "path": "reports/SR-598.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-599",
+          "title": "Regulatory summary discrepancies, financial market classifications and judicial decision boundaries",
+          "status": "full",
+          "path": "reports/SR-599.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-600",
+          "title": "Construction skills assessment transitions, appeal scope and North Lismore housing recovery",
+          "status": "full",
+          "path": "reports/SR-600.md",
+          "accepted": 3,
+          "selected": [
+            "A03"
+          ]
+        },
+        {
+          "id": "SR-601",
+          "title": "Hospital capacity and care continuity; disaster recovery coordination and source chronology",
+          "status": "full",
+          "path": "reports/SR-601.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-602",
+          "title": "Comparative landslip remediation in Kempsey Shire and zoonotic surveillance evidence boundaries",
+          "status": "full",
+          "path": "reports/SR-602.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-603",
+          "title": "Gambling enforcement chronology, judicial evidence thresholds and practical participation",
+          "status": "full",
+          "path": "reports/SR-603.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-604",
+          "title": "Armidale Road contract value, junior wage commencement and regional airfare accessibility",
+          "status": "full",
+          "path": "reports/SR-604.md",
+          "accepted": 3,
+          "selected": [
+            "A03"
+          ]
+        },
+        {
+          "id": "SR-605",
+          "title": "Armidale Road historical contract recovery, Youpla payment deadline and electricity reliability instrument status",
+          "status": "full",
+          "path": "reports/SR-605.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-606",
+          "title": "Judicial reasoning and remedy boundaries, NDIS audit independence and Digital ID expansion",
+          "status": "full",
+          "path": "reports/SR-606.md",
+          "accepted": 5,
+          "selected": []
+        },
+        {
+          "id": "SR-607",
+          "title": "Capital pipeline oversight, judicial evidence boundaries and NDIS seclusion inquiry",
+          "status": "full",
+          "path": "reports/SR-607.md",
+          "accepted": 4,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-608",
+          "title": "AI superannuation lead generation, wage instrument verification, statutory evidence and electoral attribution",
+          "status": "full",
+          "path": "reports/SR-608.md",
+          "accepted": 5,
+          "selected": [
+            "A03"
+          ]
+        },
+        {
+          "id": "SR-609",
+          "title": "Electricity retail margin methodology and environmental reform referral-date transition",
+          "status": "full",
+          "path": "reports/SR-609.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-610",
+          "title": "Solar resale price maintenance, redress review errors and authority to receive legal notices",
+          "status": "full",
+          "path": "reports/SR-610.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-611",
+          "title": "Public finances, housing supply and valuation, external accounts, and crisis accommodation",
+          "status": "full",
+          "path": "reports/SR-611.md",
+          "accepted": 5,
+          "selected": []
+        },
+        {
+          "id": "SR-612",
+          "title": "Preschool fee and wage conditions, Victorian administrative succession and commodity measurement",
+          "status": "full",
+          "path": "reports/SR-612.md",
+          "accepted": 3,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-613",
+          "title": "Judicial evidence recovery, corporate asset ownership, review deadlines and NSW buyback delivery",
+          "status": "full",
+          "path": "reports/SR-613.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-614",
+          "title": "NDIS claim deadline commencement and agricultural production versus farm profitability",
+          "status": "full",
+          "path": "reports/SR-614.md",
+          "accepted": 2,
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-615",
+          "title": "myGov cross-channel security, facial recognition document-version conflict and regional grant access",
+          "status": "full",
+          "path": "reports/SR-615.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-616",
+          "title": "NSW fiscal pressures, NDIS claim screening, creditor and worker outcomes, and environmental pathways",
+          "status": "full",
+          "path": "reports/SR-616.md",
+          "accepted": 5,
+          "selected": []
+        },
+        {
+          "id": "SR-617",
+          "title": "Medicine safety signal management and OAIC conflict-of-interest controls",
+          "status": "full",
+          "path": "reports/SR-617.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-618",
+          "title": "Gas price benchmarks, falls inspection reporting, demolition safety and WA exposure enforcement",
+          "status": "full",
+          "path": "reports/SR-618.md",
+          "accepted": 4,
+          "selected": []
+        }
+      ]
+    },
+    "2026-12-02": {
+      "auditCount": 24,
+      "acceptedClassifications": 78,
+      "selectedStories": 7,
+      "reports": [
+        {
+          "id": "SR-619",
+          "title": "Early learning enforcement, human rights enquiry access and NSW apartment protection arrangements",
+          "status": "full",
+          "path": "reports/SR-619.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-620",
+          "title": "Regulatory version traceability, charitable credit access and financial regulator accountability",
+          "status": "full",
+          "path": "reports/SR-620.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-621",
+          "title": "Audit oversight quality, material financial restatements and insurer-level disclosure",
+          "status": "full",
+          "path": "reports/SR-621.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-622",
+          "title": "Audit-office decision-making barriers and employee voice",
+          "status": "full",
+          "path": "reports/SR-622.md",
+          "accepted": 1,
+          "selected": []
+        },
+        {
+          "id": "SR-623",
+          "title": "Sanctions enforcement closure, reporting accuracy and court-ordered consumer redress",
+          "status": "full",
+          "path": "reports/SR-623.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-624",
+          "title": "Integrity reporting confidence, institutional safeguards and duplicate evidence reconciliation",
+          "status": "full",
+          "path": "reports/SR-624.md",
+          "accepted": 1,
+          "selected": []
+        },
+        {
+          "id": "SR-625",
+          "title": "Queensland Unify governance failures and Advance Queensland expenditure oversight",
+          "status": "full",
+          "path": "reports/SR-625.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-626",
+          "title": "Shared financial-system transformation and infrastructure cost-scope accountability",
+          "status": "full",
+          "path": "reports/SR-626.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-627",
+          "title": "Infrastructure assurance exemptions, environmental case ownership and publication-date integrity",
+          "status": "full",
+          "path": "reports/SR-627.md",
+          "accepted": 2,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-628",
+          "title": "Matter-specific conflict declaration requirements and historical policy-version integrity",
+          "status": "full",
+          "path": "reports/SR-628.md",
+          "accepted": 1,
+          "selected": []
+        },
+        {
+          "id": "SR-629",
+          "title": "Investment suitability, commercial incentives and prudential evidence gates",
+          "status": "full",
+          "path": "reports/SR-629.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-630",
+          "title": "Regulatory safeguard substitution, continuing consumer obligations and scheduled child support audit",
+          "status": "full",
+          "path": "reports/SR-630.md",
+          "accepted": 5,
+          "selected": []
+        },
+        {
+          "id": "SR-631",
+          "title": "Economic distribution, custody, electoral accountability and material evidence integrity",
+          "status": "full",
+          "path": "reports/SR-631.md",
+          "accepted": 7,
+          "selected": []
+        },
+        {
+          "id": "SR-632",
+          "title": "Evidential error versus legal materiality, employment safeguards and completion chronology",
+          "status": "full",
+          "path": "reports/SR-632.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-633",
+          "title": "Effective penalty burden, unopposed evidentiary determinations, conditional funding and safety readiness",
+          "status": "full",
+          "path": "reports/SR-633.md",
+          "accepted": 6,
+          "selected": []
+        },
+        {
+          "id": "SR-634",
+          "title": "Housing transition rights, delivery targets, Crown reserve grant stages and evidence sufficiency",
+          "status": "full",
+          "path": "reports/SR-634.md",
+          "accepted": 5,
+          "selected": []
+        },
+        {
+          "id": "SR-635",
+          "title": "Labour hire pricing, qualification assurance and preservation of connected evidence",
+          "status": "full",
+          "path": "reports/SR-635.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-636",
+          "title": "Training pipeline divergence, statistical disclosure, crisis accommodation and inquiry status",
+          "status": "full",
+          "path": "reports/SR-636.md",
+          "accepted": 5,
+          "selected": [
+            "A04"
+          ]
+        },
+        {
+          "id": "SR-637",
+          "title": "Road safety evidence integration, renewable tender disclosure reconciliation and retail protection commencement",
+          "status": "full",
+          "path": "reports/SR-637.md",
+          "accepted": 3,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-638",
+          "title": "Onshore visa charge, digital infrastructure accountability and judicial debt recovery",
+          "status": "full",
+          "path": "reports/SR-638.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-639",
+          "title": "Restrictive-practice immunity boundary, regulatory disclosure correction, open disclosure and corruption referral measurements",
+          "status": "full",
+          "path": "reports/SR-639.md",
+          "accepted": 4,
+          "selected": [
+            "A01",
+            "A03"
+          ]
+        },
+        {
+          "id": "SR-640",
+          "title": "Complaint evidence loss, accountable banking operations and surveillance delivery",
+          "status": "full",
+          "path": "reports/SR-640.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-641",
+          "title": "Significant electricity prices, affirmative screening automation, clinical authority and register version discrepancies",
+          "status": "full",
+          "path": "reports/SR-641.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-642",
+          "title": "Flood levee delivery, regional broadband, emergency connectivity, rail near-miss evidence and procurement disclosure",
+          "status": "full",
+          "path": "reports/SR-642.md",
+          "accepted": 5,
+          "selected": [
+            "A01",
+            "A02"
+          ]
+        }
+      ]
+    },
+    "2026-12-03": {
+      "auditCount": 25,
+      "acceptedClassifications": 72,
+      "selectedStories": 8,
+      "reports": [
+        {
+          "id": "SR-643",
+          "title": "Health record access fees, workplace exposure limits and evidence reconciliation",
+          "status": "full",
+          "path": "reports/SR-643.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-644",
+          "title": "Medicine shortage substitution, offshore exposure implementation and evidence continuity",
+          "status": "full",
+          "path": "reports/SR-644.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-645",
+          "title": "Electricity resilience investment, NDIS audit independence and aviation regulatory boundaries",
+          "status": "full",
+          "path": "reports/SR-645.md",
+          "accepted": 3,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-646",
+          "title": "Engineering evidence transmission, electrical skills requirements, aviation transition and wind farm prosecution",
+          "status": "full",
+          "path": "reports/SR-646.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-647",
+          "title": "Disclosure completeness, clinical evidence continuity, electricity pricing and separation, NDIS pricing",
+          "status": "full",
+          "path": "reports/SR-647.md",
+          "accepted": 5,
+          "selected": [
+            "A05"
+          ]
+        },
+        {
+          "id": "SR-648",
+          "title": "Named ASIC AI cold-call warning and contrasting ACCC merger assessments",
+          "status": "full",
+          "path": "reports/SR-648.md",
+          "accepted": 3,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-649",
+          "title": "Indigenous charity guidance review and cross-register administrative barriers",
+          "status": "full",
+          "path": "reports/SR-649.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-650",
+          "title": "Electricity benchmark reconciliation and environmental inquiry deadline provenance",
+          "status": "full",
+          "path": "reports/SR-650.md",
+          "accepted": 2,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-651",
+          "title": "Parliamentary entitlement sample integrity, environmental engagement accountability and disclosure-log provenance",
+          "status": "full",
+          "path": "reports/SR-651.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-652",
+          "title": "Child support review closure versus remediation and grant delivery risk",
+          "status": "full",
+          "path": "reports/SR-652.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-653",
+          "title": "Financial advice conflicts and council audit committee recommendation integrity",
+          "status": "full",
+          "path": "reports/SR-653.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-654",
+          "title": "Judicial materiality, environmental assessment responsibility, gas service classification and register-version integrity",
+          "status": "full",
+          "path": "reports/SR-654.md",
+          "accepted": 5,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-655",
+          "title": "Market gatekeeper information integrity and national accounts measurement boundaries",
+          "status": "full",
+          "path": "reports/SR-655.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-656",
+          "title": "Prospective funding, statistical measurement boundaries and complaint-access date integrity",
+          "status": "full",
+          "path": "reports/SR-656.md",
+          "accepted": 4,
+          "selected": []
+        },
+        {
+          "id": "SR-657",
+          "title": "Community broadcasting governance, meaningful participation and continuing local news obligations",
+          "status": "full",
+          "path": "reports/SR-657.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-658",
+          "title": "Judicial remedies, urgent care relocation and disclosure transition boundaries",
+          "status": "full",
+          "path": "reports/SR-658.md",
+          "accepted": 3,
+          "selected": [
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-659",
+          "title": "Medicine supply intelligence, contemporaneous certification evidence and service-target causation",
+          "status": "full",
+          "path": "reports/SR-659.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-660",
+          "title": "Child support enforcement, statutory objection timeliness and oversight integrity",
+          "status": "full",
+          "path": "reports/SR-660.md",
+          "accepted": 1,
+          "selected": []
+        },
+        {
+          "id": "SR-661",
+          "title": "Complaint filtering, liquidation safeguards and childcare register representation",
+          "status": "full",
+          "path": "reports/SR-661.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-662",
+          "title": "Centrepay appellate status and scams ombudsman consultation date integrity",
+          "status": "full",
+          "path": "reports/SR-662.md",
+          "accepted": 2,
+          "selected": []
+        },
+        {
+          "id": "SR-663",
+          "title": "Creditor evidence readiness, enforcement discretion disclosure and childcare record reconciliation",
+          "status": "full",
+          "path": "reports/SR-663.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-664",
+          "title": "Supply-chain reporting, tribunal access continuity and audit publication reconciliation",
+          "status": "full",
+          "path": "reports/SR-664.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-665",
+          "title": "Privacy enforcement, NDIS screening and digital continuity, and hydrogen finance and employment",
+          "status": "full",
+          "path": "reports/SR-665.md",
+          "accepted": 4,
+          "selected": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-666",
+          "title": "Police information-access safeguards, integrity survey reporting and rural infrastructure continuity",
+          "status": "full",
+          "path": "reports/SR-666.md",
+          "accepted": 3,
+          "selected": []
+        },
+        {
+          "id": "SR-667",
+          "title": "Child support review exposure, goods trade measurement and securitisation boundaries",
+          "status": "full",
+          "path": "reports/SR-667.md",
+          "accepted": 3,
+          "selected": []
+        }
+      ]
+    },
+    "2026-12-05": {
+      "auditCount": 8,
+      "acceptedClassifications": 19,
+      "selectedStories": 19,
+      "reports": [
+        {
+          "id": "SR-692",
+          "title": "Gazette deadline integrity, environmental governance and publication chronology.",
+          "path": "reports/SR-692.md",
+          "selected": [
+            "A03",
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-693",
+          "title": "SR-693 — International education allocation reconciliation and legal admission service access",
+          "path": "reports/SR-693.md",
+          "selected": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-694",
+          "title": "SR-694 — Tax reform consultation additions and NSW preschool delivery stages",
+          "path": "reports/SR-694.md",
+          "selected": [
+            "A02",
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-695",
+          "title": "Social security debt timing, food regulatory review and sports food compliance",
+          "path": "reports/SR-695.md",
+          "selected": [
+            "A01",
+            "A02",
+            "A03"
+          ]
+        },
+        {
+          "id": "SR-696",
+          "title": "Food regulation outcome measurement, financial market guidance and water safety access",
+          "path": "reports/SR-696.md",
+          "selected": [
+            "A03",
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "id": "SR-697",
+          "title": "MAYHEM — Australian Factualism Audit SR-697",
+          "path": "reports/SR-697.md",
+          "selected": [
+            "A01"
+          ]
+        },
+        {
+          "id": "SR-698",
+          "title": "Hospital commissioning and regional care transition; gas service regulatory reasoning",
+          "path": "reports/SR-698.md",
+          "selected": [
+            "A01",
+            "A02",
+            "A03"
+          ]
+        },
+        {
+          "id": "SR-699",
+          "title": "NSW AI evidence provenance and recordkeeping continuity during service disruption.",
+          "path": "reports/SR-699.md",
+          "selected": [
+            "A01",
+            "A02"
+          ]
+        }
+      ]
+    }
+  }
+}

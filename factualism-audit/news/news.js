@@ -216,10 +216,11 @@ function selectEdition(e,editions){
 })().catch(()=>{status.textContent='The edition could not load. The full audit archive is still available.';});
 json('archive-coverage.json').then(data=>{coverage=data;showArchiveAudits();}).catch(()=>{});
 (async()=>{
-  const {items,programme}=await json('community.json');
+  const {items,programme,date:notesDate}=await json('community.json');
   const list=get('community-list');
   function card(item){const article=el('article');article.append(el('p',[date(item.date),item.category,item.publisher].join(' · '),'meta'),el('h3',item.title),el('p',item.text),sources(item.sources));return article;}
   const recorded=new Set(programme?.itemIds??[]);
+  if(!programme&&notesDate)get('local-source-date').textContent='Written community notes for '+date(notesDate)+'. Separate from formal audits.';
   if(programme&&programme.audio){
     communityProgramme=programme;
     get('local-source-date').textContent='Source notes for '+date(programme.date)+'. Separate from formal audits.';

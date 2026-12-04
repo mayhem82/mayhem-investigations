@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "items": [
+    {
+      "id": "durri-noelene-brown",
+      "date": "2026-12-05",
+      "category": "Good news from the community",
+      "publisher": "NSW Parliament",
+      "title": "Recognition for a Durri nurse",
+      "text": "In Kempsey, the New South Wales Parliament has recorded recognition for Durri nurse Noelene Brown and her nearly fifty years in nursing. Michael Kemp described her helping local families organise appointments and transport, and understand their healthcare options.",
+      "sources": [
+        "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-full-details?id=HANSARD-1323879322-170434&section=HANSARD-1323879322-170474"
+      ]
+    },
+    {
+      "id": "macleay-big-day-out",
+      "date": "2026-11-27",
+      "category": "Good news from the community",
+      "publisher": "Kempsey Shire Council",
+      "title": "Local clubs make sport more accessible",
+      "text": "The Macleay Disability Inclusion Group’s Big Day Out gave people a chance to try adapted sports at Riverside Park. Kempsey Shire Council says Crescent Head Stingers brought walking football, and Kempsey Basketball Association ran walking basketball. The event was held last Friday.",
+      "sources": [
+        "https://www.kempsey.nsw.gov.au/Your-Council/Council-news-public-notices/Council-news-updates/Big-Day-Out-brings-community-together-to-celebrate-inclusion"
+      ]
+    },
+    {
+      "id": "bellbrook-dan-farrawell-dec12",
+      "date": "2026-12-12",
+      "category": "Upper Macleay events",
+      "publisher": "Bellbrook Hotel",
+      "title": "Live music in Bellbrook next Saturday",
+      "text": "Up river, Bellbrook Hotel lists Dan Farrawell from four thirty to seven thirty in the evening on Saturday the twelfth of December. This is the hotel’s event, separate from the hall programme.",
+      "sources": [
+        "https://bellbrookhotel.com.au/events/dan-farrawell",
+        "https://bellbrookhotel.com.au/events"
+      ]
+    },
+    {
+      "id": "jann-kesby-open-studio-dec5",
+      "date": "2026-12-05",
+      "category": "Wider Macleay community notices",
+      "publisher": "Arts Mid North Coast",
+      "title": "South Kempsey pottery open studio",
+      "text": "South Kempsey potter Jann Kesby’s studio at thirty-eight Lily Lane is listed as open today and tomorrow, ten in the morning to four in the afternoon. Visitors can see the workshop and kilns; the listing does not promise a live firing.",
+      "sources": [
+        "https://artsmidnorthcoast.com/events/open-studio-jann-kesby/"
+      ]
+    },
+    {
+      "id": "big-summer-read-kempsey",
+      "date": "2026-12-05",
+      "category": "Wider Macleay community notices",
+      "publisher": "Kempsey Shire Libraries",
+      "title": "Big Summer Read",
+      "text": "Kempsey Shire Libraries is running the Big Summer Read. Families can visit their local Kempsey Shire Library to register and pick up a reading checklist.",
+      "sources": [
+        "https://library.kempsey.nsw.gov.au/Events-directory/Big-Summer-Read"
+      ]
+    },
+    {
+      "id": "top-pub-160-year",
+      "date": "2026-12-11",
+      "category": "Wider Macleay community notices",
+      "publisher": "West Kempsey Hotel",
+      "title": "West Kempsey Hotel’s 160th",
+      "text": "West Kempsey Hotel says it will celebrate its one hundred and sixtieth birthday next Friday, the eleventh, with a DJ from four and a band from eight in the evening.",
+      "sources": [
+        "https://westkempseyhotel.com.au/top-pub-160th-birthday-celebration/"
+      ]
+    },
+    {
+      "id": "kempsey-rolls-dec7",
+      "date": "2026-12-07",
+      "category": "Public notice",
+      "publisher": "NSW Electoral Commission",
+      "title": "Kempsey by-election enrolment deadline",
+      "text": "If you need to check or update your enrolment for the Kempsey council by-election, the roll cutoff is six in the evening this Monday, the seventh of December. Voting day is Saturday the sixteenth of January.",
+      "sources": [
+        "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-1"
+      ]
+    },
+    {
+      "id": "toose-road-tender-followup-dec5",
+      "date": "2026-12-05",
+      "category": "Civic follow-through",
+      "publisher": "Kempsey Shire Council",
+      "title": "Toose Road tender is not an award",
+      "text": "Council’s Toose Road bridge tender page lists three respondents. Council’s September update had expected a report at the November meeting, but the posted draft minutes do not show an award. The respondent list is not an award and does not settle whether a decision was made elsewhere.",
+      "sources": [
+        "https://www.kempsey.nsw.gov.au/Business/Doing-business-with-Council/Current-tenders-EOI",
+        "https://www.kempsey.nsw.gov.au/Your-Valley/Ongoing-works-in-the-shire/Toose-Road-landslip-updates/Toose-Road-landslip-update-bridge-project-moves-to-tender-stage",
+        "https://www.kempsey.nsw.gov.au/files/sharedassets/public/v/1/docs/departments/governance/meetings/2026/minutes/ordinary-council-meeting-17-november-2026-minutes_1.pdf"
+      ]
+    },
+    {
+      "id": "police-kempsey-alleged-breakins-dec4",
+      "date": "2026-12-04",
+      "category": "NSW Police",
+      "publisher": "NSW Police Force",
+      "title": "Police report charges over alleged Kempsey break-ins",
+      "text": "NSW Police announced on Friday that they had charged a man following an investigation into alleged business break-ins in Kempsey. Police said he was due to appear in court on Friday. No later court outcome has been verified for this report, and the allegations are not findings.",
+      "sources": [
+        "https://www.police.nsw.gov.au/news/news?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMDU2Lmh0bWwmYWxsPTE%3D"
+      ]
+    },
+    {
+      "id": "ses-live-warnings-dec5",
+      "date": "2026-12-05",
+      "category": "NSW State Emergency Service",
+      "publisher": "NSW State Emergency Service",
+      "title": "Check current official warnings",
+      "text": "Finally, for live warnings, check Hazards Near Me or the New South Wales State Emergency Service warning map. This programme is not a live warning service. Check the Bureau of Meteorology for the latest weather forecast and warnings before travelling.",
+      "sources": [
+        "https://www.ses.nsw.gov.au/during-emergency",
+        "https://www.bom.gov.au/places/nsw/kempsey/forecast",
+        "https://www.bom.gov.au/weather-and-climate/warnings-and-alerts"
+      ]
+    }
+  ]
+}

@@ -175,6 +175,8 @@ async function start(){
       if(p){
         showLocalNotes(snapshot,p);
         if(playable)applyLocal(p);
+      }else if(historical?.date===date&&Array.isArray(historical.items)){
+        showLocalNotes(historical,{date,itemIds:[],intro:'',outro:''});
       }
     });
     for(const a of archiveList.querySelectorAll('[data-edition]')){

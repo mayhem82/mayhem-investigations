@@ -2,6 +2,234 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-05-daily",
+      "publishedDate": "2026-12-05",
+      "label": "Saturday 5 December · Australian Factualism News",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News for Saturday, the fifth of December, New South Wales time. Today we look at how public offices keep the record when an AI tool or an outage changes the way they work, what a court did and did not decide about social security debts, and what new hospital buildings mean for people who need care.",
+      "stories": [
+        {
+          "audit": "SR-699",
+          "candidate": "A01",
+          "title": "NSW records guidance tracks AI inputs and decisions",
+          "text": "State Records NSW updated its guidance on AI in public offices. Significant AI-assisted records should preserve relevant inputs and show how AI was involved, with records kept in official systems. The guidance also recognises authorised disposal of low-value material. It is not a new law requiring indefinite retention of every prompt.",
+          "area": "NSW",
+          "sources": [
+            "https://www.nsw.gov.au/nsw-government/recordkeeping/create-and-capture/ai-and-recordkeeping",
+            "https://www.nsw.gov.au/departments-and-agencies/dciths/state-records-nsw/news-and-updates/for-record-december-2026"
+          ]
+        },
+        {
+          "audit": "SR-699",
+          "candidate": "A02",
+          "title": "Restoring an inbox does not restore the record",
+          "text": "After a November Microsoft outage, State Records NSW reminded agencies to capture official decisions and communications even when they used workarounds, and to bring those records back into official systems. The audit established the guidance and the authority’s account of the outage, not records lost by any particular agency.",
+          "area": "NSW",
+          "sources": [
+            "https://www.nsw.gov.au/departments-and-agencies/dciths/state-records-nsw/news-and-updates/for-record-december-2026"
+          ]
+        },
+        {
+          "audit": "SR-682",
+          "candidate": "A01",
+          "area": "NSW",
+          "title": "NSW public native forestry phase-out has a condition",
+          "text": "From Friday’s audit, NSW announced a progressive exit from logging in public native forests from 2027, targeting July 2030. The final stop depends on successful carbon project registration. The government announced 310 million dollars in transition aid and a separate 500 million dollar plantation and manufacturing commitment. This does not cover private native forestry or plantations, and it does not establish job losses or payments in Kempsey.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-to-phase-out-public-native-forest-logging-by-2030-and-invest-future-of-nsws-softwood-timber-industry",
+            "https://www.nsw.gov.au/departments-and-agencies/dpird/forestry-nsw/nsw-forestry-industry-transition"
+          ]
+        },
+        {
+          "audit": "SR-695",
+          "candidate": "A01",
+          "title": "Full Court explains disputed social security debt dates",
+          "text": "The Full Federal Court published reasons concerning disability support pension and carer payment debts. The majority found the tribunal had set aside an effective-date rule it needed to apply. One judge differed on how changes should be calculated. Parties were ordered to propose final orders within 14 days; the Court reserved final orders. The reasons do not establish a final debt amount or fraud.",
+          "area": "Australia",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2026/2026fcafc0157"
+          ]
+        },
+        {
+          "audit": "SR-698",
+          "candidate": "A01",
+          "title": "Nepean opening and clinical move are different milestones",
+          "text": "NSW Health announced the opening of Nepean Hospital’s new seven-storey clinical building on 4 December. Some patients and visitors began using the building in November. NSW Health expects adult intensive care, paediatrics, imaging and renal dialysis to move into the new building in early 2027. The announcement does not say those existing services stopped.",
+          "area": "NSW",
+          "sources": [
+            "https://www.health.nsw.gov.au/news/Pages/20261204_00.aspx",
+            "https://www.nsw.gov.au/departments-and-agencies/nbmlhd/news/stories/easier-access-to-building-a",
+            "https://www.nsw.gov.au/departments-and-agencies/nbmlhd/locations/nepean-hospital/map-building-directories"
+          ]
+        },
+        {
+          "audit": "SR-698",
+          "candidate": "A02",
+          "title": "Eurobodalla’s new ICU is planned, not open",
+          "text": "NSW Health says the new Eurobodalla Regional Hospital will have a planned eight-bed intensive care unit. Installation, testing and training are continuing. Emergency and inpatient services at Batemans Bay and Moruya are expected to transition when the new hospital opens in 2027. The release does not establish an opening date or say both existing hospitals will close entirely.",
+          "area": "NSW",
+          "sources": [
+            "https://www.health.nsw.gov.au/news/Pages/20261203_00.aspx"
+          ]
+        },
+        {
+          "audit": "SR-694",
+          "candidate": "A02",
+          "title": "NSW counts preschool approvals separately from openings",
+          "text": "NSW says about one in three children enrolled across the first 34 new public preschools had never accessed early learning. Of 100 planned sites, 58 had service approvals and 43 were expected to be operating by 4 December. Those figures describe different stages of the rollout, not a hundred open preschools or an independently verified local allocation.",
+          "area": "NSW",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/hundreds-of-children-accessing-early-learning-for-first-time-as-minns-labor-government-continues-historic-public-preschool-rollout"
+          ]
+        },
+        {
+          "audit": "SR-696",
+          "candidate": "A03",
+          "title": "Water safety funding reaches 84 organisations, government says",
+          "text": "The Commonwealth says the five-million-dollar WE SWIM programme is funding 84 community organisations to improve water safety access for multicultural communities. Royal Life Saving’s schedule separates delivery from later reporting. The audit did not find a Bellbrook allocation, participant totals or measured results.",
+          "area": "Australia",
+          "sources": [
+            "https://minister.infrastructure.gov.au/wells/media-release/building-water-safety-save-lives-multicultural-communities",
+            "https://www.royallifesaving.com.au/WESWIM"
+          ]
+        },
+        {
+          "audit": "SR-692",
+          "candidate": "A03",
+          "title": "Deepfake release appears under different dates",
+          "text": "The Australian Human Rights Commission article on its Breaking Trust report shows 9 November, while two Commission listings show 4 December for the same release. The audit confirmed the different dates on display, not a fresh December release or an explanation for the discrepancy.",
+          "area": "Australia",
+          "sources": [
+            "https://humanrights.gov.au/about-us/media-centre/media-releases/technology-and-human-rights/australia-must-act-now-on-growing-risks-from-deepfakes",
+            "https://humanrights.gov.au/about-us/media-centre/media-releases",
+            "https://humanrights.gov.au/about-us/media-centre"
+          ]
+        },
+        {
+          "audit": "SR-692",
+          "candidate": "A01",
+          "title": "Victoria’s Gazette gives conflicting January deadlines",
+          "text": "Two December issues of the Victorian Government Gazette print January submission deadlines with the year 2026, even though they concern the first Gazette of 2027. The Gazette Office’s holiday deadline page shows 4 and 5 January 2027, both at 9:30 am, for different types of notices. The audit did not find whether a formal print correction was issued or whether anybody missed a deadline.",
+          "area": "Victoria",
+          "sources": [
+            "https://www.gazette.vic.gov.au/gazette/Gazettes2026/GG2026G049.pdf#page=3",
+            "https://www.gazette.vic.gov.au/gazette/Gazettes2026/GG2026G048.pdf#page=3"
+          ]
+        },
+        {
+          "audit": "SR-692",
+          "candidate": "A02",
+          "title": "Wet Tropics board appointments",
+          "text": "The Australian and Queensland governments announced Hinchinbrook deputy mayor Mary Brown as chair and environmental scientist Kevin Kane as a director of the Wet Tropics Management Authority. The joint statement says the board now has seven directors. These are announced appointments, not a finding about how the authority has performed.",
+          "area": "Queensland",
+          "sources": [
+            "https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-new-leadership-safeguard-queenslands-world-renowned-wet-tropics"
+          ]
+        },
+        {
+          "audit": "SR-693",
+          "candidate": "A01",
+          "title": "Student planning numbers are not arrivals",
+          "text": "The Education Department’s 4 December snapshot puts the 2027 international-student planning level at 295,000. It shows 66,200 current or future commencements in its system, 50,500 of them with visas, and no actual 2027 commencements yet. The displayed sector allocations add to 288,300. The published record does not reconcile the gap; it is not evidence of missing students.",
+          "area": "Australia",
+          "sources": [
+            "https://www.education.gov.au/managed-system-international-education/resources/visa-prioritisation-status",
+            "https://www.education.gov.au/download/19465/visa-prioritisation-status/46626/current-snapshot/pdf"
+          ]
+        },
+        {
+          "audit": "SR-693",
+          "candidate": "A02",
+          "title": "NSW admissions board listed a temporary phone restriction",
+          "text": "The NSW Legal Profession Admission Board advised that its phone lines would be unavailable after 11 am on Friday 4 December and directed inquiries to email. That establishes what was announced, not how long the phones were down or whether any applicant missed a deadline.",
+          "area": "NSW",
+          "sources": [
+            "https://lpab.nsw.gov.au/",
+            "https://lpab.nsw.gov.au/about-us/contact-us.html"
+          ]
+        },
+        {
+          "audit": "SR-694",
+          "candidate": "A01",
+          "title": "Treasury adds to trust tax consultation",
+          "text": "On 4 December, Treasury added proposals on how to collect the discretionary trust minimum tax, including retaining funds, notifying parties and trustee self-assessment. It says two earlier collection options are not currently being pursued. This material is for consultation until 8 January 2027; the audit does not treat draft collection mechanics as operative obligations.",
+          "area": "Australia",
+          "sources": [
+            "https://consult.treasury.gov.au/c2026-822536"
+          ]
+        },
+        {
+          "audit": "SR-695",
+          "candidate": "A02",
+          "title": "Food ministers decline review of assessed cultured duck",
+          "text": "Ministers decided not to seek a review of the food standards variation for the specific assessed cultured-duck material. The variation distinguishes ingredients and non-retail food from standalone retail biomass, with labelling requirements for retail products containing it. The audit did not establish when the variation takes effect or whether products are on sale.",
+          "area": "Australia",
+          "sources": [
+            "https://www.foodregulation.gov.au/food-ministers-meeting-communique-4-december-2026",
+            "https://www.foodstandards.gov.au/food-standards-code/applications/a1341-cell-cultured-duck-anas-platyrhynchos-domesticus-biomass",
+            "https://www.foodstandards.gov.au/food-standards-code/circulars/notification-circular-415-26"
+          ]
+        },
+        {
+          "audit": "SR-695",
+          "candidate": "A03",
+          "title": "Sports food survey prompts planned review",
+          "text": "Food ministers report that a South Australian survey found 27 of 28 sampled sports food products did not meet at least one Food Standards Code requirement. Some may fall under medicines regulation instead. Ministers supported restarting a review in early 2027. The small sample does not tell us the proportion across the market or prove that the products caused harm.",
+          "area": "Australia",
+          "sources": [
+            "https://www.foodregulation.gov.au/food-ministers-meeting-communique-4-december-2026",
+            "https://www.foodstandards.gov.au/food-standards-code/proposals/P1010"
+          ]
+        },
+        {
+          "audit": "SR-696",
+          "candidate": "A01",
+          "title": "Food regulation baseline agreed",
+          "text": "Separately, food ministers endorsed an 18-measure framework for tracking outcomes including food safety, healthier supply and consumer information. The first update establishes a baseline; a review after three years is expected to consider targets. Agreement on measurement does not show that outcomes have already improved.",
+          "area": "Australia",
+          "sources": [
+            "https://www.foodregulation.gov.au/food-ministers-meeting-communique-4-december-2026"
+          ]
+        },
+        {
+          "audit": "SR-696",
+          "candidate": "A02",
+          "title": "ASIC releases pre-hedging guidance",
+          "text": "The Australian Securities and Investments Commission released new guidance for firms that trade in anticipation of client transactions. ASIC says the guidance does not create new legal obligations and that effective alternative controls can be appropriate. It addresses how firms manage risks and conflicts; it does not establish a breach by any firm.",
+          "area": "Australia",
+          "sources": [
+            "https://www.asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-283-pre-hedging",
+            "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-issues-globally-aligned-pre-hedging-guidance-after-industry-consultation"
+          ]
+        },
+        {
+          "audit": "SR-697",
+          "candidate": "A01",
+          "title": "ASIC sets limited no-action positions on ownership disclosures",
+          "text": "As beneficial ownership disclosure changes commenced, ASIC issued two letters explaining circumstances where it does not intend to take specified enforcement action. One permits key terms in place of full documents in qualifying disclosures, subject to retention and production conditions. These letters do not rewrite the law or shield firms from court or third-party action.",
+          "area": "Australia",
+          "sources": [
+            "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-issues-interim-no-action-positions-and-faqs-as-enhanced-beneficial-ownership-reforms-take-effect",
+            "https://download.asic.gov.au/media/tdzfbpqn/asic-no-action-position-derivative-accompanying-documents-3-december-2026.pdf",
+            "https://download.asic.gov.au/media/bkdd0ejq/asic-no-action-position-counterparty-exposure-information-3-december-2026.pdf"
+          ]
+        },
+        {
+          "audit": "SR-698",
+          "candidate": "A03",
+          "title": "Gas regulator distinguishes a penalty from a service",
+          "text": "An Australian Energy Regulator decision explains that a no-access meter charge is a penalty for a service that was not completed, rather than a service itself. It says residential gas abolishment is dealt with under a separate standing-offer framework. This is clarification from the recovered decision, not a finding that every meter penalty or disconnection charge has disappeared.",
+          "area": "Victoria",
+          "sources": [
+            "https://www.aer.gov.au/system/files/2026-11/AER%20decision%20-%20AusNet%20Gas%20Services%202028-33%20-%20Decision%20giving%20effect%20to%20revised%20reference%20service%20proposal%20-%2023%20November%202026.pdf",
+            "https://www.aer.gov.au/industry/registers/access-arrangements/ausnet-gas-services-access-arrangement-2028-33/initiation"
+          ]
+        }
+      ],
+      "outro": "That’s Factualism News. The source links and original audits are with each story. Next is We Build the Bridge, followed by Around the Macleay, with community good news, the second remaster, and local notices."
+    },
+    {
       "id": "2026-12-04-daily",
       "label": "Friday news edition",
       "publishedDate": "2026-12-04",
