@@ -279,10 +279,11 @@
             "durationSeconds": 250.017959
           },
           {
-            "title": "Station break 2",
-            "audio": "audio/2026-12-05-station-break-slow.mp3",
-            "audioSha256": "d09b5bb2d046da54e38499892c8d89811ecfaaa250751bd0aa54c598e5eedc87",
-            "durationSeconds": 8.359184
+            "title": "MAYHEM ACCOUNTABILITY · fictional ad",
+            "audio": "audio/2026-12-05-mayhem-accountability-ad.mp3",
+            "audioSha256": "ce0617ef26215e3b1839dd111ac2eef478074ead80f0a7d54bfb0f5a68e1818c",
+            "durationSeconds": 14.419592,
+            "transcript": "MAYHEM Accountability. We don’t sweep things under the rug. We lift the rug and ask who signed off on it. A fictional ad from Factualism News."
           },
           {
             "title": "Bulletin Part 3",

@@ -138,9 +138,9 @@ test('the Saturday radio cut has three navigable sections without replacing the 
 test('Saturday lists three separate bulletin MP3s and two reusable breaks',()=>{
   const e=get(path.join(news,'editions.json')).editions.find(e=>e.id==='2026-12-05-daily');
   const c=e.radioBulletin.clips;
-  assert.deepEqual(c.map(x=>x.title),['Opening fanfare and station ad','Bulletin Part 1','Station break 1','Bulletin Part 2','Station break 2','Bulletin Part 3']);
+  assert.deepEqual(c.map(x=>x.title),['Opening fanfare and station ad','Bulletin Part 1','Station break 1','Bulletin Part 2','MAYHEM ACCOUNTABILITY · fictional ad','Bulletin Part 3']);
   assert.equal(new Set([c[1].audio,c[3].audio,c[5].audio,e.audio]).size,4);
-  assert.equal(c[0].audio,c[2].audio);assert.equal(c[0].audio,c[4].audio);
+  assert.equal(c[0].audio,c[2].audio);assert.notEqual(c[0].audio,c[4].audio);assert.match(c[4].transcript,/A fictional ad/);
   for(const x of c)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,x.audio))).digest('hex'),x.audioSha256);
 });
 test('separate files advance before song handoff and can be selected directly',()=>{

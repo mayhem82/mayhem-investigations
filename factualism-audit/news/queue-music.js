@@ -49,7 +49,13 @@ function renderBulletinChapters(edition,player,prefix=''){
       button.style.minHeight='44px';
       download.href=prefix+clip.audio;download.download='';
       download.textContent='Download '+clip.title;
-      item.append(button,document.createTextNode(' '),download);list.append(item);
+      item.append(button,document.createTextNode(' '),download);
+      if(clip.transcript){
+        const detail=document.createElement('details'),summary=document.createElement('summary'),script=document.createElement('p');
+        summary.textContent='Read ad transcript';script.textContent=clip.transcript;
+        detail.append(summary,script);item.append(detail);
+      }
+      list.append(item);
     }
     const hint=document.createElement('p');hint.textContent='Three separate bulletin recordings. Start with the fanfare and station ad, or choose any part.';
     const status=document.createElement('p');status.setAttribute('role','status');
