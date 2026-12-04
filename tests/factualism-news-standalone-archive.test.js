@@ -16,7 +16,10 @@ test('separate archive starts exactly where the rolling NSW week ends',()=>{
 });
 test('standalone archive links both ways, preserves the published 4 December local programme',()=>{
   const read=file=>fs.readFileSync(path.join(root,file),'utf8');
-  assert.match(read('factualism-audit/news/index.html'),/href="\.\.\/factualism-news-archive\/"/);
+  const station='factualism-audit/news/index.html';
+  const archiveLink=read(station).match(/href="([^"]*factualism-news-archive\/)"/)?.[1];
+  assert.ok(archiveLink);
+  assert.equal(path.resolve(root,path.dirname(station),archiveLink,'index.html'),path.join(root,'factualism-news-archive/index.html'));
   assert.match(read('factualism-news-archive/index.html'),/href="\.\.\/factualism-audit\/news\/#latest"/);
   const p=JSON.parse(read('factualism-audit/news/programmes/2026-12-04.json'));
   assert.ok(programmeForDate(p,'2026-12-04')?.audio);

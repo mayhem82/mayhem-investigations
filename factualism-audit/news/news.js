@@ -80,7 +80,7 @@ function showEditionChoices(){
   get('selected-archive-label').hidden=!archived;
   if(archived){
     get('selected-archive-date').textContent=date(selectedEdition.publishedDate);
-    get('standalone-archive-edition').href='../factualism-news-archive/#'+selectedEdition.id;
+    get('standalone-archive-edition').href='../../factualism-news-archive/#'+selectedEdition.id;
   }
 }
 function programmeWindow(all,today=sydneyDay()){

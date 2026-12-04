@@ -153,7 +153,7 @@ test('Play queue navigation preserves active week playback, while explicit editi
   assert.equal(rolling.get('audio').pauseCount,beforeMidnight,'midnight does not pause the selected programme');
   assert.equal(rolling.get('audio').src,'monday.mp3');
   assert.equal(rolling.get('selected-archive-label').hidden,false);
-  assert.equal(rolling.get('standalone-archive-edition').href,'../factualism-news-archive/#2026-11-30-archive');
+  assert.equal(rolling.get('standalone-archive-edition').href,'../../factualism-news-archive/#2026-11-30-archive');
   rolling.navigate('#latest');
   assert.equal(rolling.get('audio').src,'friday.mp3');
   assert.equal(ids().includes('2026-11-30-archive'),false);
