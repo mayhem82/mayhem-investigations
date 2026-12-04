@@ -1,9 +1,62 @@
 'use strict';
+const activeRadioClips=new WeakMap();
+function bindSeparateRadioClips(player,panel,clips,prefix){
+  let index=0;
+  const show=i=>{
+    index=i;
+    const clip=clips[i];
+    player.src=prefix+clip.audio;
+    player.dataset.trackTitle=clip.title;
+    player.setAttribute('aria-label','Play '+clip.title);
+    panel.querySelectorAll('button[data-clip]').forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
+  };
+  const say=panel.querySelector('[role="status"]');
+  const play=i=>{
+    show(i);
+    say.textContent='';
+    const blocked=()=>{if(index===i&&activeRadioClips.has(player))say.textContent='Tap Play to start '+clips[i].title+'.';};
+    try{player.play()?.catch(blocked);}catch{blocked();}
+  };
+  const advance=event=>{
+    if(index+1>=clips.length)return;
+    event.stopImmediatePropagation();
+    play(index+1);
+  };
+  panel.querySelectorAll('button[data-clip]').forEach((b,i)=>b.addEventListener('click',()=>play(i)));
+  player.addEventListener('ended',advance,true);
+  const cleanup=()=>{
+    player.removeEventListener('ended',advance,true);
+    delete player.dataset.trackTitle;
+    player.setAttribute('aria-label','Play Factualism News');
+  };
+  activeRadioClips.set(player,cleanup);
+  show(0);
+}
 function renderBulletinChapters(edition,player,prefix=''){
   const panel=document.getElementById('bulletin-chapters');
   if(!panel)return;
+  activeRadioClips.get(player)?.();activeRadioClips.delete(player);
   panel.replaceChildren();panel.hidden=true;
   const radio=edition?.radioBulletin;
+  if(radio?.clips?.length){
+    const duration=s=>{const n=Math.round(s);return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');};
+    const list=document.createElement('ol');
+    list.setAttribute('aria-label','Separate bulletin recordings in playback order');
+    for(const [i,clip] of radio.clips.entries()){
+      const item=document.createElement('li'),button=document.createElement('button'),download=document.createElement('a');
+      button.type='button';button.dataset.clip=String(i);
+      button.textContent='Play '+clip.title+' · '+duration(clip.durationSeconds);
+      button.style.minHeight='44px';
+      download.href=prefix+clip.audio;download.download='';
+      download.textContent='Download '+clip.title;
+      item.append(button,document.createTextNode(' '),download);list.append(item);
+    }
+    const hint=document.createElement('p');hint.textContent='Three separate bulletin recordings. Play them in order with the station breaks, or choose any part.';
+    const status=document.createElement('p');status.setAttribute('role','status');
+    panel.append(hint,list,status);panel.hidden=false;
+    bindSeparateRadioClips(player,panel,radio.clips,prefix);
+    return;
+  }
   if(!radio?.parts?.length)return;
   panel.hidden=false;
   const hint=document.createElement('p');
@@ -106,7 +159,7 @@ function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,local
     start(next,localNotice,localFallback,'The song has ended. Tap to play Around the Macleay.');
   });
 }
-if(typeof module!=='undefined')module.exports={wireAfterBulletin,musicForEdition};
+if(typeof module!=='undefined')module.exports={wireAfterBulletin,musicForEdition,bindSeparateRadioClips};
 if(typeof document!=='undefined'){
   const get=id=>document.getElementById(id);
   bindEditionSongs(get('audio'),[get('closing-song'),get('second-song')]);

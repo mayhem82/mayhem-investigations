@@ -133,3 +133,29 @@ test('the Saturday radio cut has three navigable sections without replacing the 
   assert.ok(Math.abs(r.durationSeconds-e.durationSeconds-2*r.breakSeconds)<.3);
   assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,r.audio))).digest('hex'),r.audioSha256);
 });
+
+
+test('Saturday lists three separate bulletin MP3s and two reusable breaks',()=>{
+  const e=get(path.join(news,'editions.json')).editions.find(e=>e.id==='2026-12-05-daily');
+  const c=e.radioBulletin.clips;
+  assert.deepEqual(c.map(x=>x.title),['Bulletin Part 1','Station break 1','Bulletin Part 2','Station break 2','Bulletin Part 3']);
+  assert.equal(new Set([c[0].audio,c[2].audio,c[4].audio,e.audio]).size,4);
+  assert.equal(c[1].audio,c[3].audio);
+  for(const x of c)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,x.audio))).digest('hex'),x.audioSha256);
+});
+test('separate files advance before song handoff and can be selected directly',()=>{
+  const {bindSeparateRadioClips}=require('../factualism-audit/news/queue-music.js');
+  const c=get(path.join(news,'editions.json')).editions[0].radioBulletin.clips;
+  let onEnd, plays=0;
+  const player={dataset:{},setAttribute(){},addEventListener(event,handler,capture){assert.equal(event,'ended');assert.equal(capture,true);onEnd=handler;},play(){plays++;}};
+  const buttons=c.map(()=>({setAttribute(key,value){this[key]=value;},addEventListener(event,handler){this.click=handler;}}));
+  const panel={querySelector(){return {textContent:''};},querySelectorAll(){return buttons;}};
+  bindSeparateRadioClips(player,panel,c,'../news/');
+  assert.equal(player.src,'../news/'+c[0].audio);
+  let blocked=false;
+  const end={stopImmediatePropagation(){blocked=true;}};
+  onEnd(end);assert.equal(blocked,true);assert.equal(player.src,'../news/'+c[1].audio);
+  onEnd(end);assert.equal(player.src,'../news/'+c[2].audio);
+  buttons[4].click();assert.equal(player.src,'../news/'+c[4].audio);
+  blocked=false;onEnd(end);assert.equal(blocked,false);assert.equal(plays,3);
+});

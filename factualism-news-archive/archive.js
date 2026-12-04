@@ -148,7 +148,7 @@ async function start(){
     get('music').hidden=!(playable||hasDatedMusic);
     if(hasDatedMusic)get('wielded-derangement').hidden=false;
     get('play-status').textContent=playable?'Original recording. Press Play to listen.':correction?'This edition was superseded. The original text is retained below.':'Written presentation only. No audio was published.';
-    if(playable){audio.src=NEWS+(e.radioBulletin?.audio??e.audio);get('download').href=audio.src;setSpeed();}
+    if(playable){audio.src=NEWS+(e.radioBulletin?.audio??e.audio);get('download').href=NEWS+e.audio;setSpeed();}
     renderBulletinChapters(playable?e:null,audio,NEWS);
     const body=get('edition-text');
     body.replaceChildren(make('p',e.intro));

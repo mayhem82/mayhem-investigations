@@ -156,7 +156,7 @@ function selectEdition(e,editions){
   const hasAudio=typeof e.audio==='string'&&!announcedCorrection;
   get('player').hidden=!hasAudio;
   get('bulletin-unavailable').hidden=hasAudio;
-  if(hasAudio){audio.src=e.radioBulletin?.audio??e.audio;get('download').href=e.radioBulletin?.audio??e.audio;setSpeed();}
+  if(hasAudio){audio.src=e.radioBulletin?.audio??e.audio;get('download').href=e.audio;setSpeed();}
   else{audio.removeAttribute('src');audio.load();}
   renderBulletinChapters(hasAudio?e:null,audio);
   get('edition-heading').textContent=e.label;
@@ -177,7 +177,7 @@ function selectEdition(e,editions){
   refresh();
   bindWeek(editions);
   // Discover newly published editions without changing the current URL, clip or playback position.
-  const signature=rows=>JSON.stringify(rows.map(e=>[e.id,e.audio??null,e.transcriptSha256??null,e.radioBulletin?.audioSha256??null,e.corrects??[]]).sort((a,b)=>a[0].localeCompare(b[0])));
+  const signature=rows=>JSON.stringify(rows.map(e=>[e.id,e.audio??null,e.transcriptSha256??null,e.radioBulletin?.clips?.map(c=>c.audioSha256)??e.radioBulletin?.audioSha256??null,e.corrects??[]]).sort((a,b)=>a[0].localeCompare(b[0])));
   const loaded=signature(editions);
   let lastCheck=new Date().getTime(), checking=false;
   async function checkForEdition(){
