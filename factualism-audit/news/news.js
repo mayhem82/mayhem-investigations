@@ -51,7 +51,59 @@ function showArchiveAudits(){
   details.append(anchor('archive-coverage.json','Download complete date-by-date audit coverage'));
   panel.append(details);
 }
+let selectedEdition,week=[],weekIndex=-1,weekToken=0,weekStarted=false;
+function weekSay(s){get('week-play-status').textContent=s;}
+function stopWeek(s){weekToken++;week=[];weekIndex=-1;weekStarted=false;get('stop-week').hidden=true;if(s)weekSay(s);}
+function startWeekDay(all){
+  const e=week[weekIndex],token=++weekToken;
+  weekStarted=false;
+  if(!e){stopWeek('Week playback finished.');return;}
+  if(!e.id){stopWeek('Stopped at '+date(e.publishedDate)+': no edition is published for this date. No days were skipped.');return;}
+  selectEdition(e,all);
+  history.replaceState(null,'','#'+e.id);
+  if(get('player').hidden){stopWeek('Stopped at '+date(e.publishedDate)+': this edition has no playable narration. No days were skipped.');return;}
+  weekSay('Week playback: '+date(e.publishedDate)+' ('+(weekIndex+1)+' of '+week.length+').');
+  const blocked=()=>{if(weekToken===token)weekSay('Tap Play on the '+date(e.publishedDate)+' bulletin to continue.');};
+  try{audio.play()?.catch(blocked);}catch{blocked();}
+}
+function bindWeek(all){
+  const archives=all.filter(e=>e.id.endsWith('-archive')).map(e=>e.publishedDate).sort();
+  if(!archives.length)return;
+  const last=new Date(archives.at(-1)+'T12:00:00Z');
+  last.setUTCDate(last.getUTCDate()-(last.getUTCDay()+6)%7);
+  const monday=last.toISOString().slice(0,10);
+  function launch(from){
+    const sorted=[...all].sort((a,b)=>a.publishedDate.localeCompare(b.publishedDate)||Number(b.format==='audio')-Number(a.format==='audio'));
+    const byDate=new Map();
+    for(const e of sorted)if(e.publishedDate>=from&&!byDate.has(e.publishedDate))byDate.set(e.publishedDate,e);
+    const newest=sorted.at(-1)?.publishedDate;
+    const cursor=new Date(from+'T12:00:00Z');
+    const sunday=new Date(monday+'T12:00:00Z');sunday.setUTCDate(sunday.getUTCDate()+6);
+    const end=from===monday&&newest>sunday.toISOString().slice(0,10)?sunday.toISOString().slice(0,10):newest;
+    week=[];
+    for(let d=from;end&&d<=end;d=cursor.toISOString().slice(0,10)){
+      week.push(byDate.get(d)??{publishedDate:d,id:null});cursor.setUTCDate(cursor.getUTCDate()+1);
+    }
+    weekIndex=0;
+    get('stop-week').hidden=false;startWeekDay(all);
+  }
+  get('week-listen').hidden=false;
+  get('play-from-monday').addEventListener('click',()=>launch(monday));
+  get('play-from-oldest').textContent='Play from '+new Intl.DateTimeFormat('en-AU',{day:'numeric',month:'long',timeZone:'Australia/Sydney'}).format(new Date(archives[0]+'T00:00:00Z'));
+  get('play-from-oldest').addEventListener('click',()=>launch(archives[0]));
+  get('stop-week').addEventListener('click',()=>{stopWeek('Week playback stopped.');for(const id of Object.keys(mediaNames))get(id).pause();});
+  audio.addEventListener('playing',()=>{if(week[weekIndex]?.id===selectedEdition?.id)weekStarted=true;});
+  for(const id of ['closing-song','local-notices-audio','community-audio'])get(id).addEventListener('ended',()=>{
+    const e=week[weekIndex];
+    if(!weekStarted||!e||e.id!==selectedEdition?.id)return;
+    const loc=communityProgramme?.date===e.publishedDate&&communityProgramme?.audio;
+    const terminal=loc?(communityProgramme.radio?.stories?.audio&&communityProgramme.radio?.notices?.audio?'local-notices-audio':'community-audio'):'closing-song';
+    if(id!==terminal)return;
+    weekStarted=false;weekIndex++;startWeekDay(all);
+  });
+}
 function selectEdition(e,editions){
+  selectedEdition=e;
   audio.dispatchEvent(new Event('radioeditionchange'));
   const announcedCorrection=editions.find(other=>(other.corrects??[]).includes(e.id));
   for(const id of Object.keys(mediaNames))get(id).pause();
@@ -76,7 +128,8 @@ function selectEdition(e,editions){
   if(!editions.length){status.textContent='No production bulletin has been published.';return;}
   const list=get('edition-list'),picker=get('programme-edition');
   for(const e of editions){const option=el('option',date(e.publishedDate)+(e.audio?' · audio':' · written'));option.value=e.id;picker.append(option);}
-  picker.addEventListener('change',()=>{location.hash=picker.value;});
+  bindWeek(editions);
+  picker.addEventListener('change',()=>{if(weekIndex>=0)stopWeek('Week playback stopped when you changed edition.');location.hash=picker.value;});
   for(const e of editions){const row=el('li');row.append(anchor('#'+e.id,date(e.publishedDate)+' · '+e.label),document.createTextNode(e.audio?' (audio and transcript)':' (written edition)'));list.append(row);}
   const open=()=>{
     const id=location.hash.slice(1);
@@ -84,7 +137,7 @@ function selectEdition(e,editions){
     if(selected){selectEdition(selected,editions);get('latest').scrollIntoView();}
     else if(!get('edition-heading').textContent||id==='latest'){selectEdition(editions[0],editions);}
   };
-  window.addEventListener('hashchange',open);open();
+  window.addEventListener('hashchange',()=>{if(weekIndex>=0&&editions.some(e=>e.id===location.hash.slice(1)&&e.id!==selectedEdition?.id))stopWeek('Week playback stopped when you changed edition.');open();});open();
 })().catch(()=>{status.textContent='The edition could not load. The full audit archive is still available.';});
 json('archive-coverage.json').then(data=>{coverage=data;showArchiveAudits();}).catch(()=>{});
 (async()=>{
