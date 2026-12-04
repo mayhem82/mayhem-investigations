@@ -7,7 +7,7 @@ function bindEditionSongs(bulletin,players){
     return {player,heading:row.querySelector('h3'),meta:row.querySelector('.meta'),download:row.querySelector('a[download]')};
   }).map(x=>({...x,title:x.heading.textContent,description:x.meta.textContent,label:x.player.getAttribute('aria-label'),url:x.download.href}));
   let previous=null;
-  bulletin.addEventListener('radioeditionchange',()=>{
+  const updateSongs=()=>{
     const tracks=musicForEdition(bulletin.dataset.editionDate);
     if(tracks===previous)return;previous=tracks;
     defaults.forEach((x,i)=>{
@@ -19,7 +19,9 @@ function bindEditionSongs(bulletin,players){
       x.player.setAttribute('aria-label',item?'Play '+item[0]:x.label);
       x.player.src=url;x.download.href=url;
     });
-  });
+  };
+  bulletin.addEventListener('radioeditionchange',updateSongs);
+  updateSongs();
 }
 function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,localFallback,parts){
   if(!bulletin||!song||!notice||!fallback)return;
