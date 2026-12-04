@@ -51,7 +51,7 @@ function renderBulletinChapters(edition,player,prefix=''){
       download.textContent='Download '+clip.title;
       item.append(button,document.createTextNode(' '),download);list.append(item);
     }
-    const hint=document.createElement('p');hint.textContent='Three separate bulletin recordings. Play them in order with the station breaks, or choose any part.';
+    const hint=document.createElement('p');hint.textContent='Three separate bulletin recordings. Start with the fanfare and station ad, or choose any part.';
     const status=document.createElement('p');status.setAttribute('role','status');
     panel.append(hint,list,status);panel.hidden=false;
     bindSeparateRadioClips(player,panel,radio.clips,prefix);

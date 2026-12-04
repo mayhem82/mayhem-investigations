@@ -138,9 +138,9 @@ test('the Saturday radio cut has three navigable sections without replacing the 
 test('Saturday lists three separate bulletin MP3s and two reusable breaks',()=>{
   const e=get(path.join(news,'editions.json')).editions.find(e=>e.id==='2026-12-05-daily');
   const c=e.radioBulletin.clips;
-  assert.deepEqual(c.map(x=>x.title),['Bulletin Part 1','Station break 1','Bulletin Part 2','Station break 2','Bulletin Part 3']);
-  assert.equal(new Set([c[0].audio,c[2].audio,c[4].audio,e.audio]).size,4);
-  assert.equal(c[1].audio,c[3].audio);
+  assert.deepEqual(c.map(x=>x.title),['Opening fanfare and station ad','Bulletin Part 1','Station break 1','Bulletin Part 2','Station break 2','Bulletin Part 3']);
+  assert.equal(new Set([c[1].audio,c[3].audio,c[5].audio,e.audio]).size,4);
+  assert.equal(c[0].audio,c[2].audio);assert.equal(c[0].audio,c[4].audio);
   for(const x of c)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,x.audio))).digest('hex'),x.audioSha256);
 });
 test('separate files advance before song handoff and can be selected directly',()=>{
@@ -156,6 +156,6 @@ test('separate files advance before song handoff and can be selected directly',(
   const end={stopImmediatePropagation(){blocked=true;}};
   onEnd(end);assert.equal(blocked,true);assert.equal(player.src,'../news/'+c[1].audio);
   onEnd(end);assert.equal(player.src,'../news/'+c[2].audio);
-  buttons[4].click();assert.equal(player.src,'../news/'+c[4].audio);
+  buttons[5].click();assert.equal(player.src,'../news/'+c[5].audio);
   blocked=false;onEnd(end);assert.equal(blocked,false);assert.equal(plays,3);
 });

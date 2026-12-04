@@ -255,6 +255,12 @@
         ],
         "clips": [
           {
+            "title": "Opening fanfare and station ad",
+            "audio": "audio/2026-12-05-station-break-slow.mp3",
+            "audioSha256": "d09b5bb2d046da54e38499892c8d89811ecfaaa250751bd0aa54c598e5eedc87",
+            "durationSeconds": 8.359184
+          },
+          {
             "title": "Bulletin Part 1",
             "audio": "audio/2026-12-05-part-1.mp3",
             "audioSha256": "6777efc45e9900653d3aff10f1b17e2ad23e8faf36de1b5a3909661d7505e64e",
@@ -262,9 +268,9 @@
           },
           {
             "title": "Station break 1",
-            "audio": "audio/2026-12-05-station-break.mp3",
-            "audioSha256": "bb2b485134ea327c1f74a56138514a445cb40f89026b86afc8243d47910633a5",
-            "durationSeconds": 7.157551
+            "audio": "audio/2026-12-05-station-break-slow.mp3",
+            "audioSha256": "d09b5bb2d046da54e38499892c8d89811ecfaaa250751bd0aa54c598e5eedc87",
+            "durationSeconds": 8.359184
           },
           {
             "title": "Bulletin Part 2",
@@ -274,9 +280,9 @@
           },
           {
             "title": "Station break 2",
-            "audio": "audio/2026-12-05-station-break.mp3",
-            "audioSha256": "bb2b485134ea327c1f74a56138514a445cb40f89026b86afc8243d47910633a5",
-            "durationSeconds": 7.157551
+            "audio": "audio/2026-12-05-station-break-slow.mp3",
+            "audioSha256": "d09b5bb2d046da54e38499892c8d89811ecfaaa250751bd0aa54c598e5eedc87",
+            "durationSeconds": 8.359184
           },
           {
             "title": "Bulletin Part 3",
