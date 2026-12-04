@@ -90,14 +90,16 @@ test('switch away and back invalidates pending work even when the final date mat
 test('Play queue navigation preserves active week playback, while explicit edition changes stop it',async()=>{
   const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
   const code=fs.readFileSync(path.resolve(__dirname,'../factualism-audit/news/news.js'),'utf8');
-  async function setup(hash){
-    const nodes=new Map(),events={};
+  async function setup(hash,initial='2026-12-04T01:00:00Z'){
+    const nodes=new Map(),events={};let now=initial, tick;
+    class StationDate extends Date{constructor(...args){super(...(args.length?args:[now]));}}
     function make(){
       const handlers={};
-      return {dataset:{},textContent:'',value:'1',paused:true,pauseCount:0,options:[],
+      return {dataset:{},textContent:'',value:'1',paused:true,pauseCount:0,options:[],children:[],
+        get childElementCount(){return this.children.length;},
         addEventListener(k,fn){(handlers[k]??=[]).push(fn);},
         fire(k){for(const fn of handlers[k]??[])fn();}, dispatchEvent(ev){this.fire(ev.type);},
-        closest(){return null;},append(){},replaceChildren(){},scrollIntoView(){},
+        closest(){return null;},append(...children){this.children.push(...children);},replaceChildren(...children){this.children=children;},scrollIntoView(){},
         play(){this.paused=false;this.fire('playing');return Promise.resolve();},
         pause(){this.paused=true;this.pauseCount++;}};
     }
@@ -106,13 +108,16 @@ test('Play queue navigation preserves active week playback, while explicit editi
     const editions=[
       {id:'2026-12-04-daily',publishedDate:'2026-12-04',format:'audio',audio:'friday.mp3',stories:[]},
       {id:'2026-12-01-archive',publishedDate:'2026-12-01',format:'audio',audio:'tuesday.mp3',stories:[]},
-      {id:'2026-11-30-archive',publishedDate:'2026-11-30',format:'audio',audio:'monday.mp3',stories:[]}];
-    vm.runInNewContext(code,{document:{getElementById:get,createElement:make,createTextNode:make,querySelectorAll:()=>[]},
-      window:{addEventListener(k,fn){events[k]=fn;}},location,
+      {id:'2026-11-30-archive',publishedDate:'2026-11-30',format:'audio',audio:'monday.mp3',stories:[]},
+      {id:'2026-11-29-archive',publishedDate:'2026-11-29',format:'text',label:'Sunday',stories:[]},
+      {id:'2026-11-28-archive',publishedDate:'2026-11-28',format:'text',label:'Saturday',stories:[]},
+      {id:'2026-11-27-archive',publishedDate:'2026-11-27',format:'text',label:'Friday archive',stories:[]}];
+    vm.runInNewContext(code,{document:{getElementById:get,createElement:make,createTextNode:make,querySelectorAll:()=>[],addEventListener(k,fn){events[k]=fn;}},
+      window:{addEventListener(k,fn){events[k]=fn;}},location,Date:StationDate,setInterval(fn){tick=fn;},
       history:{replaceState(_state,_title,next){location.hash=next;}},Event:class{constructor(type){this.type=type;}},
       fetch:async name=>({ok:true,json:async()=>name==='editions.json'?{editions}:name==='community.json'?{items:[]}:{} })});
     await new Promise(setImmediate);
-    return {get,navigate(next){location.hash=next;events.hashchange();}};
+    return {get,advance(utc,event){now=utc;if(event)events[event]();else tick();},navigate(next){location.hash=next;events.hashchange();}};
   }
   const {get,navigate}=await setup('#latest');
   assert.equal(get('audio').src,'friday.mp3','a fresh link still opens the latest edition');
@@ -134,4 +139,32 @@ test('Play queue navigation preserves active week playback, while explicit editi
   assert.equal(get('audio').paused,true);
   assert.equal(get('stop-week').hidden,true);
   assert.match(get('week-play-status').textContent,/stopped/);
+  const rolling=await setup('#latest','2026-12-03T12:59:59Z');
+  const ids=()=>rolling.get('programme-edition').children.map(o=>o.value);
+  assert.equal(rolling.get('audio').src,'tuesday.mp3','future NSW editions do not appear early');
+  assert.ok(ids().includes('2026-11-27-archive'),'27 November is still in the seven-date window');
+  assert.equal(rolling.get('edition-list').children.length,0);
+  rolling.advance('2026-12-03T13:00:00Z');
+  assert.equal(ids().includes('2026-11-27-archive'),false,'oldest date ages out at NSW midnight');
+  assert.ok(ids().includes('2026-12-04-daily'));
+  assert.equal(rolling.get('edition-list').children[0].children[1].children[0].children[0].href,'#2026-11-27-archive');
+  rolling.navigate('#2026-11-30-archive');
+  rolling.get('audio').play();
+  const beforeMidnight=rolling.get('audio').pauseCount;
+  rolling.advance('2026-12-06T13:00:00Z','visibilitychange');
+  assert.equal(rolling.get('audio').pauseCount,beforeMidnight,'midnight does not pause the selected programme');
+  assert.equal(rolling.get('audio').src,'monday.mp3');
+  assert.equal(rolling.get('selected-archive-label').hidden,false);
+  rolling.navigate('#latest');
+  assert.equal(rolling.get('audio').src,'friday.mp3');
+  assert.equal(ids().includes('2026-11-30-archive'),false);
+  assert.equal(rolling.get('selected-archive-label').hidden,true);
+  const olderLink=await setup('#2026-11-30-archive','2026-12-06T13:00:00Z');
+  assert.equal(olderLink.get('audio').src,'monday.mp3','dated archive links still load the original audio');
+  assert.equal(olderLink.get('selected-archive-label').hidden,false);
+  const winter=await setup('#latest','2027-06-01T13:59:59Z');
+  assert.match(winter.get('recent-dates').textContent,/1 June 2027/);
+  winter.advance('2027-06-01T14:00:00Z');
+  assert.match(winter.get('recent-dates').textContent,/2 June 2027/);
+  assert.equal(winter.get('recent-empty').hidden,false);
 });
