@@ -76,7 +76,7 @@ if(typeof window!=='undefined')radioInstall(window,navigator,document);
 <p>Station link: <a id="station-url" style="overflow-wrap:anywhere;user-select:text" href="https://mayhem82.github.io/mayhem-investigations/factualism-audit/news/">https://mayhem82.github.io/mayhem-investigations/factualism-audit/news/</a></p>
 <p id="share-radio-status" role="status" aria-live="polite"></p>
 </section>
-<nav aria-label="Sections"><a href="#latest">Play queue</a><a href="#local">Around the Macleay</a><a href="#schedule">Radio guide</a><a href="#music">Music</a><a href="#editions">Edition archive</a><a href="../">Full audit archive</a></nav>
+<nav aria-label="Sections"><a href="#latest">Play queue</a><a href="#local">Around the Macleay</a><a href="#schedule">Radio guide</a><a href="#music">Music</a><a href="#editions">Edition archive</a><a href="#continuity">Coverage and continuity</a><a href="../">Full audit archive</a></nav>
 </div></header>
 <main id="main" class="wrap">
 <section id="latest" aria-labelledby="latest-heading">
@@ -95,6 +95,14 @@ if(typeof window!=='undefined')radioInstall(window,navigator,document);
 </ol>
 <details id="community-player" hidden><summary>Play or download the uncut Around the Macleay recording</summary><p id="community-player-date" class="meta"></p><audio id="community-audio" controls preload="none" aria-label="Play the original Around the Macleay recording"></audio><p><a id="community-download" download>Download Around the Macleay</a></p></details>
 <noscript><p>Read the <a href="editions.json">published edition text</a> and <a href="archive-coverage.json">archive coverage</a>.</p></noscript>
+</section>
+<section id="continuity" aria-labelledby="continuity-heading">
+<h2 id="continuity-heading">Coverage and continuity</h2>
+<p>What the radio has aired, what you can read, and what is still in the audit archive. An accepted audit entry is not necessarily a distinct story or an item already on air.</p>
+<p id="continuity-status" role="status">Checking the edition and audit registers…</p>
+<ul id="continuity-list"></ul>
+<p><a href="archive-coverage.json">Full audit coverage by archive date</a> · <a href="../">Original audit archive</a></p>
+<noscript><p>Read the <a href="editions.json">edition register</a> and <a href="../register.json">audit register</a> to compare coverage.</p></noscript>
 </section>
 <section id="edition-text" aria-labelledby="edition-heading">
 <div id="bulletin" hidden><p id="edition-meta" class="meta"></p><h2 id="edition-heading" class="edition-heading"></h2><div id="transcript" aria-label="Edition transcript and sources"></div><div id="archive-audits"></div></div>
@@ -140,5 +148,34 @@ function wireShare(doc,nav,win){
 if(typeof module!=='undefined')module.exports={wireShare};
 if(typeof document!=='undefined')wireShare(document,navigator,window);
 
+</script>
+<script>
+(async function(){
+  const status=document.getElementById('continuity-status'),list=document.getElementById('continuity-list');
+  if(!status||!list)return;
+  async function json(path){const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error(path);return r.json();}
+  const say=(text)=>{const item=document.createElement('li');item.textContent=text;list.append(item);return item;};
+  try{
+    const [{editions},{records},{days},local]=await Promise.all([json('editions.json'),json('../register.json'),json('archive-coverage.json'),json('community.json')]);
+    const full=records.filter(x=>x.status==='full');
+    const date=full.map(r=>r.date).sort().at(-1);
+    if(date){
+      const current=full.filter(r=>r.date===date),ids=new Set(current.map(r=>r.id)),shown=editions.filter(e=>e.publishedDate===date),accepted=current.reduce((n,r)=>n+r.accepted,0);
+      const count=(es)=>new Set(es.flatMap(e=>e.stories.filter(s=>ids.has(s.audit)).map(s=>s.audit+' '+s.candidate))).size;
+      const voice=count(shown.filter(e=>e.format==='audio')),all=count(shown);
+      status.textContent='Most recent audit day in the register: '+date+' (NSW).';
+      say(current.length+' full audits · '+accepted+' accepted classifications · '+voice+' included in playable news editions · '+(all-voice)+' available as written news only · '+Math.max(0,accepted-all)+' not represented in this day’s news scripts.');
+      const details=document.createElement('details');const summary=document.createElement('summary');summary.textContent='See the original reports from '+date;details.append(summary);
+      const ul=document.createElement('ul');
+      for(const r of current){const item=document.createElement('li'),link=document.createElement('a');link.href='../'+r.path;link.textContent=r.id+' · '+r.title;item.append(link);ul.append(item);}
+      details.append(ul);say('').append(details);
+    }else status.textContent='No full audit day was found in the current register.';
+    const dates=Object.keys(days).sort(),archive=editions.filter(e=>dates.includes(e.publishedDate)&&e.id.endsWith('-archive')),playable=archive.filter(e=>e.format==='audio').length;
+    const reports=dates.reduce((n,d)=>n+days[d].auditCount,0),stories=archive.reduce((n,e)=>n+e.stories.length,0);
+    say('Archive week '+dates[0]+' to '+dates.at(-1)+': '+archive.length+' date-specific editions, '+stories+' selected stories, '+reports+' full source audits linked. '+playable+' narrated, '+(archive.length-playable)+' still written only.');
+    if(local?.programme?.audio)say('Around the Macleay: the recorded local programme is dated '+local.programme.date+'. Unverified notices are not treated as aired; older editions do not borrow this recording.');
+    say('The site provides on-demand listening. Continuous live radio and timed replays are not connected.');
+  }catch{status.textContent='The coverage comparison could not load. The edition archive and original audit links are still available.';}
+})();
 </script>
 </body></html>
