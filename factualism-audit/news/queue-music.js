@@ -11,13 +11,13 @@ function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,local
   stories?.addEventListener('play',()=>{pauseOthers(stories);resetSplit();});
   notices?.addEventListener('play',()=>{pauseOthers(notices);resetSplit();});
   stories?.addEventListener('ended',()=>{
-    if(!interlude||!ready(stories,stories.dataset.programmeDate))return;
+    if(!interlude||!ready(stories,stories.dataset.programmeDate)||bulletin.dataset.editionDate!==stories.dataset.programmeDate)return;
     resumeDate=stories.dataset.programmeDate;
     start(interlude,interludeNote,interludeLink,'The community stories have ended. Tap to play Wielded Derangement.');
   });
   interlude?.addEventListener('ended',()=>{
     const date=resumeDate;resumeDate='';
-    if(!ready(notices,date))return;
+    if(!ready(notices,date)||bulletin.dataset.editionDate!==date)return;
     start(notices,noticesNote,noticesLink,'The song has ended. Tap to play events, Police and SES.');
   });
   function clear(n,f){if(n)n.textContent='';if(f)f.hidden=true;}
@@ -36,9 +36,12 @@ function wireAfterBulletin(bulletin,song,notice,fallback,local,localNotice,local
     start(song,notice,fallback,'The bulletin has ended. Tap to play Read the Fine Print.');
   });
   song.addEventListener('ended',()=>{
+    if(bulletin.dataset.editionDate!==nextDate)return;
     const next=ready(stories,nextDate)?stories:ready(local,nextDate)?local:null;
     if(!next)return;
     nextDate='';
+    if(localFallback)localFallback.href=next===stories?'#radio-parts':'#community-player';
+    if(next===local){const panel=local.closest('details');if(panel)panel.open=true;}
     start(next,localNotice,localFallback,'The song has ended. Tap to play Around the Macleay.');
   });
 }

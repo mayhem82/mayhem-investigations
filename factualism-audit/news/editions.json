@@ -67,6 +67,611 @@
       "durationSeconds": 251.256,
       "audioSha256": "3c8ebd274e606f341f23c9e8d882f621cc3d4d1815e430bd907846dab46b2494",
       "transcriptSha256": "3035e546917470b97e5352f70e4ed913289cffa838df44010f50f6328c1f9b8f"
+    },
+    {
+      "id": "2026-12-03-archive",
+      "publishedDate": "2026-12-03",
+      "label": "Archive edition",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News, archive edition for Thursday, 3 December 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
+      "stories": [
+        {
+          "audit": "SR-665",
+          "candidate": "A01",
+          "area": null,
+          "title": "Privacy regulator used new notice powers for the first time",
+          "text": "Australia’s privacy regulator said it issued its first infringement and compliance notices under new powers, after examining privacy practices in settings from car hire to pharmacy. It reported compliance with the three notices. A notice and a paid penalty are documented regulatory outcomes; neither means everyone had genuine choice about handing over information in every transaction.",
+          "sources": [
+            "https://www.oaic.gov.au/news/media-centre/oaic-issues-first-infringement-and-compliance-notices-under-new-powers",
+            "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/privacy-sweep-2026"
+          ]
+        },
+        {
+          "audit": "SR-665",
+          "candidate": "A02",
+          "area": null,
+          "title": "Rejected NDIS claims aren’t court findings of fraud",
+          "text": "The disability insurance agency said nearly 3,800 claims worth 3.5 million dollars were rejected during a five-month screening program, including 1.5 million dollars it associated with supports not delivered. These are agency-reported screening results, not fraud convictions. That distinction matters alongside the separate 90-day claim deadline that commenced on 1 December.",
+          "sources": [
+            "https://ndis.gov.au/news/11787-ndis-claiming-rules-tightened-protect-participants-bad-actors",
+            "https://www.health.gov.au/ministers/senator-the-hon-jenny-mcallister/media/ndis-claiming-rules-tightened-to-protect-participants-from-bad-actors?language=en"
+          ]
+        },
+        {
+          "audit": "SR-647",
+          "candidate": "A05",
+          "area": null,
+          "title": "NDIS pricing changed alongside wage reforms",
+          "text": "The agency announced changes taking effect on 1 December for several categories, including domestic help, house and yard maintenance and some home-based assistance for children. This recognises changes in wage regulation. It does not show that every participant’s funding increased by a matching amount or that additional services were actually available in a particular area.",
+          "sources": [
+            "https://www.ndis.gov.au/news/11786-new-pricing-schedule-effective-1-december-2026"
+          ]
+        },
+        {
+          "audit": "SR-645",
+          "candidate": "A02",
+          "area": null,
+          "title": "NDIS audit independence came under new controls",
+          "text": "The government announced approval conditions designed to restrict financial arrangements that could influence disability provider audits, including referral payments, commissions and revenue sharing. This addresses a different problem from a provider failing an audit. The announcement describes the control and earlier enforcement numbers; it does not demonstrate how consistently the new controls will be applied.",
+          "sources": [
+            "https://www.health.gov.au/ministers/senator-the-hon-jenny-mcallister/media/new-rules-cracking-down-on-dodgy-ndis-auditors",
+            "https://www.legislation.gov.au/F2018N00114/2025-11-15/2025-11-15/text/original/epub/OEBPS/document_1/document_1.html"
+          ]
+        },
+        {
+          "audit": "SR-654",
+          "candidate": "A02",
+          "area": null,
+          "title": "NSW environmental assessment is not federal approval",
+          "text": "State and federal ministers announced a deal to let eligible projects use NSW processes to assess both jurisdictions’ requirements while Commonwealth responsibility for final federal approval remains. A separate pilot on approval powers for solar and battery projects was still only a proposal under consultation. It is important not to conflate the signed assessment agreement with that separate proposal.",
+          "sources": [
+            "https://minister.dcceew.gov.au/watt/media-releases/joint-media-release-new-agreement-signed-fast-track-environmental-assessments-nsw",
+            "https://consult.dcceew.gov.au/nsw-assessment-bilateral-agreement"
+          ]
+        },
+        {
+          "audit": "SR-650",
+          "candidate": "A02",
+          "area": null,
+          "title": "Signed letter resolved a Queensland inquiry deadline conflict",
+          "text": "An interim report summary gave 13 April 2027 as the deadline for a Queensland inquiry on federal environmental reforms. The inquiry page said 13 July. The recovered extension letter established the later date. This was a resolved document discrepancy, not evidence that anyone intentionally misled submitters.",
+          "sources": [
+            "https://qpc.qld.gov.au/inquiry/impact-of-the-australian-governments-2025-environment-protection-reforms-on-queensland/",
+            "https://qpc.qld.gov.au/wp-content/uploads/QPC_EPBC_Summary_Interim_Report_Nov_26.pdf"
+          ]
+        },
+        {
+          "audit": "SR-658",
+          "candidate": "A02",
+          "area": null,
+          "title": "Glenorchy urgent care selection was a relocation",
+          "text": "The Commonwealth announced that a provider had been selected for a planned walk-in urgent care clinic in Glenorchy. The plan was to keep both Hobart sites open until Glenorchy started seeing patients, then close the Bathurst Street site. Tasmania would still have eight clinics. A provider selection is not an opening date or an increase in the statewide total.",
+          "sources": [
+            "https://www.health.gov.au/ministers/the-hon-mark-butler-mp/media/new-glenorchy-medicare-urgent-care-clinic-a-step-closer?language=en"
+          ]
+        },
+        {
+          "audit": "SR-648",
+          "candidate": "A02",
+          "area": null,
+          "title": "Competition review moved to a deeper stage",
+          "text": "The competition regulator sent Tabcorp’s proposed acquisition of BetMakers to a second phase of review. It said it would examine rivals’ access to data and software, how supply terms might change and whether sensitive competitor information could become available. Moving to Phase Two is a procedural decision, not a conclusion that any of those harms has occurred.",
+          "sources": [
+            "https://www.accc.gov.au/media-release/tabcorp%E2%80%99s-acquisition-of-betmakers-requires-phase-2-review",
+            "https://www.accc.gov.au/public-registers/acquisitions-and-mergers-registers/acquisitions-register/tabcorp-betmakers"
+          ]
+        }
+      ],
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+    },
+    {
+      "id": "2026-12-02-archive",
+      "publishedDate": "2026-12-02",
+      "label": "Archive edition",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News, archive edition for Wednesday, 2 December 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
+      "stories": [
+        {
+          "audit": "SR-642",
+          "candidate": "A01",
+          "area": "Macleay Valley",
+          "title": "Maclean levee works start; Kempsey sites separate",
+          "text": "NSW said Maclean was the first site under a jointly funded 36 million dollar levee repair programme. The same programme listed Kempsey’s Smithtown, central business district and RSL levees, but their inclusion did not mean construction started at those sites. The recovery programme covers six council areas; the total is not the budget for an individual Kempsey levee.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/flood-resilience-works-underway-at-maclean-to-protect-local-communities"
+          ]
+        },
+        {
+          "audit": "SR-642",
+          "candidate": "A02",
+          "area": null,
+          "title": "New broadband coverage doesn’t count actual connections",
+          "text": "NSW credited four fixed wireless towers with making broadband available to nearly 1,300 premises around Goulburn and Upper Lachlan. Two more towers were expected to extend availability to another 350. Coverage is useful, but households that can order a service are not the same as households connected, nor does the announcement measure affordability or actual performance.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/79-million-investment-delivers-better-broadband-for-goulburn-and-upper-lachlan"
+          ]
+        },
+        {
+          "audit": "SR-636",
+          "candidate": "A04",
+          "area": null,
+          "title": "Regional airfare inquiry said hearings had taken place",
+          "text": "The Productivity Commission reported that regional airfares hearings took place on 27 November, 30 November and 2 December. At the audit checkpoint the recordings and transcripts were still listed as forthcoming. That moves the evidence from hearings scheduled to hearings institutionally reported as held, but cannot establish what witnesses said or what the final inquiry will recommend.",
+          "sources": [
+            "https://www.pc.gov.au/inquiries-and-research/regional-airfares/public-hearings/"
+          ]
+        },
+        {
+          "audit": "SR-637",
+          "candidate": "A02",
+          "area": null,
+          "title": "Renewables selection list and department count disagreed",
+          "text": "Government announced 17 renewable projects selected for a tender, subject to contracts. The tender administrator showed 17 projects, but the departmental list examined in the audit had 16. The omitted 298-megawatt Victorian project explains the capacity difference between the two lists. Selection is not a signed contract or electricity already being delivered.",
+          "sources": [
+            "https://minister.dcceew.gov.au/wilson/media-releases/joint-media-release-17-new-renewables-projects-power-25-million-homes",
+            "https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme/closed-cis-tenders"
+          ]
+        },
+        {
+          "audit": "SR-639",
+          "candidate": "A01",
+          "area": null,
+          "title": "Temporary aged-care liability protection ended",
+          "text": "Legislation and regulator guidance identified 1 December as the end of a temporary, conditional liability protection surrounding specified uses of restrictive practices. The underlying duties on consent, necessity, alternatives, documentation and review continued. Ending that protection cannot be described as a blanket prohibition on all restrictive practices, or as a finding about a particular resident’s case.",
+          "sources": [
+            "https://www.legislation.gov.au/C2024A00104/2026-10-31/2026-10-31/text/original/epub/OEBPS/document_1/document_1.html",
+            "https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026"
+          ]
+        },
+        {
+          "audit": "SR-639",
+          "candidate": "A03",
+          "area": null,
+          "title": "Aged-care open disclosure goes beyond fixing the problem",
+          "text": "An updated quality regulator framework sets out how providers should speak with older people about incidents, complaints and feedback. The steps include explaining what happened, what the person experienced, what has been done and how recurrence will be prevented. The framework establishes what providers are expected to do, not how often they actually do it.",
+          "sources": [
+            "https://www.agedcarequality.gov.au/news-publications/news/updated-open-disclosure-framework-now-available",
+            "https://www.agedcarequality.gov.au/resource-library/open-disclosure-framework"
+          ]
+        },
+        {
+          "audit": "SR-627",
+          "candidate": "A02",
+          "area": null,
+          "title": "WA audit found contaminated-site cases assigned to ex-staff",
+          "text": "Western Australia’s Auditor-General reported that 771 contaminated or potentially contaminated site cases requiring work remained assigned to former employees. The categories covered both investigation and remediation. The finding identifies a follow-up and ownership failure in the reviewed system; it does not tell us that every site had the same hazard or posed an immediate risk.",
+          "sources": [
+            "https://audit.wa.gov.au/reports-and-publications/reports/assessment-of-contaminated-sites/"
+          ]
+        }
+      ],
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+    },
+    {
+      "id": "2026-12-01-archive",
+      "publishedDate": "2026-12-01",
+      "label": "Archive edition",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News, archive edition for Tuesday, 1 December 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
+      "stories": [
+        {
+          "audit": "SR-607",
+          "candidate": "A01",
+          "area": "Macleay Valley",
+          "title": "Kempsey capital-project oversight motion was defeated",
+          "text": "Kempsey’s draft minutes record a two-to-four vote against consolidating major General Fund project costs, funding, ongoing expenses and cumulative commitments in one overview. The extracted record’s heading looked like a resolution, but the outcome said lost. Council also adopted financial policies and noted financial reports. The vote does not establish that no other oversight exists.",
+          "sources": [
+            "https://www.kempsey.nsw.gov.au/files/sharedassets/public/v/1/docs/departments/governance/meetings/2026/minutes/ordinary-council-meeting-17-november-2026-minutes_1.pdf#page=13",
+            "https://www.kempsey.nsw.gov.au/files/sharedassets/public/v/1/docs/departments/governance/meetings/2026/minutes/ordinary-council-meeting-17-november-2026-minutes_1.pdf#page=1"
+          ]
+        },
+        {
+          "audit": "SR-597",
+          "candidate": "A01",
+          "area": null,
+          "title": "More households used energy hardship help, but debt persisted",
+          "text": "The Australian Energy Regulator estimated 4.6 per cent of residential electricity customers had sustained payment difficulty at the end of June, up from 4.0 per cent a year earlier. Hardship participation also rose. Average debt when a customer entered hardship reached 2,340 dollars. Access to assistance improved by some measures, but enrolment is not the same as getting back on top of bills.",
+          "sources": [
+            "https://www.aer.gov.au/news/articles/news-releases/consumers-more-active-energy-market-payment-difficulties-remain",
+            "https://www.aer.gov.au/publications/reports/performance/annual-retail-markets-report-2025-26"
+          ]
+        },
+        {
+          "audit": "SR-600",
+          "candidate": "A03",
+          "area": null,
+          "title": "North Lismore replacement housing moved to civil works",
+          "text": "NSW announced civil works for 85 housing lots in North Lismore, including 78 reserved at a fixed price for eligible owners who had accepted a flood buyback. Five lots were retained for planned social housing, subject to design. A reserved lot or a construction announcement is not a house people have moved into.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/north-lismore-housing-civil-works-start"
+          ]
+        },
+        {
+          "audit": "SR-608",
+          "candidate": "A03",
+          "area": null,
+          "title": "Initial wage rise for covered home care disability workers",
+          "text": "The wage award set an initial increase of up to 15 per cent for covered home care disability employees from the first full pay period on or after 1 December. Rates depend on classification. The figures are minimum award wages rather than individual take-home pay, and the rest of the reforms were not all due that day.",
+          "sources": [
+            "https://awards.fairwork.gov.au/MA000100.html",
+            "https://www.fairwork.gov.au/about-us/workplace-laws/award-changes/major-award-changes/gender-undervaluation-priority-awards-review/changes-to-the-social-community-home-care-and-disability-services-award?_bhlid=010309802c30ec0a70e468faf8479720b692ee96"
+          ]
+        },
+        {
+          "audit": "SR-614",
+          "candidate": "A01",
+          "area": null,
+          "title": "NDIS claim time limit moved to 90 days",
+          "text": "Legislation commencing 1 December reduced the default claim window from two years to 90 days from provision of a support. The audit distinguished the default from exceptional treatment of late claims and from the agency’s separate screening programme. If a particular claim is at issue, the underlying rules and transition matter, not just the headline date.",
+          "sources": [
+            "https://www.legislation.gov.au/C2026A00066/asmade/2026-08-20/text/original/epub/OEBPS/document_1/document_1.html",
+            "https://www.legislation.gov.au/C2013A00020/2026-11-20/2026-11-20/text/original/epub/OEBPS/document_1/document_1.html"
+          ]
+        },
+        {
+          "audit": "SR-612",
+          "candidate": "A01",
+          "area": null,
+          "title": "Preschool fee caps depend on the service’s old fee",
+          "text": "NSW’s 2027 guidelines apply to qualifying not-for-profit community and mobile preschools. Existing services that reported a maximum funded-hours daily fee of 20 dollars or less can generally charge up to 20 dollars; above that, the limit is 4.3 per cent over the relevant baseline. This is not a single fee capped at 20 dollars for every childcare service.",
+          "sources": [
+            "https://education.nsw.gov.au/early-childhood-education/operating-an-early-childhood-education-service/grants-and-funded-programs/universal-preschool-funding/2027-universal-preschool-funding-program-guidelines"
+          ]
+        },
+        {
+          "audit": "SR-604",
+          "candidate": "A03",
+          "area": null,
+          "title": "A fare cap isn’t necessarily affordable for a family",
+          "text": "A Pilbara community group told the regional airfares inquiry that high fares and limited seats affect access to family support and medical travel. Its example of five return fares at 770 dollars came to 3,850 dollars before other costs. Those are attributed figures from a submission, not a national price survey, but show what a per-person cap leaves out.",
+          "sources": [
+            "https://assets.pc.gov.au/2026-11/sub131-regional-airfares.pdf?VersionId=3pynuu5yyW.yLZUVySPwVjvIIdNSiz9q",
+            "https://www.pc.gov.au/inquiries-and-research/regional-airfares/submissions/"
+          ]
+        }
+      ],
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+    },
+    {
+      "id": "2026-11-30-archive",
+      "publishedDate": "2026-11-30",
+      "label": "Archive edition",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News, archive edition for Monday, 30 November 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
+      "stories": [
+        {
+          "audit": "SR-571",
+          "candidate": "A02",
+          "area": "Macleay Valley",
+          "title": "Kempsey by-election campaign caps",
+          "text": "The NSW Electoral Commission listed an expenditure cap of 31,900 dollars for a non-mayoral candidate and 10,640 dollars for a third-party campaigner for the Kempsey by-election. The cap period ran from 23 November to election day on 16 January. These are the published limits, not a record of what anyone spent or a finding that a campaign breached them.",
+          "sources": [
+            "https://elections.nsw.gov.au/electoral-funding/electoral-expenditure/caps-on-electoral-expenditure/expenditure-caps-for-the-2026-nsw-local-government-by-elections",
+            "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election"
+          ]
+        },
+        {
+          "audit": "SR-593",
+          "candidate": "A02",
+          "area": null,
+          "title": "Ballina scheduled permanent bridge embankment repairs",
+          "text": "Ballina Council scheduled strengthening at the Maguires Creek Bridge embankment on Eltham Road from 30 November as part of reconstruction after the 2022 floods. It expected about eight weeks, weather permitting, with both directions open under traffic control. This is a works schedule, not proof of commencement or completion; current traffic information should be checked separately.",
+          "sources": [
+            "https://www.ballina.nsw.gov.au/Council/News-Careers-and-Feedback/Media-Releases/Flood-recovery-works-%E2%80%93-Maguires-Creek-Bridge-Eltham-Road",
+            "https://www.ballina.nsw.gov.au/Home"
+          ]
+        },
+        {
+          "audit": "SR-582",
+          "candidate": "A03",
+          "area": null,
+          "title": "Permanent classrooms planned after years in demountables",
+          "text": "NSW said construction was underway at Murwillumbah East Public School. The planned works include four classrooms, three support classrooms, a canteen and covered play area, with a mid-2027 target. The government said two temporary buildings had been there for about 30 years. Work under way is not the same as students moving into the new rooms.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-builds-back-better-for-murwillumbah-school-community"
+          ]
+        },
+        {
+          "audit": "SR-588",
+          "candidate": "A04",
+          "area": null,
+          "title": "Aged-care reporting check found wrongly counted minutes",
+          "text": "A departmental check found issues at 31 of 35 residential aged-care services it picked for a risk-based sample. Examples were hours attributed to ineligible workers and non-direct-care tasks counted as care minutes. It recommended resubmission in seven cases. The sample was chosen on risk, so the results cannot tell us how common the errors are across all homes.",
+          "sources": [
+            "https://www.health.gov.au/resources/publications/care-minutes-and-247-registered-nurse-reporting-assurance-external-summary-quarter-1-1-july-to-30-september-2025-2026?language=en",
+            "https://www.health.gov.au/sites/default/files/2026-11/care-minutes-and-24-7-registered-nurse-reporting-assurance-external-summary-quarter-1-1-july-to-30-september-2025-2026_0.pdf"
+          ]
+        },
+        {
+          "audit": "SR-590",
+          "candidate": "A02",
+          "area": null,
+          "title": "Victorian regulator cancelled an aged-care labour hire licence",
+          "text": "Victoria’s Labour Hire Authority said Barton Care’s licence cancellation took effect on 30 November, after an earlier suspension. Among the qualifications the authority examined it assessed nearly 70 per cent as invalid. That figure refers to qualifications examined, not every employee or resident. These are the regulator’s findings, not findings from a court.",
+          "sources": [
+            "https://www.labourhireauthority.vic.gov.au/latest-news/media-release-major-aged-care-staffing-agency-out-of-victoria-after-licence-cancelled-by-victorian-labour-hire-regulator/"
+          ]
+        },
+        {
+          "audit": "SR-593",
+          "candidate": "A01",
+          "area": null,
+          "title": "Energy ombudsman complaints can draw on metering data",
+          "text": "A rule change in force from 26 November allows retailers to ask their metering coordinators for information or reasonable help responding to a small customer complaint to an energy ombudsman. Coordinators must respond promptly and seek help from relevant providers when necessary. This can help retrieve evidence; it does not guarantee the customer’s preferred outcome.",
+          "sources": [
+            "https://www.aemc.gov.au/rule-changes/real-time-data-consumers",
+            "https://www.aemc.gov.au/sites/default/files/2025-12/final_electricity_rule_-_real-time_data_for_consumers.pdf"
+          ]
+        },
+        {
+          "audit": "SR-572",
+          "candidate": "A01",
+          "area": null,
+          "title": "A regional airfare submission describes health access costs",
+          "text": "A visiting allied health practitioner told the Productivity Commission a trip to Port Lincoln now cost about 850 dollars in total, not just airfare, and that a day’s visit covered about 30 patients. The submission illustrates how travel can affect whether care is offered locally. It is one practitioner’s account, not a verified average for every regional service.",
+          "sources": [
+            "https://assets.pc.gov.au/2026-11/sub125-regional-airfares.pdf?VersionId=Ey7BBG_xRmnrn6d3nJDtlfxQk7FHM5y",
+            "https://www.pc.gov.au/inquiries-and-research/regional-airfares/submissions/"
+          ]
+        }
+      ],
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+    },
+    {
+      "id": "2026-11-29-archive",
+      "publishedDate": "2026-11-29",
+      "label": "Archive edition",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News, archive edition for Sunday, 29 November 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
+      "stories": [
+        {
+          "audit": "SR-553",
+          "candidate": "A02",
+          "area": null,
+          "title": "Permanent power was a separate sewer project dependency",
+          "text": "Kempsey’s tender for permanent power covered the Stuarts Point treatment plant, Fishermans Reach flushing station and Grassy Head pump station. The listing described temporary power as an early construction option and permanent supply as important to commissioning. A power tender confirms the dependency was identified; it does not confirm the supply was installed or the sewer service was operating.",
+          "sources": [
+            "https://www.kempsey.nsw.gov.au/Business/Doing-business-with-Council/Current-tenders-EOI"
+          ]
+        },
+        {
+          "audit": "SR-558",
+          "candidate": "A02",
+          "area": "Macleay Valley",
+          "title": "Two Kempsey pages disagree at exactly $150,000",
+          "text": "Kempsey’s tender page described disclosure for awarded contracts worth more than 150,000 dollars. Its contracts register described 150,000 dollars or more. The difference matters for a contract valued at exactly that figure. The information commissioner’s published explanation uses the inclusive threshold. The wording difference alone does not establish that a particular contract was missing.",
+          "sources": [
+            "https://www.kempsey.nsw.gov.au/Business/Doing-business-with-Council/Current-tenders-EOI",
+            "https://www.kempsey.nsw.gov.au/Your-Council/About-Council/Corporate-management/Register-of-Government-Contracts"
+          ]
+        },
+        {
+          "audit": "SR-549",
+          "candidate": "A01",
+          "area": null,
+          "title": "Ombudsman disclosed use of AI case summaries",
+          "text": "A partial freedom-of-information release identified an AI tool in Microsoft Dynamics that summarises complaint details and recent correspondence for handlers. This is evidence of a summary function in an operating process, not proof AI makes complaint decisions. The released page doesn’t establish how often the tool omits details or how every summary is checked against the complainant’s own words.",
+          "sources": [
+            "https://www.ombudsman.gov.au/about/audit-risk-and-foi/freedom-of-information/foi-disclosure-log",
+            "https://www.ombudsman.gov.au/__data/assets/pdf_file/0007/331000/FOI-2026-80168.pdf"
+          ]
+        },
+        {
+          "audit": "SR-554",
+          "candidate": "A02",
+          "area": null,
+          "title": "Human review doesn’t necessarily remove an AI disclosure duty",
+          "text": "The privacy changes were due to begin on 10 December. The legislation and regulator guidance distinguish between a computer making a significant decision and a computer materially and directly contributing to one using someone’s personal information. A human being in the process does not automatically make disclosure irrelevant. The requirement depends on whether the legal conditions apply.",
+          "sources": [
+            "https://www.legislation.gov.au/C2024A00128/asmade/2024-12-10/text/1/epub/OEBPS/document_1/document_1.html",
+            "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making"
+          ]
+        },
+        {
+          "audit": "SR-552",
+          "candidate": "A01",
+          "area": null,
+          "title": "Signed fire ant order and announcement gave different dates",
+          "text": "The signed Auburn fire ant order said it expired on 26 May 2027. An announcement issued the same day gave 25 April. The plain-English guide agreed with the signed order. The audit preserved both and treated the instrument as the source for its expiry, without inferring why the publication differed. This is not a current biosecurity advisory.",
+          "sources": [
+            "https://www.nsw.gov.au/sites/default/files/2026-11/biosecurity-fire-ant-auburn-control-order-2026.pdf",
+            "https://www.dpird.nsw.gov.au/about-us/media-centre/releases/2026/ministerial/nsw-government-introduces-biosecurity-control-order-as-part-of-fire-ant-escalation-effort"
+          ]
+        },
+        {
+          "audit": "SR-548",
+          "candidate": "A01",
+          "area": null,
+          "title": "Perth transitional housing was announced, not opened",
+          "text": "State and federal ministers announced plans for 48 Perth-area dwellings, including 31 intended for transitional accommodation after family and domestic violence and 17 for young people at risk of homelessness. The federal minister described approximately 23 million dollars in construction funding. The announcement establishes planned housing, not a current vacancy or completed dwelling.",
+          "sources": [
+            "https://ministers.pmc.gov.au/gorman/doorstop-interview-innaloo-wa"
+          ]
+        },
+        {
+          "audit": "SR-569",
+          "candidate": "A01",
+          "area": null,
+          "title": "Aged-care reporting needs two different waiting measures",
+          "text": "In responding to aged-care bill scrutiny, the government set out steps on reporting access. The audit distinguished the number of people still waiting from the elapsed time for people who actually commenced care: they answer different questions. A response to committee recommendations is important, but it is not itself a count of everyone waiting or evidence that waiting times fell.",
+          "sources": [
+            "https://www.health.gov.au/resources/publications/australian-government-response-to-the-community-affairs-legislation-committee-report-on-the-aged-care-bill-2024-provisions?language=en",
+            "https://www.health.gov.au/sites/default/files/2026-11/australian-government-response-to-the-community-affairs-legislation-committee-report-on-the-aged-care-bill-2024-provisions.pdf"
+          ]
+        }
+      ],
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+    },
+    {
+      "id": "2026-11-28-archive",
+      "publishedDate": "2026-11-28",
+      "label": "Archive edition",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News, archive edition for Saturday, 28 November 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
+      "stories": [
+        {
+          "audit": "SR-530",
+          "candidate": "A02",
+          "area": "Macleay Valley",
+          "title": "Council refused a narrower Willawarrin school buffer",
+          "text": "Kempsey Council’s draft minutes record a five-to-zero refusal of a proposed change that would have cut the buffer to Willawarrin Public School from 100 metres to 50. Council said the supporting technical evidence was insufficient and it was not satisfied the modified proposal was substantially the same development. The mayor declared an interest and left. The vote concerns that modification, not a decision on every future proposal.",
+          "sources": [
+            "https://www.kempsey.nsw.gov.au/files/sharedassets/public/v/1/docs/departments/governance/meetings/2026/minutes/ordinary-council-meeting-17-november-2026-minutes_1.pdf"
+          ]
+        },
+        {
+          "audit": "SR-543",
+          "candidate": "A02",
+          "area": "Macleay Valley",
+          "title": "Kempsey’s own evidence to the flood recovery inquiry",
+          "text": "In supplementary answers to NSW Parliament, Kempsey Council asked for earlier engagement, shared mapping, clearer contacts and quicker funding eligibility advice. It described isolated Toose Road residents and numerous approvals affecting recovery works. That is Council’s evidence to the inquiry, not independent confirmation that any particular agency caused the delay or that a fix was delivered.",
+          "sources": [
+            "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3136",
+            "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Fladocs%2Fother%2F23508%2FAnswers+to+supplementary+questions+-+Kempsey+Shire+Council+-+30+March+2026.PDF"
+          ]
+        },
+        {
+          "audit": "SR-543",
+          "candidate": "A01",
+          "area": null,
+          "title": "Flood inquiry response contains an internal mismatch",
+          "text": "The NSW Government’s written response says 22 of 23 recommendations were supported or supported in principle. Yet the entries for recommendations 11 and 18 both say noted. The audit preserved the difference instead of treating the headline as the same as each individual response. Neither a response nor an in-principle commitment establishes completion on the ground.",
+          "sources": [
+            "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3136",
+            "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Fladocs%2Finquiries%2F3136%2FGovernment+response+-+Review+of+the+operations+of+the+NSW+Reconstruction+Authority+regarding+the+NSW+East+Coast+severe+weather+from+May+2025.pdf"
+          ]
+        },
+        {
+          "audit": "SR-528",
+          "candidate": "A01",
+          "area": null,
+          "title": "Mid North Coast aged-care wait reported at 283 days",
+          "text": "The statutory report for July to September put the median elapsed time in the Mid North Coast planning region at 283 days across covered service types, versus 267 nationally. The report measures time from first application to service commencement, not simply days waiting after approval. The mix of service pathways matters. It is not a forecast for any individual applicant.",
+          "sources": [
+            "https://www.health.gov.au/resources/publications/aged-care-act-2024-wait-times-report-residential-care-and-support-at-home-third-report-quarter-1",
+            "https://www.health.gov.au/sites/default/files/2026-11/aged-care-act-2024-wait-times-report-residential-care-and-support-at-home-third-report-quarter-1-easy-read.pdf"
+          ]
+        },
+        {
+          "audit": "SR-541",
+          "candidate": "A03",
+          "area": null,
+          "title": "NSW announced a joint cyber response pilot",
+          "text": "NSW said it would embed government cyber-security specialists within Police cyber teams to share intelligence, response and reporting. The announced 87.7 million dollars over four years was for Cyber Security NSW overall, not just this pilot. A joint arrangement is a concrete change; the announcement does not establish that response times or outcomes improved.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/nsw-strengthens-frontline-response-to-cybercrime-launching-joint-agency-cyber-command-centre"
+          ]
+        },
+        {
+          "audit": "SR-532",
+          "candidate": "A03",
+          "area": null,
+          "title": "Unsolicited sales: regulator proposed an opt-in",
+          "text": "The competition regulator proposed having customers separately confirm an unsolicited sale before payment and the agreement proceed, instead of relying on someone to cancel later. In its review, just over half of surveyed buyers said they received a written agreement. This was a proposed consumer safeguard and survey evidence, not a new rule already in force.",
+          "sources": [
+            "https://www.accc.gov.au/media-release/misleading-and-high-pressure-unsolicited-sales-practices-widespread"
+          ]
+        },
+        {
+          "audit": "SR-545",
+          "candidate": "A05",
+          "area": null,
+          "title": "Victorian election-night count was still provisional",
+          "text": "At 9:45 pm NSW time on election night the Victorian Electoral Commission’s snapshot showed around 1.19 million Lower House votes counted, roughly a quarter of enrolment. All 88 districts were still counting and none had been declared in that snapshot. This is an archive of the stage reached that night, not a report of final turnout, winners or the current tally.",
+          "sources": [
+            "https://www.vec.vic.gov.au/results/2026-results/district-election-page"
+          ]
+        }
+      ],
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
+    },
+    {
+      "id": "2026-11-27-archive",
+      "publishedDate": "2026-11-27",
+      "label": "Archive edition",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News, archive edition for Friday, 27 November 2026. These are stories sourced from the audits for that NSW date. Where a source was published earlier, we’ll say so or make clear it’s an archive finding, not today’s announcement.",
+      "stories": [
+        {
+          "audit": "SR-523",
+          "candidate": "A02",
+          "area": "Macleay Valley",
+          "title": "Kempsey by-election timetable",
+          "text": "One seat is vacant on Kempsey Shire Council. The NSW Electoral Commission set the by-election for 16 January 2027. In the timetable reviewed on 27 November, the residential roll was to close at 6 pm on 7 December, with early voting from 9 to 15 January and postal applications closing at 5 pm on 11 January. Those are published arrangements; they don’t show how accessible each venue will be.",
+          "sources": [
+            "https://elections.nsw.gov.au/elections/local-government-elections/kempsey-shire-council-by-election",
+            "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-1"
+          ]
+        },
+        {
+          "audit": "SR-508",
+          "candidate": "A07",
+          "area": "Macleay Valley",
+          "title": "Land proposed for a Kempsey sewage pump upgrade",
+          "text": "Kempsey Council’s indexed notice proposed classifying land acquired for the SPS R20 sewage pumping station upgrade as operational land, with a displayed closing date of 29 December. The audit could not open the original page directly. This was a proposal, not a decision, and the indexed notice does not establish the acquisition terms or what work was completed.",
+          "sources": [
+            "https://www.kempsey.nsw.gov.au/Home"
+          ]
+        },
+        {
+          "audit": "SR-509",
+          "candidate": "A06",
+          "area": null,
+          "title": "Ambulance referrals sent some patients to home care",
+          "text": "NSW Health said more than 1,200 people with lower-acuity needs received care at home instead of travelling to emergency departments in Illawarra and Shoalhaven from June to September. Paramedics referred suitable patients after assessment. The number shows use of an alternative pathway; the announcement did not publish a controlled comparison of how patients fared.",
+          "sources": [
+            "https://www.health.nsw.gov.au/news/Pages/20261125_00.aspx"
+          ]
+        },
+        {
+          "audit": "SR-511",
+          "candidate": "A02",
+          "area": null,
+          "title": "Ombudsman advertised fewer face-to-face hours",
+          "text": "The Commonwealth Ombudsman advertised new in-person complaint hours from 1 December: 10 am to 2 pm, Tuesday to Thursday, instead of 10 am to 4 pm on weekdays. That reduces the nominal weekly window from 30 hours to 12. Phone and online routes remained available in the notice; the new hours don’t measure actual staffing or appointments.",
+          "sources": [
+            "https://www.ombudsman.gov.au/contact-us"
+          ]
+        },
+        {
+          "audit": "SR-517",
+          "candidate": "A04",
+          "area": null,
+          "title": "Consumer guarantees still apply when businesses use AI",
+          "text": "The competition and consumer regulator said businesses using artificial intelligence still need to honour consumer guarantees. Its November advice included correcting misleading information, giving remedies and making human review available when automated help fails. That is guidance, not evidence businesses followed it. For listeners, an automated reply is not the end of a valid complaint.",
+          "sources": [
+            "https://www.accc.gov.au/media-release/think-and-check-before-letting-ai-shop-on-your-behalf"
+          ]
+        },
+        {
+          "audit": "SR-511",
+          "candidate": "A05",
+          "area": null,
+          "title": "What grocery price monitoring can actually show",
+          "text": "The competition regulator set a pre-prohibition benchmark to help compare grocery prices, costs and margins before and after the ban on excessive pricing began on 1 July. Consumer and supplier reports helped inform which products it would examine. The audit found the monitoring plan, not an actual finding that any particular price was excessive.",
+          "sources": [
+            "https://www.accc.gov.au/media-release/focus-products-for-excessive-pricing-check-announced"
+          ]
+        },
+        {
+          "audit": "SR-519",
+          "candidate": "A05",
+          "area": null,
+          "title": "NSW reports residents moving into South Grafton homes",
+          "text": "NSW reported people moving into 16 modular social homes at South Grafton, managed by Northern Rivers Housing. Eight have one bedroom and eight have two. Another 32 were still under construction. The first 16 are reported move-ins, not simply a funding announcement, but the release does not show an independent count or the effect on the waiting list.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/new-modular-homes-deliver-housing-security-south-grafton"
+          ]
+        }
+      ],
+      "outro": "That’s this edition of Factualism News. The source links are with each story, and the full audit list for this date is on the edition page."
     }
   ]
 }
