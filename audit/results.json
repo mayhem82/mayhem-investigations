@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T14:22:34.818Z",
-  "revision": "139b75bc8df403758308a6574d4f944b0d10db84",
+  "generatedAt": "2026-12-05T19:11:58.479Z",
+  "revision": "11b8bee31337686f56d56d579419391b83907eeb",
   "workingTreeChanges": true,
   "status": "FAILED",
   "totalErrors": 870,
@@ -78,11 +78,11 @@
         "contradictions": 2,
         "openQuestions": 18,
         "threads": 12,
-        "automationLog": 116,
+        "automationLog": 117,
         "searchLog": 58,
-        "decisions": 119,
+        "decisions": 120,
         "changeLog": 8,
-        "investigationNotes": 161
+        "investigationNotes": 162
       }
     },
     {
