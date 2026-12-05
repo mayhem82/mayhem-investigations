@@ -1,7 +1,7 @@
 'use strict';
 const get=id=>document.getElementById(id);
 const audio=get('audio'),speed=get('speed'),status=get('status');
-let currentDate='',communityProgramme=null,coverage=null;
+let currentDate='',communityProgramme=null,coverage=null,localRevision=0;
 const mediaNames={'audio':'Factualism bulletin','closing-song':'Read the Fine Print','community-stories-audio':'Community stories','second-song':'Wielded Derangement','local-notices-audio':'Public notices, events, Police and SES','community-audio':'Uncut Around the Macleay'};
 for(const [id,label] of Object.entries(mediaNames)){
   const media=get(id);const row=media.closest('li');
@@ -152,7 +152,7 @@ function selectEdition(e,editions){
   audio.dispatchEvent(new Event('radioeditionchange'));
   const announcedCorrection=editions.find(other=>(other.corrects??[]).includes(e.id));
   for(const id of Object.keys(mediaNames))get(id).pause();
-  currentDate=e.publishedDate;showEditionChoices();showDatedParts();showArchiveAudits();
+  currentDate=e.publishedDate;showEditionChoices();showArchiveAudits();void loadLocalProgramme(currentDate);
   const hasAudio=typeof e.audio==='string'&&!announcedCorrection;
   get('player').hidden=!hasAudio;
   get('bulletin-unavailable').hidden=hasAudio;
@@ -216,32 +216,53 @@ function selectEdition(e,editions){
   window.addEventListener('hashchange',()=>{if(weekIndex>=0&&editions.some(e=>e.id===location.hash.slice(1)&&e.id!==selectedEdition?.id))stopWeek('Week playback stopped when you changed edition.');open();});open();
 })().catch(()=>{status.textContent='The edition could not load. The full audit archive is still available.';});
 json('archive-coverage.json').then(data=>{coverage=data;showArchiveAudits();}).catch(()=>{});
-(async()=>{
-  const {items,programme,date:notesDate}=await json('community.json');
+const communityMedia=['community-audio','community-stories-audio','local-notices-audio'];
+for(const id of communityMedia)get(id).addEventListener('loadedmetadata',setSpeed);
+async function loadLocalProgramme(day){
+  const revision=++localRevision;
   const list=get('community-list');
-  function card(item){const article=el('article');article.append(el('p',[date(item.date),item.category,item.publisher].join(' · '),'meta'),el('h3',item.title),el('p',item.text),sources(item.sources));return article;}
+  communityProgramme=null;
+  for(const id of communityMedia){
+    const player=get(id);
+    player.pause();
+    player.removeAttribute('src');
+    delete player.dataset.programmeDate;
+    player.load();
+  }
+  showDatedParts();
+  get('community-intro').textContent='';
+  get('community-outro').textContent='';
+  get('local-source-date').textContent='Checking local source notes for '+date(day)+'.';
+  list.replaceChildren();
+  let data=null;
+  try{data=await json('programmes/'+day+'.json');}catch{
+    try{const latest=await json('community.json');if((latest.programme?.date??latest.date)===day)data=latest;}catch{}
+  }
+  if(revision!==localRevision||day!==currentDate)return;
+  if(!data||(data.programme?.date??data.date)!==day){
+    get('local-source-date').textContent='No dated local programme is available for '+date(day)+'.';return;
+  }
+  const {items,programme}=data;
   const recorded=new Set(programme?.itemIds??[]);
-  if(!programme&&notesDate)get('local-source-date').textContent='Written community notes for '+date(notesDate)+'. Separate from formal audits.';
-  if(programme&&programme.audio){
+  get('local-source-date').textContent=(programme?.audio?'Source notes for ':'Written community notes for ')+date(day)+'. Separate from formal audits.';
+  function card(item){const article=el('article');article.append(el('p',[date(item.date),item.category,item.publisher].join(' · '),'meta'),el('h3',item.title),el('p',item.text),sources(item.sources));return article;}
+  if(programme?.audio){
     communityProgramme=programme;
-    get('local-source-date').textContent='Source notes for '+date(programme.date)+'. Separate from formal audits.';
-    const local=get('community-audio');local.src=programme.audio;local.dataset.programmeDate=programme.date;setSpeed();local.addEventListener('loadedmetadata',setSpeed);
-    get('community-player-date').textContent=date(programme.date)+' · Read by Old Trucker Girl';
-    const radio=programme.radio;
-    if(radio?.stories?.audio&&radio?.notices?.audio){
-      for(const [id,asset] of [['community-stories-audio',radio.stories],['local-notices-audio',radio.notices]]){
-        const clip=get(id);clip.src=asset.audio;clip.dataset.programmeDate=programme.date;clip.addEventListener('loadedmetadata',setSpeed);
-      }
-      setSpeed();
+    function load(id,relative){const a=get(id);a.dataset.programmeDate=day;a.src=relative;}
+    load('community-audio',programme.audio);
+    get('community-player-date').textContent=date(day)+' · Read by Old Trucker Girl';
+    if(programme.radio?.stories?.audio&&programme.radio?.notices?.audio){
+      load('community-stories-audio',programme.radio.stories.audio);
+      load('local-notices-audio',programme.radio.notices.audio);
     }
-    showDatedParts();
-    get('community-download').href=programme.audio;get('community-intro').textContent=programme.intro;
-    for(const id of programme.itemIds){const item=items.find(x=>x.id===id);if(item)list.append(card(item));}
+    setSpeed();showDatedParts();
+    get('community-download').href=programme.audio;
+    get('community-intro').textContent=programme.intro;
+    for(const id of recorded){const item=items.find(x=>x.id===id);if(item)list.append(card(item));}
     get('community-outro').textContent=programme.outro;
   }
   const extra=items.filter(i=>!recorded.has(i.id));
   if(extra.length&&recorded.size)list.append(el('h3','Additional community notices'));
   for(const item of extra)list.append(card(item));
   if(!items.length)list.append(el('p','No verified community notice available.'));
-})().catch(()=>{get('community-list').append(el('p','Community notices could not load.'));});
-
+}

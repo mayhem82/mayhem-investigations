@@ -2,6 +2,398 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-06-daily",
+      "publishedDate": "2026-12-06",
+      "label": "Sunday 6 December · Australian Factualism News",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News for Sunday, the sixth of December, New South Wales time. We start with Kempsey fuel prices, then look at the Medicare consultation deadlines, disability service figures, and the difference between announced changes and delivered services. This written edition includes late Saturday audit findings not covered in that bulletin.",
+      "stories": [
+        {
+          "audit": "SR-703",
+          "candidate": "A01",
+          "title": "Kempsey fuel fell over the week",
+          "text": "Kempsey averaged $2.01 a litre for regular unleaded and $2.56 for diesel on 2 December, the Australian Competition and Consumer Commission reports. That was down 3.6 and 4.5 cents respectively from the week before. Diesel was still 67.6 cents higher than on 20 February. These are dated town averages, not live pump quotes or Bellbrook prices.",
+          "sources": [
+            "https://www.accc.gov.au/system/files/weekly-fuel-price-monitoring-report-4-december-2026.pdf"
+          ]
+        },
+        {
+          "audit": "SR-722",
+          "candidate": "A01",
+          "title": "Medicare chronic care review closes Wednesday",
+          "text": "A draft Medicare review recommends lifting the annual limit for individual allied health services for chronic conditions from five to twelve, or from ten to seventeen for Aboriginal and Torres Strait Islander patients. It also proposes wider group access. The consultation closes 9 December. These are recommendations, not extra appointments available today.",
+          "sources": [
+            "https://consultations.health.gov.au/medicare-reviews-unit/review-of-mbs-referred-chronic-condition-managemen/"
+          ]
+        },
+        {
+          "audit": "SR-722",
+          "candidate": "A02",
+          "title": "Screening review puts follow-up in scope",
+          "text": "A separate draft national screening framework asks whether people can get effective follow-up after a test, and whether rural and remote communities can access programmes equitably. Consultation closes 11 December. The draft does not establish that any existing programme is unsafe or that follow-up services have been funded.",
+          "sources": [
+            "https://consultations.health.gov.au/chronic-conditions-and-screening/consultation-on-the-updated-population-based-scree/"
+          ]
+        },
+        {
+          "audit": "SR-715",
+          "candidate": "A01",
+          "title": "Disability service figures use a changed deadline",
+          "text": "The National Disability Insurance Agency reported 100 per cent on two measures for new requests after their deadline moved from 21 to 90 days in August. Only 34 days elapsed from the change to quarter end. Those requests had not had time to reach 90 days at quarter end, and one measure counts a request for further information, not just an access decision. The figures cannot establish that all cases were resolved more quickly.",
+          "sources": [
+            "https://ndis.gov.au/about-us/service-charter/participant-service-guarantee"
+          ]
+        },
+        {
+          "audit": "SR-717",
+          "candidate": "A02",
+          "title": "Supported independent living consultation reports competing concerns",
+          "text": "The federal department’s consultation summary records feedback on how supported independent living could be commissioned, including concerns about choice, complaints and continuity of support. These are consultation findings about what people said. The government had not made a final commissioning decision in the material reviewed.",
+          "sources": [
+            "https://www.health.gov.au/news/supported-independent-living-what-we-heard"
+          ]
+        },
+        {
+          "audit": "SR-704",
+          "candidate": "A02",
+          "title": "NSW announces additional specialist domestic violence funding",
+          "text": "NSW announced a 20 per cent base funding increase for three specialist domestic and family violence programmes, including children’s workers and after-hours support. It is part of an existing $184.1 million budget investment, not another allocation of that size. The expansion is planned, and the announcement does not establish when each regional site opens.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/minns-government-delivers-funding-boost-and-expands-key-domestic-violence-programs"
+          ]
+        },
+        {
+          "audit": "SR-705",
+          "candidate": "A01",
+          "title": "Brookvale youth wellbeing hub opens",
+          "text": "The NSW Government says a free walk-in wellbeing hub has opened at Brookvale Community Health Centre for people aged 12 to 24 and their families and carers, with no referral required. Published hours differed across the records reviewed, so confirm hours with the service. This is a Northern Beaches service, not a Macleay opening.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/free-help-close-to-home-drop-youth-wellbeing-hub-opens-brookvale"
+          ]
+        },
+        {
+          "audit": "SR-723",
+          "candidate": "A01",
+          "title": "Skills ministers endorse next year's TAFE workplan",
+          "text": "Skills ministers endorsed a national TAFE workplan on 4 December setting out 20 projects and $82.1 million in combined government investment, including artificial intelligence. They also agreed on sharing information about training providers and emerging risks. The plan is not evidence that the projects have been delivered or that learners can enrol in a trial now.",
+          "sources": [
+            "https://www.dewr.gov.au/skills-commonwealth-state-relations/resources/skills-and-workforce-ministerial-council-communique-4-december-2026",
+            "https://www.dewr.gov.au/download/17936/skills-and-workforce-ministerial-council-communique-4-december-2026/44216/skills-and-workforce-ministerial-council-communique-4-december-2026/pdf"
+          ],
+          "includesAccepted": [
+            {
+              "audit": "SR-704",
+              "candidate": "A01"
+            }
+          ]
+        },
+        {
+          "audit": "SR-718",
+          "candidate": "A01",
+          "title": "Victorian construction inquiry asks why problems go unreported",
+          "text": "Victoria’s construction integrity Royal Commission has asked what stops people reporting suspected unlawful conduct and whether existing referral channels remove those barriers. It requested submissions preferably by 31 January. These are questions being investigated, not a corruption finding or a conclusion about any named person.",
+          "sources": [
+            "https://www.rcimcp.vic.gov.au/sites/default/files/2026-12/Transcript-3-December-2026_0.pdf",
+            "https://www.rcimcp.vic.gov.au/sites/default/files/2026-12/Issues-paper-Conduct-of-contractors-union-officials-and-organised-crime-figures_0.pdf"
+          ]
+        },
+        {
+          "audit": "SR-718",
+          "candidate": "A02",
+          "title": "NSW mine publications disagree on commencement",
+          "text": "Two NSW Resources publications give different December commencement dates for the same mining amendment. Both describe a transition for expanded underground licensing. The regulator also reports new diesel-particulate limits, with different measurement bases for coal and underground areas and surface non-coal operations. The audit could not settle the amendment’s legal date from the material reviewed. NSW Resources describes a limit of 0.05 milligrams per cubic metre for coal mines and underground mine areas measured as submicron elemental carbon. For surface areas of non-coal mines it gives a transitional limit of 0.05 measured as respirable elemental carbon, moving to 0.01 after June 2028. These are different measurements, not a single directly comparable threshold.",
+          "sources": [
+            "https://www.resources.nsw.gov.au/news-articles/commencement-of-work-health-and-safety-mines-and-petroleum-sites-amendment-regulation",
+            "https://www.resources.nsw.gov.au/resources-regulator/safety/licences-and-registrations/licensed-activities"
+          ],
+          "includesAccepted": [
+            {
+              "audit": "SR-700",
+              "candidate": "A01"
+            }
+          ]
+        },
+        {
+          "audit": "SR-725",
+          "candidate": "A01",
+          "title": "WA audit finds repeated IT control weaknesses",
+          "text": "Western Australia’s Auditor General reported 347 IT control weaknesses at 51 entities. Of those, 207 were unresolved from the prior year. The total was down from 359, but that does not mean long-running weaknesses were fixed. The report does not establish that every finding led to a breach or outage.",
+          "sources": [
+            "https://audit.wa.gov.au/reports-and-publications/reports/state-government-2026-information-systems-audit-results/"
+          ]
+        },
+        {
+          "audit": "SR-724",
+          "candidate": "A01",
+          "title": "Financial regulator proposes service-provider reporting changes",
+          "text": "The Australian Prudential Regulation Authority proposes collecting additional information on critical operations, including when they were last tested and known providers further down the supply chain. The draft would also remove some fields from this return, not abolish the underlying duties. Submissions close 26 February 2027. The draft is not operative.",
+          "sources": [
+            "https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information"
+          ]
+        },
+        {
+          "audit": "SR-707",
+          "candidate": "A02",
+          "title": "Egg company acquisition goes to deeper review",
+          "text": "The competition regulator moved the proposed acquisition of AAA Egg Company into Phase 2, citing potential competition concerns in several egg and liquid egg markets. A deeper review is not a rejection or a finding of unlawful pricing.",
+          "sources": [
+            "https://www.accc.gov.au/media-release/psp-investments%E2%80%99-acquisition-of-aaa-egg-company-requires-phase-2-review"
+          ]
+        },
+        {
+          "audit": "SR-707",
+          "candidate": "A03",
+          "title": "Pyrmont contract award is not the final planning decision",
+          "text": "NSW announced a contract award for the Pyrmont station development on Sydney Metro West. The award confirms a procurement step, not final planning approval or permission to start every part of the development.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/pyrmont-metro-contract-awarded"
+          ]
+        },
+        {
+          "audit": "SR-708",
+          "candidate": "A01",
+          "title": "Cash delivery pricing proposal is open for feedback",
+          "text": "The competition regulator is consulting on a proposed cash-distribution pricing model with an Armaguard revenue ceiling and charges that vary with use and geography. It cautions that past assumptions may not reflect future costs, and some model material is not public. Submissions close at 5 pm NSW time on 29 January. The model is not a final charge.",
+          "sources": [
+            "https://www.accc.gov.au/system/files/consultation-letter-on-the-independent-pricing-mechanism-cash-distribution-framework.pdf"
+          ]
+        },
+        {
+          "audit": "SR-700",
+          "candidate": "A02",
+          "title": "Food ministers seek better online product information",
+          "text": "Food ministers say existing labelling rules were built mainly around physical packages. They announced further work on information shoppers can see before buying food online and on how consumers understand allergens in emerging foods. The review and proposed guidance do not create a new online labelling requirement.",
+          "sources": [
+            "https://www.foodregulation.gov.au/food-ministers-meeting-communique-4-december-2026"
+          ]
+        },
+        {
+          "audit": "SR-714",
+          "candidate": "A01",
+          "title": "Queensland sets out Scenic Rim road restoration works",
+          "text": "Queensland’s transport department announced repairs at 56 damaged sites across 11 state roads, starting with Lamington National Park Road on 7 December. The programme includes slopes, drainage and road repairs and runs into late 2027. It is a works announcement, not proof the roads have been restored or a comparison of engineering options for Toose Road.",
+          "sources": [
+            "https://www.tmr.qld.gov.au/_/media/aboutus/newsmedia/2026/04122026-restoration-works-starting-across-scenic-rim-roads.pdf?extension=pdf&hash=04C3A788FB68CB65D7020CC1C4AE7685&rev=9c6d9fc78b434850a5bece598c45d35c&sc_lang=en&size=161854"
+          ]
+        },
+        {
+          "audit": "SR-719",
+          "candidate": "A01",
+          "title": "Cook Shire sets start date for Lakeland planning changes",
+          "text": "A signed Cook Shire notice schedules revised planning rules for 7 December after adoption in November. The changes link parts of the Lakeland plan to service and infrastructure planning and also revise some shire-wide definitions. That says nothing yet about actual delivery of supporting works or a specific property approval.",
+          "sources": [
+            "https://www.cook.qld.gov.au/2026/12/04/public-notice-lakeland-planning-changes-adopted-major-amendment-3-0/"
+          ]
+        },
+        {
+          "audit": "SR-719",
+          "candidate": "A02",
+          "title": "South Perth reports completion of first riverbank works stage",
+          "text": "South Perth Council says the first stage of the Coode Street foreshore restoration is complete, including bank stabilisation and changes to paths. A second stage is planned for 2027. The published $4.25 million in contributions covers the broader project, not the cost of that one stage.",
+          "sources": [
+            "https://southperth.wa.gov.au/about-us/news-and-publications/news-and-public-notices/news-detail/2026/12/03/coode-street-foreshore-restoration-milestone"
+          ]
+        },
+        {
+          "audit": "SR-719",
+          "candidate": "A03",
+          "title": "Greater Geraldton changes animal services before Christmas",
+          "text": "Greater Geraldton Council announced a temporary pause on animal surrenders from 7 December and changes to contained-cat collection and trap hire from 18 December. These are local WA dates. The notice did not provide a restart date and does not say all ranger services stop.",
+          "sources": [
+            "https://www.cgg.wa.gov.au/publicnotices/temporary-changes-to-ranger-services/1699"
+          ]
+        },
+        {
+          "audit": "SR-701",
+          "candidate": "A01",
+          "title": "Albany plans specialist beach amenities",
+          "text": "Albany Council plans an accessible Changing Places bathroom at Binalup, also called Middleton Beach, with completion expected in 2028. It has announced combined contributions of just under $400,000. The new facility is not open based on the material reviewed.",
+          "sources": [
+            "https://www.albany.wa.gov.au/news/changing-place-boosts-binalupmiddleton-beach-accessibility/1542"
+          ]
+        },
+        {
+          "audit": "SR-701",
+          "candidate": "A02",
+          "title": "South Perth reports opening of accessible park amenities",
+          "text": "South Perth Council says it replaced the old toilet block at Neil McDougall Park and opened a Changing Places facility with an adult change table and a hoist. The announced funding relates to the wider amenities project. It is a reported opening, not an independent assessment of how it is working for visitors.",
+          "sources": [
+            "https://southperth.wa.gov.au/about-us/news-and-publications/news-and-public-notices/news-detail/2026/12/01/new-accessible-public-toilet-opens-at-neil-mcdougall-park"
+          ]
+        },
+        {
+          "audit": "SR-703",
+          "candidate": "A02",
+          "title": "Perth launches an accessibility plan",
+          "text": "Perth Council launched its 2026 to 2030 access and inclusion plan after endorsing it in July. It reported more than 2,000 engagements, not necessarily 2,000 different people. The launch is a policy milestone, not evidence the accessibility changes are complete.",
+          "sources": [
+            "https://www.perth.wa.gov.au/news-and-updates/all-news/city-launches-new-disability-access-and-inclusion-plan"
+          ]
+        },
+        {
+          "audit": "SR-720",
+          "candidate": "A01",
+          "title": "Aviation consultation covers piloted operations",
+          "text": "The Civil Aviation Safety Authority is seeking feedback by 4 January on how existing rules might apply to piloted advanced air mobility. Remotely piloted and automated operations are outside this consultation. It is not an approval for autonomous flights.",
+          "sources": [
+            "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/have-your-say-our-proposed-regulatory-approach-piloted-advanced-air-mobility"
+          ]
+        },
+        {
+          "audit": "SR-720",
+          "candidate": "A02",
+          "title": "Aviation regulator plans online service changes",
+          "text": "The aviation regulator announced a new licensing examination platform and plans to move flight test management into myCASA by mid-2027, along with online learning upgrades. These are planned changes. No reliability gain or successful migration has yet been demonstrated.",
+          "sources": [
+            "https://www.casa.gov.au/about-us/news-media-releases-and-speeches/changes-coming-casa-digital-services-2027"
+          ]
+        },
+        {
+          "audit": "SR-706",
+          "candidate": "A01",
+          "title": "South Australia extends electricity emergency declaration",
+          "text": "South Australia signed a further 14-day electricity supply emergency extension on 3 December while its department reported the affected region had reconnected to the national market. Work on a second line was still pending at the time. The announcement and instruments differ in how they describe timing, so this is not a finding of a legal gap or full network restoration.",
+          "sources": [
+            "https://www.energymining.sa.gov.au/consumers/Eyre-Peninsula-and-West-Coast-electricity-supply-emergency",
+            "https://www.energymining.sa.gov.au/consumers/Eyre-Peninsula-and-West-Coast-electricity-supply-emergency/EMA-ACT-2004-Div-6-Declaration.pdf"
+          ]
+        },
+        {
+          "audit": "SR-711",
+          "candidate": "A01",
+          "title": "Meat export records to distinguish inspection and authorisation dates",
+          "text": "The agriculture department says that from 7 December its meat export system will record the actual inspection date separately from a system-generated authorisation date that users cannot edit. Different declaration pathways determine who supplies the inspection date. This describes a scheduled change, not independently tested delivery.",
+          "sources": [
+            "https://www.agriculture.gov.au/biosecurity-trade/export/systems/notices"
+          ]
+        },
+        {
+          "audit": "SR-711",
+          "candidate": "A02",
+          "title": "Nedlands publishes shared environmental health fee notice",
+          "text": "Nedlands published a fee notice connected with a shared environmental health service. The notice establishes the published fees, not whether the arrangement has improved inspections, timeliness or access.",
+          "sources": [
+            "https://www.nedlands.wa.gov.au/publicnotices/adoption-of-amended-environmental-health-shared-services-fees-in-the-city-of-nedlands-schedule-of-fees-and-charges-2026-2027/369"
+          ]
+        },
+        {
+          "audit": "SR-710",
+          "candidate": "A01",
+          "title": "South Australian retirement village training rules commence",
+          "text": "A South Australian proclamation sets 5 December as the start for certain retirement village staff conduct and training provisions. The date concerns those provisions, not all retirement village reforms at once or a finding that operators have completed training.",
+          "sources": [
+            "https://www.legislation.sa.gov.au/_legislation-documents/lz/v/a/2024/retirement-villages-miscellaneous-amendment-act-2024_57/2024.57.un.pdf",
+            "https://www.legislation.sa.gov.au/_legislation-documents/lz/v/p/2025/retirement-villages-miscellaneous-amendment-act-commencement-proclamation-2025_14.8.2025-p-3219/14.8.2025-p-3219.un.pdf"
+          ]
+        },
+        {
+          "audit": "SR-721",
+          "candidate": "A01",
+          "title": "South Australia sets claim-farming start date",
+          "text": "South Australia’s Gazette sets 11 January 2027 for new restrictions on paying for personal injury referrals and soliciting certain claims, subject to exceptions. It does not remove the right to seek compensation or establish an offence by any particular person.",
+          "sources": [
+            "https://www.governmentgazette.sa.gov.au/2026/December/2026_070.pdf",
+            "https://www.legislation.sa.gov.au/_legislation-documents/lz/v/a/2025/statutes-amendment-claim-farming-act-2025_42/2025.42.un.pdf"
+          ]
+        },
+        {
+          "audit": "SR-721",
+          "candidate": "A02",
+          "title": "South Australia expands possible court transfer pathways",
+          "text": "New South Australian regulations prescribe additional classes of proceedings that may be transferred to the environment court, subject to existing statutory criteria. A category becoming eligible is not a transfer order or a decision on the underlying dispute.",
+          "sources": [
+            "https://www.governmentgazette.sa.gov.au/2026/December/2026_070.pdf",
+            "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/environment-resources-and-development-court-act-1993/current/1993.63.auth.pdf#page=13"
+          ]
+        },
+        {
+          "audit": "SR-702",
+          "candidate": "A01",
+          "title": "Federal Court distinguishes sending email from effective service",
+          "text": "Federal Court reasons in an employment-related proceeding distinguish transmitting documents by email from legally serving those particular documents. The court ordered another opportunity for service. It did not decide the substance of the employment claims.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1892"
+          ]
+        },
+        {
+          "audit": "SR-716",
+          "candidate": "A01",
+          "title": "High Court distinguishes reasoning error from appeal outcome",
+          "text": "The High Court dismissed a Victorian appeal. Reasons identified an error in how the lower court connected two legal tests, but concluded it did not change the result on the evidence. That is not a finding that other convictions are invalid.",
+          "sources": [
+            "https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-02/HCA/Edmunds%20v%20The%20King%20%28M52-2026%29%20%5B2026%5D%20HCA%2047.pdf",
+            "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/edmunds-v-king"
+          ]
+        },
+        {
+          "audit": "SR-716",
+          "candidate": "A02",
+          "title": "High Court distinguishes discretion from a blanket sentencing rule",
+          "text": "In a separate judgment dismissing an appeal, High Court reasons explain that, subject to statute, substance-related impairment is not automatically excluded as a sentencing consideration. The weight remains a matter of judicial discretion. The decision is not a general prediction about sentence outcomes.",
+          "sources": [
+            "https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-02/HCA/GBU%20v%20The%20King%20%28B29-2026%29%20%5B2026%5D%20HCA%2048.pdf",
+            "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/gbu-v-king"
+          ]
+        },
+        {
+          "audit": "SR-717",
+          "candidate": "A01",
+          "title": "Northern Territory private security bill proposes complaint safeguards",
+          "text": "A Northern Territory bill proposes wider publication of regulator actions, a deadline to decide whether to accept a complaint and review rights for specified decisions. Industry submissions raised privacy and correction questions. This is a bill and committee process, not an operative change or a finding about any operator.",
+          "sources": [
+            "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/83-2026"
+          ]
+        },
+        {
+          "audit": "SR-709",
+          "candidate": "A01",
+          "title": "ACT inquiry examines replacement of domestic violence advisory council",
+          "text": "An ACT inquiry is examining a proposal to replace a statutory advisory council and change protection of information shared under its domestic violence scheme. The existing sharing scheme has started, but those proposed changes were still before the Assembly in the material reviewed.",
+          "sources": [
+            "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/inquiry-into-domestic-violence-agencies-amendment-bill-2026"
+          ]
+        },
+        {
+          "audit": "SR-709",
+          "candidate": "A02",
+          "title": "Federal government announces tribunal appointments",
+          "text": "The Commonwealth announced 19 general member appointments to the Administrative Review Tribunal. An appointment announcement alone does not show whether waiting times, regional access or case outcomes improved.",
+          "sources": [
+            "https://ministers.ag.gov.au/media-centre/appointments-administrative-review-tribunal-04-12-2026"
+          ]
+        },
+        {
+          "audit": "SR-712",
+          "candidate": "A01",
+          "title": "Bridging visa changes distinguish invalidity from refusal",
+          "text": "An instrument changes certain bridging visa application validity requirements. The audit distinguishes an application not accepted as valid from a decision refusing a valid application. This is not advice on an individual visa or a finding on review rights in a particular case.",
+          "sources": [
+            "https://www.legislation.gov.au/F2026L01690/asmade/text"
+          ]
+        },
+        {
+          "audit": "SR-713",
+          "candidate": "A01",
+          "title": "Queensland publishes protected-area changes",
+          "text": "Queensland published changes to protected-area classifications and boundaries. The documentary change establishes tenure decisions described in the instrument, not measured habitat recovery or new visitor access.",
+          "sources": [
+            "https://www.legislation.qld.gov.au/view/whole/pdf/asmade/sl-2026-0175"
+          ]
+        },
+        {
+          "audit": "SR-707",
+          "candidate": "A01",
+          "title": "Original market guide sets out pre-hedging consent and records",
+          "text": "The original securities regulator guide adds detail to the earlier announcement. It advises firms to seek informed advance consent, explain how to withdraw it and keep records that allow oversight. It is guidance, not a finding that any particular firm breached its obligations.",
+          "sources": [
+            "https://download.asic.gov.au/media/gtln1efs/rg283-published-4-december-2026.pdf"
+          ]
+        }
+      ],
+      "outro": "That’s Factualism News. The original sources and audits are with each story. The separate Around the Macleay section has the local community stories and notices."
+    },
+    {
       "id": "2026-12-05-daily",
       "publishedDate": "2026-12-05",
       "label": "Saturday 5 December · Australian Factualism News",

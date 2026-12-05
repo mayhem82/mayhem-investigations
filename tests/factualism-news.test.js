@@ -10,23 +10,35 @@ const guestPresenters={"2026-11-30-archive":"Lee","2026-12-01-archive":"Charlott
 const get=(filename)=>JSON.parse(fs.readFileSync(filename,'utf8'));
 function admittedBlock(report,candidate){
   const lines=report.split(/\r?\n/);
-  const start=lines.findIndex(line=>/^##\s+.*(?:accepted(?: candidates?| evidence)?\s*$)/i.test(line));
-  if(start<0)return '';
-  let index=-1;
-  for(let i=start+1;i<lines.length&&!/^##\s/.test(lines[i]);i++){
-    if(new RegExp('^###\\s+'+candidate+'(?:\\s|[.:])').test(lines[i])){index=i;break;}
+  const direct=new RegExp('^##\\s+'+candidate+'\\s+[—–:-]\\s*ACCEPTED\\b','i');
+  const regular=new RegExp('^###\\s+'+candidate+'(?:\\s|[.:])');
+  const inline=new RegExp('^'+candidate+'\\s+[—–:-]\\s*ACCEPTED\\b','i');
+  const explicit=/^(?:(?:#{2,3}\s+)?A\d+\s+[—–:-]\s*)?ACCEPTED(?=\b|\s)/i;
+  const start=lines.findIndex(l=>/^##\s+.*\baccepted(?: candidates?| evidence)?\s*$/i.test(l));
+  const rejected=lines.findIndex(l=>/^##\s+.*\brejected\b/i.test(l));
+  let index=lines.findIndex((l,i)=>direct.test(l)&&(rejected<0||i<rejected));
+  if(index<0&&start>=0){
+    for(let i=start+1;i<lines.length&&!/^##\s/.test(lines[i]);i++){
+      if(regular.test(lines[i])||inline.test(lines[i])){index=i;break;}
+    }
   }
   if(index<0)return '';
   let end=index+1;
-  while(end<lines.length&&!/^#{2,3}\s/.test(lines[end]))end++;
-  const block=lines.slice(index,end).join('\n');
-  return /\bACCEPTED\b/.test(block.split('\n').slice(0,4).join('\n'))?block:'';
+  while(end<lines.length&&!/^(?:#{2,3}\s|A\d+\s+[—–:-]\s*ACCEPTED\b)/i.test(lines[end]))end++;
+  const block=lines.slice(index,end);
+  if(/\bREJECTED\b/i.test(block[0])||!block.slice(0,4).some(l=>explicit.test(l.trim())))return '';
+  return block.join('\n');
 }
 test('an accepted heading outside the accepted section cannot pass',()=>{
   assert.equal(admittedBlock('## 2. ANALYSIS — Accepted\n\n### A07 — ACCEPTED: official publication\nPrimary source.','A07').includes('Primary source.'),true);
   assert.equal(admittedBlock('## Rejected candidates\n### A01 — ACCEPTED\nhttps://example.com','A01'),'');
   assert.equal(admittedBlock('## Analysis — Accepted candidates\n### A01 — REJECTED\nhttps://example.com','A01'),'');
   assert.equal(admittedBlock('## Analysis — accepted candidate\n### A01 — Test\nACCEPTED — original source','A01').includes('original source'),true);
+});
+test('independently accepted heading and inline forms remain scoped',()=>{
+  assert.match(admittedBlock('## A01 — ACCEPTED — example\nhttps://example.com\n## Rejected candidates','A01'),/example\.com/);
+  assert.equal(admittedBlock('## Accepted candidates\nA01 — ACCEPTED: one\nhttps://example.com/a\nA02 — ACCEPTED: two\nhttps://example.com/b','A01').includes('/b'),false);
+  assert.equal(admittedBlock('## Rejected Search Register\n## A01 — ACCEPTED — not a valid section','A01'),'');
 });
 test('only confirmed candidates with source links and matching audio enter news',()=>{
   const {schema,editions}=get(path.join(news,'editions.json'));
@@ -145,7 +157,7 @@ test('Saturday places the original song between both halves of Part 1',()=>{
 });
 test('separate files advance before song handoff and can be selected directly',()=>{
   const {bindSeparateRadioClips}=require('../factualism-audit/news/queue-music.js');
-  const c=get(path.join(news,'editions.json')).editions[0].radioBulletin.clips;
+  const c=get(path.join(news,'editions.json')).editions.find(e=>e.id==='2026-12-05-daily').radioBulletin.clips;
   let onEnd, plays=0;
   const player={dataset:{},setAttribute(){},addEventListener(event,handler,capture){assert.equal(event,'ended');assert.equal(capture,true);onEnd=handler;},play(){plays++;}};
   const buttons=c.map(()=>({setAttribute(key,value){this[key]=value;},addEventListener(event,handler){this.click=handler;}}));

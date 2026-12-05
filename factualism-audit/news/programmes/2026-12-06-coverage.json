@@ -1,0 +1,289 @@
+{
+  "schema": 1,
+  "date": "2026-12-06",
+  "cutoff": "2026-12-06T10:00:00+11:00",
+  "latestOriginal": "SR-725",
+  "summary": "42 accepted classifications considered across late 5 December and the 6 December cutoff; 40 written stories including two combined source classifications. No narration was published. Older dispositions are not reset.",
+  "items": [
+    {
+      "audit": "SR-703",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Kempsey fuel fell over the week"
+    },
+    {
+      "audit": "SR-722",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Medicare chronic care review closes Wednesday"
+    },
+    {
+      "audit": "SR-722",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "Screening review puts follow-up in scope"
+    },
+    {
+      "audit": "SR-715",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Disability service figures use a changed deadline"
+    },
+    {
+      "audit": "SR-717",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "Supported independent living consultation reports competing concerns"
+    },
+    {
+      "audit": "SR-704",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "NSW announces additional specialist domestic violence funding"
+    },
+    {
+      "audit": "SR-705",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Brookvale youth wellbeing hub opens"
+    },
+    {
+      "audit": "SR-723",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Skills ministers endorse next year's TAFE workplan"
+    },
+    {
+      "audit": "SR-704",
+      "candidate": "A01",
+      "disposition": "combined",
+      "with": "SR-723 A01",
+      "title": "Skills ministers endorse next year's TAFE workplan"
+    },
+    {
+      "audit": "SR-718",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Victorian construction inquiry asks why problems go unreported"
+    },
+    {
+      "audit": "SR-718",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "NSW mine publications disagree on commencement"
+    },
+    {
+      "audit": "SR-700",
+      "candidate": "A01",
+      "disposition": "combined",
+      "with": "SR-718 A02",
+      "title": "NSW mine publications disagree on commencement"
+    },
+    {
+      "audit": "SR-725",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "WA audit finds repeated IT control weaknesses"
+    },
+    {
+      "audit": "SR-724",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Financial regulator proposes service-provider reporting changes"
+    },
+    {
+      "audit": "SR-707",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "Egg company acquisition goes to deeper review"
+    },
+    {
+      "audit": "SR-707",
+      "candidate": "A03",
+      "disposition": "written",
+      "title": "Pyrmont contract award is not the final planning decision"
+    },
+    {
+      "audit": "SR-708",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Cash delivery pricing proposal is open for feedback"
+    },
+    {
+      "audit": "SR-700",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "Food ministers seek better online product information"
+    },
+    {
+      "audit": "SR-714",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Queensland sets out Scenic Rim road restoration works"
+    },
+    {
+      "audit": "SR-719",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Cook Shire sets start date for Lakeland planning changes"
+    },
+    {
+      "audit": "SR-719",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "South Perth reports completion of first riverbank works stage"
+    },
+    {
+      "audit": "SR-719",
+      "candidate": "A03",
+      "disposition": "written",
+      "title": "Greater Geraldton changes animal services before Christmas"
+    },
+    {
+      "audit": "SR-701",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Albany plans specialist beach amenities"
+    },
+    {
+      "audit": "SR-701",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "South Perth reports opening of accessible park amenities"
+    },
+    {
+      "audit": "SR-703",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "Perth launches an accessibility plan"
+    },
+    {
+      "audit": "SR-720",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Aviation consultation covers piloted operations"
+    },
+    {
+      "audit": "SR-720",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "Aviation regulator plans online service changes"
+    },
+    {
+      "audit": "SR-706",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "South Australia extends electricity emergency declaration"
+    },
+    {
+      "audit": "SR-711",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Meat export records to distinguish inspection and authorisation dates"
+    },
+    {
+      "audit": "SR-711",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "Nedlands publishes shared environmental health fee notice"
+    },
+    {
+      "audit": "SR-710",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "South Australian retirement village training rules commence"
+    },
+    {
+      "audit": "SR-721",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "South Australia sets claim-farming start date"
+    },
+    {
+      "audit": "SR-721",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "South Australia expands possible court transfer pathways"
+    },
+    {
+      "audit": "SR-702",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Federal Court distinguishes sending email from effective service"
+    },
+    {
+      "audit": "SR-716",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "High Court distinguishes reasoning error from appeal outcome"
+    },
+    {
+      "audit": "SR-716",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "High Court distinguishes discretion from a blanket sentencing rule"
+    },
+    {
+      "audit": "SR-717",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Northern Territory private security bill proposes complaint safeguards"
+    },
+    {
+      "audit": "SR-709",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "ACT inquiry examines replacement of domestic violence advisory council"
+    },
+    {
+      "audit": "SR-709",
+      "candidate": "A02",
+      "disposition": "written",
+      "title": "Federal government announces tribunal appointments"
+    },
+    {
+      "audit": "SR-712",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Bridging visa changes distinguish invalidity from refusal"
+    },
+    {
+      "audit": "SR-713",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Queensland publishes protected-area changes"
+    },
+    {
+      "audit": "SR-707",
+      "candidate": "A01",
+      "disposition": "written",
+      "title": "Original market guide sets out pre-hedging consent and records"
+    }
+  ],
+  "held": [
+    {
+      "id": "willa-carols",
+      "reason": "Organiser original unavailable; secondary times conflict."
+    },
+    {
+      "id": "bellbrook-equip",
+      "reason": "Original event times not independently verified."
+    },
+    {
+      "id": "willawarrin-clinic",
+      "reason": "Public access, venue hours and organiser confirmation not verified."
+    },
+    {
+      "id": "rita-bila-opening-time",
+      "reason": "Council confirms exhibition date and venue; opening conditions held until organiser source is available."
+    },
+    {
+      "id": "smithtown-contract",
+      "reason": "Primary award not verified."
+    },
+    {
+      "id": "sr-723-a01-project-level",
+      "reason": "Primary programme-wide announcement reverified; project-level workplan detail awaits independent reopening."
+    }
+  ]
+}
