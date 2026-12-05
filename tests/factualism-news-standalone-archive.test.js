@@ -49,7 +49,7 @@ test('dated archive deep links select the original audio without autoplay and su
   const get=id=>{if(!nodes.has(id))nodes.set(id,make());return nodes.get(id);};
   const location={hash:'#'+edition.id};
   vm.runInNewContext(code,{Date:StationDate,location,document:{getElementById:id=>id.endsWith('-archive')?null:get(id),createElement:make,addEventListener(){}},
-    window:{addEventListener(_name,fn){hashChange=fn;}},Event:class{},URL,setInterval(fn){tick=fn;},
+    window:{addEventListener(_name,fn){hashChange=fn;}},Event:class{},URL,renderBulletinChapters(){},musicForEdition:require('../factualism-audit/news/queue-music').musicForEdition,setInterval(fn){tick=fn;},
     fetch:async url=>({ok:true,json:async()=>url.endsWith('editions.json')?{editions:[edition,written]}:url.endsWith('/2026-11-30.json')?local:{}})});
   await new Promise(setImmediate);
   const audio=get('audio');

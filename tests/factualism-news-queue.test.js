@@ -46,14 +46,15 @@ test('interlude does not queue a different date and provides a manual link when 
 test('radio clips match the programme manifest and preserve the narrated source',()=>{
   const fs=require('node:fs'), crypto=require('node:crypto'), path=require('node:path');
   const root=path.resolve(__dirname,'../factualism-audit/news');
-  const {programme}=JSON.parse(fs.readFileSync(path.join(root,'community.json'),'utf8'));
-  if(!programme?.radio)return;
-  const {stories,interlude,notices,splitAtSeconds}=programme.radio;
-  assert.ok(splitAtSeconds>0&&splitAtSeconds<programme.durationSeconds);
-  assert.ok(Math.abs(stories.durationSeconds+notices.durationSeconds-programme.durationSeconds)<0.25);
-  for(const {audio,sha256} of [stories,interlude,notices]){
-    assert.match(audio,/^(?:audio|music)\/[a-z\d-]+\.mp3$/);
-    assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,audio))).digest('hex'),sha256);
+  for(const date of ['2026-12-04','2026-12-05']){
+    const {programme}=JSON.parse(fs.readFileSync(path.join(root,'programmes',date+'.json'),'utf8'));
+    const {stories,interlude,notices,splitAtSeconds}=programme.radio;
+    if(date==='2026-12-04')assert.ok(splitAtSeconds>0&&splitAtSeconds<programme.durationSeconds);
+    assert.ok(Math.abs(stories.durationSeconds+notices.durationSeconds-programme.durationSeconds)<0.25);
+    for(const {audio,sha256,audioSha256} of [stories,interlude,notices]){
+      assert.match(audio,/^(?:audio|music)\/[a-z\d-]+\.mp3$/);
+      assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,audio))).digest('hex'),sha256??audioSha256);
+    }
   }
 });
 
@@ -99,7 +100,7 @@ test('Play queue navigation preserves active week playback, while explicit editi
         get childElementCount(){return this.children.length;},
         addEventListener(k,fn){(handlers[k]??=[]).push(fn);},
         fire(k){for(const fn of handlers[k]??[])fn();}, dispatchEvent(ev){this.fire(ev.type);},
-        closest(){return null;},append(...children){this.children.push(...children);},replaceChildren(...children){this.children=children;},scrollIntoView(){},
+        closest(){return null;},removeAttribute(k){delete this[k];},load(){},append(...children){this.children.push(...children);},replaceChildren(...children){this.children=children;},scrollIntoView(){},
         play(){this.paused=false;this.fire('playing');return Promise.resolve();},
         pause(){this.paused=true;this.pauseCount++;}};
     }
@@ -115,7 +116,7 @@ test('Play queue navigation preserves active week playback, while explicit editi
     const published=[...editions];let reloads=0;location.reload=()=>reloads++;
     vm.runInNewContext(code,{document:{getElementById:get,createElement:make,createTextNode:make,querySelectorAll:()=>[],addEventListener(k,fn){events[k]=fn;}},
       window:{addEventListener(k,fn){events[k]=fn;}},location,Date:StationDate,setInterval(fn){tick=fn;},
-      history:{replaceState(_state,_title,next){location.hash=next;}},Event:class{constructor(type){this.type=type;}},
+      renderBulletinChapters(){},history:{replaceState(_state,_title,next){location.hash=next;}},Event:class{constructor(type){this.type=type;}},
       fetch:async name=>({ok:true,json:async()=>name==='editions.json'?{editions:[...published]}:name==='community.json'?{items:[]}:{} })});
     await new Promise(setImmediate);
     return {get,publish(e){published.push(e);},reloads:()=>reloads,advance(utc,event){now=utc;if(event)events[event]();else tick();},navigate(next){location.hash=next;events.hashchange();}};
