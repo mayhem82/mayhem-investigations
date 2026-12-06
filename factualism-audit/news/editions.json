@@ -5,9 +5,9 @@
       "id": "2026-12-07-daily",
       "publishedDate": "2026-12-07",
       "label": "Monday 7 December · Australian Factualism News",
-      "voice": "Old Trucker Girl",
-      "format": "text",
-      "intro": "We start in the Macleay Valley. Landcare officer Louis Marree explains how free trees helped local landowners, and Kempsey’s cancer clinic explains what a local fundraiser changed for patients. Then five confirmed findings, including how to read two different counts in a police oversight report.",
+      "voice": "Paul",
+      "format": "audio",
+      "intro": "Good morning. This is Factualism News for Monday, the seventh of December. ",
       "stories": [
         {
           "audit": "SR-726",
@@ -16,24 +16,6 @@
           "text": "The NSW Auditor-General’s original report explains the difference between 16 and 17 departures: 16 expense claims were late, and one annual declaration was late. The claims averaged 95 days beyond the deadline. Total departures fell from 32 the year before to 17. These are compliance findings from the reviewed claims and declarations, not a finding of fraud.",
           "sources": [
             "https://www.audit.nsw.gov.au/sites/default/files/documents/Tabling%20report%20-%20Members%27%20additional%20entitlements%202026.pdf#page=10"
-          ]
-        },
-        {
-          "audit": "SR-727",
-          "candidate": "A01",
-          "title": "Police oversight review distinguishes triage from investigation",
-          "text": "The Law Enforcement Conduct Commission’s report counts initial triage within its investigation terminology. Of 133 complaints containing 154 allegations, 53 complaints containing 64 allegations were referred for further investigation. Those are different units and stages, not counts of proven misconduct. The watchdog says its complaint data are not representative.",
-          "sources": [
-            "https://www.lecc.nsw.gov.au/publications/publications/unauthorised-access-and-disclosure-of-information-by-nsw-police-force-officers-december-2026"
-          ]
-        },
-        {
-          "audit": "SR-728",
-          "candidate": "A01",
-          "title": "Closing an audit recommendation does not show the risk fell",
-          "text": "A NSW parliamentary committee found that evidence of effective implementation varied across seven selected higher-risk audits even where recommendations were marked complete. It sought independent checks of transport cybersecurity fixes, outcome measures for police domestic violence responses and public targets for the Aboriginal land claim backlog. These are recommendations, not confirmed changes.",
-          "sources": [
-            "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3099"
           ]
         },
         {
@@ -54,9 +36,96 @@
           "sources": [
             "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3161"
           ]
+        },
+        {
+          "audit": "SR-727",
+          "candidate": "A01",
+          "title": "Police oversight review distinguishes triage from investigation",
+          "text": "The Law Enforcement Conduct Commission’s report counts initial triage within its investigation terminology. Of 133 complaints containing 154 allegations, 53 complaints containing 64 allegations were referred for further investigation. Those are different units and stages, not counts of proven misconduct. The watchdog says its complaint data are not representative.",
+          "sources": [
+            "https://www.lecc.nsw.gov.au/publications/publications/unauthorised-access-and-disclosure-of-information-by-nsw-police-force-officers-december-2026"
+          ]
+        },
+        {
+          "audit": "SR-728",
+          "candidate": "A01",
+          "title": "Closing an audit recommendation does not show the risk fell",
+          "text": "A NSW parliamentary committee found that evidence of effective implementation varied across seven selected higher-risk audits even where recommendations were marked complete. It sought independent checks of transport cybersecurity fixes, outcome measures for police domestic violence responses and public targets for the Aboriginal land claim backlog. These are recommendations, not confirmed changes.",
+          "sources": [
+            "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3099"
+          ]
         }
       ],
-      "outro": "Read the full original sources below. This edition is available in writing; no narration has been published."
+      "outro": "You can read the original sources on the Factualism News site.",
+      "audio": "audio/2026-12-07-daily.mp3",
+      "audioSha256": "0dac0720f497d84857f11f29998a2144d56822cf70b93fa634e1efb441f4c0a0",
+      "durationSeconds": 121.80898,
+      "spokenTranscript": "Good morning. This is Factualism News for Monday, the seventh of December. \n\nThe NSW Auditor-General’s original report explains the difference between 16 and 17 departures: 16 expense claims were late, and one annual declaration was late. The claims averaged 95 days beyond the deadline. Total departures fell from 32 the year before to 17. These are compliance findings from the reviewed claims and declarations, not a finding of fraud. Here's Read the Fine Print. We'll pick up the bulletin where we left off after the song.\n\nYou're back with Factualism News. The NSW Independent Commission Against Corruption found problems with workplace culture, reporting and the handling of misconduct complaints in Corrective Services NSW. It made ten prevention recommendations but did not find corrupt conduct by individuals. The commission said missing contemporaneous records limited some findings. Initial action plans are scheduled for February 2027, not yet delivered.\n\nA NSW parliamentary committee found that support to make decisions is limited and inconsistent for adults with disability and older people. It proposed a common framework to be designed with affected people, legislation and training. The response is due 24 May 2027; these recommendations have not changed the law.\n\nThe Law Enforcement Conduct Commission’s report counts initial triage within its investigation terminology. Of 133 complaints containing 154 allegations, 53 complaints containing 64 allegations were referred for further investigation. Those are different units and stages, not counts of proven misconduct. The watchdog says its complaint data are not representative.\n\nA NSW parliamentary committee found that evidence of effective implementation varied across seven selected higher-risk audits even where recommendations were marked complete. It sought independent checks of transport cybersecurity fixes, outcome measures for police domestic violence responses and public targets for the Aboriginal land claim backlog. These are recommendations, not confirmed changes.\n\nYou can read the original sources on the Factualism News site.",
+      "radioBulletin": {
+        "audio": "audio/2026-12-07-daily.mp3",
+        "audioSha256": "0dac0720f497d84857f11f29998a2144d56822cf70b93fa634e1efb441f4c0a0",
+        "durationSeconds": 121.80898,
+        "clips": [
+          {
+            "title": "Opening fanfare and slow station ad",
+            "audio": "audio/2026-12-05-station-break-slow.mp3",
+            "audioSha256": "d09b5bb2d046da54e38499892c8d89811ecfaaa250751bd0aa54c598e5eedc87",
+            "durationSeconds": 8.359184,
+            "voice": "Lee"
+          },
+          {
+            "title": "Bulletin Part 1",
+            "audio": "audio/2026-12-07-bulletin-part1a.mp3",
+            "audioSha256": "95cf6f93b9c349116c6ebf8613e3ff7b18c1f30b53faf17fa7af4f4f0da57dd1",
+            "durationSeconds": 30.458776,
+            "transcript": "Here's Read the Fine Print. We'll pick up the bulletin where we left off after the song.",
+            "transcriptLabel": "Read the song introduction"
+          },
+          {
+            "title": "Read the Fine Print",
+            "audio": "music/read-the-fine-print.mp3",
+            "audioSha256": "b0b8ace55458d2e02ef22427193eef8a08c52105081498b2ab2a333520b4f2e1",
+            "durationSeconds": 236.042449,
+            "kind": "first-song"
+          },
+          {
+            "title": "Bulletin Part 1 continued",
+            "audio": "audio/2026-12-07-bulletin-part1b.mp3",
+            "audioSha256": "3bbd99f7576358836f578a0e5dc5735add4994e7f07a4007f0b40b04762a7ccc",
+            "durationSeconds": 45.635918
+          },
+          {
+            "title": "Slow station ad",
+            "audio": "audio/2026-12-05-station-break-slow.mp3",
+            "audioSha256": "d09b5bb2d046da54e38499892c8d89811ecfaaa250751bd0aa54c598e5eedc87",
+            "durationSeconds": 8.359184,
+            "voice": "Lee"
+          },
+          {
+            "title": "Bulletin Part 2",
+            "audio": "audio/2026-12-07-bulletin-part2.mp3",
+            "audioSha256": "6382c8add8159e8ab5e55faa63e9cd77d3163a4f65a64ad56b6a4d4e19f5a992",
+            "durationSeconds": 21.342041
+          },
+          {
+            "title": "MAYHEM ACCOUNTABILITY",
+            "voice": "Rob",
+            "transcript": "MAYHEM Accountability. We don’t sweep things under the rug. We lift the rug and ask who signed off on it.",
+            "audio": "audio/2026-12-07-mayhem-accountability-rob.mp3",
+            "audioSha256": "af7207cb9d319edbd4979fe5c996e69792e6378a2c11b4cd53a858d5f014445d",
+            "durationSeconds": 7.47102
+          },
+          {
+            "title": "Bulletin Part 3",
+            "audio": "audio/2026-12-07-bulletin-part3.mp3",
+            "audioSha256": "618c9a0972225f2941b2bcfae7270cc1d14ad54fe162ed5181cf749a9580488c",
+            "durationSeconds": 24.476735
+          }
+        ]
+      },
+      "transcriptSha256": "51605858e2049cba386377e73c369d54ed32d07ff3731440141de3ea397eab22",
+      "guestPresenter": true,
+      "voiceModelName": "Paul - Australian Professional Presenter"
     },
     {
       "id": "2026-12-06-daily",

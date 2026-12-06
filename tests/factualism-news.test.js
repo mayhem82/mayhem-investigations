@@ -6,7 +6,7 @@ const crypto=require('node:crypto');
 const test=require('node:test');
 const news=path.resolve(__dirname,'../factualism-audit/news');
 const archive=path.dirname(news);
-const guestPresenters={"2026-11-30-archive":"Lee","2026-12-01-archive":"Charlotte","2026-12-02-archive":"Stuart","2026-12-03-archive":"Bronwyn"};
+const guestPresenters={"2026-12-07-daily":"Paul","2026-11-30-archive":"Lee","2026-12-01-archive":"Charlotte","2026-12-02-archive":"Stuart","2026-12-03-archive":"Bronwyn"};
 const get=(filename)=>JSON.parse(fs.readFileSync(filename,'utf8'));
 function admittedBlock(report,candidate){
   const lines=report.split(/\r?\n/);
@@ -80,7 +80,7 @@ test('only confirmed candidates with source links and matching audio enter news'
       const audio=fs.readFileSync(path.join(news,e.audio));
       assert.ok(audio.length>1000,'missing audio data');
       assert.equal(crypto.createHash('sha256').update(audio).digest('hex'),e.audioSha256);
-      const script=[e.intro,...e.stories.map(s=>s.text),e.outro].join('\n\n');
+      const script=e.spokenTranscript??[e.intro,...e.stories.map(s=>s.text),e.outro].join('\n\n');
       assert.equal(crypto.createHash('sha256').update(script).digest('hex'),e.transcriptSha256);
     }
     const storyKeys=new Set();
@@ -132,7 +132,8 @@ test('the community recording matches its dated script and ordered source ledger
   assert.ok(programme.itemIds.length>0);
   assert.equal(programme.itemIds.length,new Set(programme.itemIds).size);
   const spoken=programme.itemIds.map(id=>{const item=items.find(x=>x.id===id);assert.ok(item,id);return item.text;});
-  const script=[programme.intro,...spoken,programme.outro].join('\n\n');
+  const script=programme.spokenTranscript??[programme.intro,...spoken,programme.outro].join('\n\n');
+  if(programme.spokenTranscript)for(const text of spoken)assert.ok(script.includes(text), 'missing spoken local item');
   assert.equal(crypto.createHash('sha256').update(script).digest('hex'),programme.transcriptSha256);
   assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,programme.audio))).digest('hex'),programme.audioSha256);
 });
@@ -201,4 +202,24 @@ test('Saturday with an inline first song goes from Part 3 straight to community 
   wireAfterBulletin(bulletin,song,{}, {},null,{}, {},{stories});
   bulletin.fire('ended');
   assert.equal(song.plays,0);assert.equal(stories.plays,1);
+});
+
+test('Monday has Paul narration, a slow Rob ad and a distinct local programme without a repeated notice',()=>{
+  const monday=get(path.join(news,'editions.json')).editions.find(x=>x.id==='2026-12-07-daily');
+  assert.equal(monday.format,'audio');
+  assert.equal(monday.voice,'Paul');
+  const clips=monday.radioBulletin.clips;
+  assert.deepEqual(clips.filter(c=>c.kind==='first-song').map(c=>c.title),['Read the Fine Print']);
+  assert.equal(clips[2].kind,'first-song');
+  assert.match(clips[3].title,/Part 1 continued/);
+  assert.equal(clips.filter(c=>c.voice).length,3);
+  assert.equal(clips.find(c=>c.title==='MAYHEM ACCOUNTABILITY').voice,'Rob');
+  assert.ok(!clips.some(c=>/parasite/i.test(c.audio)));
+  for(const c of clips)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,c.audio))).digest('hex'),c.audioSha256);
+  const local=get(path.join(news,'programmes','2026-12-07.json'));
+  assert.equal(local.programme.voice,'Old Trucker Girl');
+  assert.equal(local.programme.radio.interlude.title,'Wielded Derangement');
+  for(const c of Object.values(local.programme.radio))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,c.audio))).digest('hex'),c.audioSha256);
+  assert.ok(local.items.some(x=>x.id==='our-kids-count-kempsey-dec8'));
+  assert.ok(!local.items.some(x=>/police|by-election/i.test(x.title)));
 });
