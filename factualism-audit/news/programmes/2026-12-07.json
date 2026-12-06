@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "landcare-macleay-tree-giveaway-lookback",
+      "date": "2026-12-07",
+      "category": "Good news from the community",
+      "publisher": "Macleay Landcare Network",
+      "title": "Macleay landowners take home more than 2,500 free trees",
+      "text": "Looking back at what locals got done in 2026, Macleay Landcare Network says it gave more than 2,500 koala food trees to landowners across the valley. Landcare officer Louis Marree explained that the giveaway helps farmers and landowners put in paddock trees, shelter belts or habitat without buying the trees. That is the number handed out, not the number planted.",
+      "sources": [
+        "https://landcare.nsw.gov.au/groups/macleay-landcare-network-inc/2026-koala-feed-tree-giveaway/"
+      ]
+    },
+    {
+      "id": "lilli-pilli-kempsey-ultrasound-lookback",
+      "date": "2026-12-07",
+      "category": "Good news from the community",
+      "publisher": "Mid North Coast Local Health District",
+      "title": "Local fundraising gives Kempsey cancer nurses another tool",
+      "text": "In February, the Mid North Coast Local Health District reported that the Lilli Pilli Ladies donated $70,740.83, enabling the Kempsey Outreach Clinic to buy an ultrasound machine and train 22 nurses. Nurse unit manager Nikki Rooimans explained that better access to veins can make treatment more comfortable for patients who have difficulty with it.",
+      "sources": [
+        "https://mnclhd.health.nsw.gov.au/media-releases/lilli-pilli-ladies-donation-transforms-cancer-care-in-the-macleay-valley/"
+      ]
+    }
+  ]
+}

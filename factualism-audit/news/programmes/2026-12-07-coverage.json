@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "cutoff": "2026-12-07T10:00:00+11:00",
+  "latestOriginal": "SR-730",
+  "summary": "Six accepted audit classifications newly considered since the 6 December cutoff. Five distinct findings in the written edition; one previously published finding is not repeated. Two locally attributed 2026 lookbacks in dated programme. No narration, no repeat Police news, and no fresh verified emergency notice.",
+  "items": [
+    {
+      "audit": "SR-726",
+      "candidate": "A01",
+      "title": "NSW audit reconciles the late-claim figures",
+      "disposition": "written"
+    },
+    {
+      "audit": "SR-727",
+      "candidate": "A01",
+      "title": "Police oversight review distinguishes triage from investigation",
+      "disposition": "written"
+    },
+    {
+      "audit": "SR-728",
+      "candidate": "A01",
+      "title": "Closing an audit recommendation does not show the risk fell",
+      "disposition": "written"
+    },
+    {
+      "audit": "SR-729",
+      "candidate": "A01",
+      "title": "Corrections watchdog sets out ten complaint-handling reforms",
+      "disposition": "written"
+    },
+    {
+      "audit": "SR-729",
+      "candidate": "A02",
+      "title": "Committee calls for better help making personal decisions",
+      "disposition": "written"
+    },
+    {
+      "audit": "SR-730",
+      "candidate": "A01",
+      "disposition": "previously-published",
+      "with": "SR-665 A01",
+      "edition": "2026-12-03-archive",
+      "reason": "Same first privacy notice use and underlying regulator sources, already published; no new enforcement action established."
+    }
+  ]
+}

@@ -1,127 +1,27 @@
 {
   "schema": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
-      "id": "macleay-picture-boards",
-      "date": "2026-12-06",
+      "id": "landcare-macleay-tree-giveaway-lookback",
+      "date": "2026-12-07",
       "category": "Good news from the community",
-      "publisher": "Kempsey Shire Council",
-      "title": "Picture boards give playground visitors another way to communicate",
-      "text": "In a look back at what locals got done this year, Early Connections Kempsey helped bring picture boards to three playgrounds. Council says it installed them at Riverside Park in Kempsey, Horseshoe Bay in South West Rocks, and Baker Drive in Crescent Head. Children and adults who find speech difficult can point to what they need or want while they play.",
+      "publisher": "Macleay Landcare Network",
+      "title": "Macleay landowners take home more than 2,500 free trees",
+      "text": "Looking back at what locals got done in 2026, Macleay Landcare Network says it gave more than 2,500 koala food trees to landowners across the valley. Landcare officer Louis Marree explained that the giveaway helps farmers and landowners put in paddock trees, shelter belts or habitat without buying the trees. That is the number handed out, not the number planted.",
       "sources": [
-        "https://www.kempsey.nsw.gov.au/files/sharedassets/public/v/2/docs/departments/corporate-performance/planning-amp-reporting/2026-27/2025-26-annual-report-part-a-achievements.pdf#page=37",
-        "https://www.kempsey.nsw.gov.au/Your-Council/Council-news-public-notices/Council-news-updates/Inclusive-Communication-Boards"
+        "https://landcare.nsw.gov.au/groups/macleay-landcare-network-inc/2026-koala-feed-tree-giveaway/"
       ]
     },
     {
-      "id": "jann-kesby-last-open-day",
-      "date": "2026-12-06",
-      "category": "Public notices and events",
-      "publisher": "Jann Kesby Ceramics",
-      "title": "South Kempsey open studio ends Sunday",
-      "text": "Jann Kesby’s ceramics open studio runs today, Sunday 6 December, from 10 am to 4 pm at 38 Lily Lane, South Kempsey.",
+      "id": "lilli-pilli-kempsey-ultrasound-lookback",
+      "date": "2026-12-07",
+      "category": "Good news from the community",
+      "publisher": "Mid North Coast Local Health District",
+      "title": "Local fundraising gives Kempsey cancer nurses another tool",
+      "text": "In February, the Mid North Coast Local Health District reported that the Lilli Pilli Ladies donated $70,740.83, enabling the Kempsey Outreach Clinic to buy an ultrasound machine and train 22 nurses. Nurse unit manager Nikki Rooimans explained that better access to veins can make treatment more comfortable for patients who have difficulty with it.",
       "sources": [
-        "https://www.jannkesbyceramics.com/news/2026/11/3/annual-open-studio"
-      ]
-    },
-    {
-      "id": "kempsey-residential-roll-cutoff",
-      "date": "2026-12-06",
-      "category": "Public notices and events",
-      "publisher": "NSW Electoral Commission",
-      "title": "Kempsey by-election roll closes Monday",
-      "text": "The residential enrolment roll for the Kempsey Shire Council by-election closes at 6 pm NSW time on Monday 7 December. The by-election itself is on Saturday 16 January.",
-      "sources": [
-        "https://elections.nsw.gov.au/bulletins/2027-kempsey-shire-council-by-election-election-notice-1"
-      ]
-    },
-    {
-      "id": "kempsey-10-dec-services-closure",
-      "date": "2026-12-06",
-      "category": "Public notices and events",
-      "publisher": "Kempsey Shire Council",
-      "title": "Thursday Council service hours change",
-      "text": "Council says services will close from about 11:30 am on Thursday 10 December for a staff function. Check the service you need before travelling; the notices index does not list every reopening time.",
-      "sources": [
-        "https://www.kempsey.nsw.gov.au/Your-Council/Council-news-public-notices/Public-notices-development-applications/Public-notices-current"
-      ]
-    },
-    {
-      "id": "bellbrook-dan-farrawell",
-      "date": "2026-12-06",
-      "category": "Public notices and events",
-      "publisher": "The Bellbrook Hotel",
-      "title": "Dan Farrawell in Bellbrook",
-      "text": "The Bellbrook Hotel lists Dan Farrawell for Saturday 12 December, from 4:30 to 7:30 pm NSW time.",
-      "sources": [
-        "https://bellbrookhotel.com.au/events/dan-farrawell"
-      ]
-    },
-    {
-      "id": "upriver-council-works-4-dec",
-      "date": "2026-12-06",
-      "category": "Civic updates",
-      "publisher": "Kempsey Shire Council",
-      "title": "Toose patching deferred; Willi Willi work listed to continue",
-      "text": "Council’s 4 December works update lists heavy patching on Toose Road as deferred, without identifying the section or giving a replacement date. That is separate from the Jimmys Point bridge tender. Its update also reports Willi Willi Road resheeting as 75 per cent complete and listed to continue. Neither entry establishes live road access.",
-      "sources": [
-        "https://www.kempsey.nsw.gov.au/Your-Valley/Ongoing-works-in-the-shire/Works-update"
-      ]
-    },
-    {
-      "id": "kempsey-library-christmas-storytime",
-      "date": "2026-12-06",
-      "category": "Public notices and events",
-      "publisher": "Kempsey Shire Libraries",
-      "title": "Free Christmas Storytime in West Kempsey",
-      "text": "Kempsey Library has free Christmas stories, songs and craft for children aged 12 and under on Friday 18 December, from 10:30 to 11:30 am in the Koala Cottage. Booking is not stated in the library notice.",
-      "sources": [
-        "https://library.kempsey.nsw.gov.au/Events-directory/Christmas-Storytime-2026"
-      ]
-    },
-    {
-      "id": "bellbrook-raku-one-ogaia",
-      "date": "2026-12-06",
-      "category": "Public notices and events",
-      "publisher": "The Bellbrook Hotel",
-      "title": "Raku One O’Gaia in Bellbrook",
-      "text": "The Bellbrook Hotel lists Raku One O’Gaia for Sunday 20 December, from 1 to 2 pm NSW time.",
-      "sources": [
-        "https://bellbrookhotel.com.au/events/raku-one-ogaia"
-      ]
-    },
-    {
-      "id": "baker-drive-accessible-toilet-closure",
-      "date": "2026-12-06",
-      "category": "Public notices and events",
-      "publisher": "Kempsey Shire Council",
-      "title": "Baker Drive accessible toilet closure",
-      "text": "Council lists the accessible toilet at Baker Drive, Crescent Head, as closed until further notice. That notice is about the toilet, not the separate playground picture board.",
-      "sources": [
-        "https://www.kempsey.nsw.gov.au/Your-Council/Council-news-public-notices/Public-notices-development-applications/Public-notices-current"
-      ]
-    },
-    {
-      "id": "ses-live-warning-source",
-      "date": "2026-12-06",
-      "category": "NSW State Emergency Service",
-      "publisher": "NSW State Emergency Service",
-      "title": "Where to check real-time State Emergency Service warnings",
-      "text": "Check the State Emergency Service’s HazardWatch map or Hazards Near Me for current flood and storm warnings. This written programme is not a live warning feed or a statement that no warnings are in force.",
-      "sources": [
-        "https://www.ses.nsw.gov.au/during-emergency"
-      ]
-    },
-    {
-      "id": "police-verified-source",
-      "date": "2026-12-06",
-      "category": "NSW Police",
-      "publisher": "NSW Police Force",
-      "title": "Where to check the latest police releases",
-      "text": "For current police notices, use the NSW Police Force’s newsroom. No fresh Upper Macleay police item was verified for this edition; previous reports are not presented as new.",
-      "sources": [
-        "https://www.police.nsw.gov.au/news"
+        "https://mnclhd.health.nsw.gov.au/media-releases/lilli-pilli-ladies-donation-transforms-cancer-care-in-the-macleay-valley/"
       ]
     }
   ]

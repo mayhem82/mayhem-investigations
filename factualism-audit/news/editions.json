@@ -2,6 +2,63 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-07-daily",
+      "publishedDate": "2026-12-07",
+      "label": "Monday 7 December · Australian Factualism News",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "We start in the Macleay Valley. Landcare officer Louis Marree explains how free trees helped local landowners, and Kempsey’s cancer clinic explains what a local fundraiser changed for patients. Then five confirmed findings, including how to read two different counts in a police oversight report.",
+      "stories": [
+        {
+          "audit": "SR-726",
+          "candidate": "A01",
+          "title": "NSW audit reconciles the late-claim figures",
+          "text": "The NSW Auditor-General’s original report explains the difference between 16 and 17 departures: 16 expense claims were late, and one annual declaration was late. The claims averaged 95 days beyond the deadline. Total departures fell from 32 the year before to 17. These are compliance findings from the reviewed claims and declarations, not a finding of fraud.",
+          "sources": [
+            "https://www.audit.nsw.gov.au/sites/default/files/documents/Tabling%20report%20-%20Members%27%20additional%20entitlements%202026.pdf#page=10"
+          ]
+        },
+        {
+          "audit": "SR-727",
+          "candidate": "A01",
+          "title": "Police oversight review distinguishes triage from investigation",
+          "text": "The Law Enforcement Conduct Commission’s report counts initial triage within its investigation terminology. Of 133 complaints containing 154 allegations, 53 complaints containing 64 allegations were referred for further investigation. Those are different units and stages, not counts of proven misconduct. The watchdog says its complaint data are not representative.",
+          "sources": [
+            "https://www.lecc.nsw.gov.au/publications/publications/unauthorised-access-and-disclosure-of-information-by-nsw-police-force-officers-december-2026"
+          ]
+        },
+        {
+          "audit": "SR-728",
+          "candidate": "A01",
+          "title": "Closing an audit recommendation does not show the risk fell",
+          "text": "A NSW parliamentary committee found that evidence of effective implementation varied across seven selected higher-risk audits even where recommendations were marked complete. It sought independent checks of transport cybersecurity fixes, outcome measures for police domestic violence responses and public targets for the Aboriginal land claim backlog. These are recommendations, not confirmed changes.",
+          "sources": [
+            "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3099"
+          ]
+        },
+        {
+          "audit": "SR-729",
+          "candidate": "A01",
+          "title": "Corrections watchdog sets out ten complaint-handling reforms",
+          "text": "The NSW Independent Commission Against Corruption found problems with workplace culture, reporting and the handling of misconduct complaints in Corrective Services NSW. It made ten prevention recommendations but did not find corrupt conduct by individuals. The commission said missing contemporaneous records limited some findings. Initial action plans are scheduled for February 2027, not yet delivered.",
+          "sources": [
+            "https://www.icac.nsw.gov.au/investigations/past-investigations/2026/corrective-services-nsw---operation-targo",
+            "https://www.icac.nsw.gov.au/media-centre/media-releases/2026-media-releases/media-release-operation-targo-corrections-nsw-must-reform-sexualised-misogynistic-culture"
+          ]
+        },
+        {
+          "audit": "SR-729",
+          "candidate": "A02",
+          "title": "Committee calls for better help making personal decisions",
+          "text": "A NSW parliamentary committee found that support to make decisions is limited and inconsistent for adults with disability and older people. It proposed a common framework to be designed with affected people, legislation and training. The response is due 24 May 2027; these recommendations have not changed the law.",
+          "sources": [
+            "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3161"
+          ]
+        }
+      ],
+      "outro": "Read the full original sources below. This edition is available in writing; no narration has been published."
+    },
+    {
       "id": "2026-12-06-daily",
       "publishedDate": "2026-12-06",
       "label": "Sunday 6 December · Australian Factualism News",
