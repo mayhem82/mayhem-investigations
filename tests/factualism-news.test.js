@@ -75,7 +75,8 @@ test('only confirmed candidates with source links and matching audio enter news'
       assert.equal(e.audio,undefined,'a written edition must not advertise audio');
       assert.equal(e.durationSeconds,undefined);
     }else{
-      assert.equal(e.audio,'audio/'+e.id+'.mp3');
+      assert.equal(e.audio,'audio/'+e.id+(e.musicRevision?'-music-revision':'')+'.mp3');
+      if(e.musicRevision)assert.ok(fs.existsSync(path.join(news,e.musicRevision.supersedesAudio)));
       assert.ok(Number.isFinite(e.durationSeconds)&&e.durationSeconds>0);
       const audio=fs.readFileSync(path.join(news,e.audio));
       assert.ok(audio.length>1000,'missing audio data');
@@ -209,7 +210,8 @@ test('Monday has Paul narration, a slow Rob ad and a distinct local programme wi
   assert.equal(monday.format,'audio');
   assert.equal(monday.voice,'Paul');
   const clips=monday.radioBulletin.clips;
-  assert.deepEqual(clips.filter(c=>c.kind==='first-song').map(c=>c.title),['Read the Fine Print']);
+  assert.deepEqual(clips.filter(c=>c.kind==='first-song').map(c=>c.title),['Fence Line Signal']);
+  assert.match(clips[1].transcript,/More news after this song/);
   assert.equal(clips[2].kind,'first-song');
   assert.match(clips[3].title,/Part 1 continued/);
   assert.equal(clips.filter(c=>c.voice).length,3);
@@ -218,7 +220,8 @@ test('Monday has Paul narration, a slow Rob ad and a distinct local programme wi
   for(const c of clips)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,c.audio))).digest('hex'),c.audioSha256);
   const local=get(path.join(news,'programmes','2026-12-07.json'));
   assert.equal(local.programme.voice,'Old Trucker Girl');
-  assert.equal(local.programme.radio.interlude.title,'Wielded Derangement');
+  assert.equal(local.programme.radio.interlude.title,'A Little Closer to Home');
+  assert.deepEqual(require('../factualism-audit/news/queue-music.js').musicForEdition('2026-12-07').map(x=>x[0]),['Fence Line Signal','A Little Closer to Home']);
   for(const c of Object.values(local.programme.radio))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,c.audio))).digest('hex'),c.audioSha256);
   assert.ok(local.items.some(x=>x.id==='our-kids-count-kempsey-dec8'));
   assert.ok(!local.items.some(x=>/police|by-election/i.test(x.title)));

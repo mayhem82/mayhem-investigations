@@ -57,10 +57,11 @@
         "durationSeconds": 73.090612
       },
       "interlude": {
-        "title": "Wielded Derangement",
-        "audio": "music/wielded-derangement.mp3",
-        "audioSha256": "925b49e39389640fc8f58dc6b4f7d165118efe768d6952d4c806292482fdc98d",
-        "durationSeconds": 269.388
+        "audio": "music/a-little-closer-to-home.mp3",
+        "audioSha256": "d5026a445436af8f4404004206dbf3a01ff1fe53484d6022b8b91e4984a7352c",
+        "durationSeconds": 113.371429,
+        "title": "A Little Closer to Home",
+        "credit": "Original instrumental composed for this edition"
       },
       "notices": {
         "audio": "audio/2026-12-07-local-notices.mp3",
