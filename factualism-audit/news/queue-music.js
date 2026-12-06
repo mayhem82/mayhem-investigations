@@ -5,7 +5,7 @@ function bindSeparateRadioClips(player,panel,clips,prefix){
   const show=i=>{
     index=i;
     const clip=clips[i];
-    player.src=prefix+clip.audio;
+    player.src=(clip.audio.startsWith('https://mayhem82.github.io/bellbrook-advocacy-flying-fox-form/')?clip.audio:prefix+clip.audio);
     player.dataset.trackTitle=clip.title;
     player.dataset.radioClipKind=clip.kind??'speech';
     player.setAttribute('aria-label','Play '+clip.title);
@@ -53,7 +53,7 @@ function renderBulletinChapters(edition,player,prefix=''){
       button.type='button';button.dataset.clip=String(i);
       button.textContent='Play '+clip.title+' · '+duration(clip.durationSeconds);
       button.style.minHeight='44px';
-      download.href=prefix+clip.audio;download.download='';
+      download.href=(clip.audio.startsWith('https://mayhem82.github.io/bellbrook-advocacy-flying-fox-form/')?clip.audio:prefix+clip.audio);download.download='';
       download.textContent='Download '+clip.title;
       item.append(button,document.createTextNode(' '),download);
       if(clip.transcript){
@@ -92,7 +92,7 @@ function renderBulletinChapters(edition,player,prefix=''){
   dl.href=prefix+edition.audio;dl.textContent='Download the original without station breaks';dl.download='';
   foot.append(dl);panel.append(foot);
 }
-const datedMusic={'2026-12-07':[["Fence Line Signal", "1:40", "fence-line-signal.mp3", "4364e9726e25bc0aaa51306c18d6132121340914841cd6bef7c4706c036eb6de", "Original station instrumental"], ["A Little Closer to Home", "1:53", "a-little-closer-to-home.mp3", "d5026a445436af8f4404004206dbf3a01ff1fe53484d6022b8b91e4984a7352c", "Original station instrumental"]],'2026-12-05':[["We Build the Bridge (Remastered)","3:16","we-build-the-bridge-remastered.mp3","21d35b996cc8b5c21a601adf480a54284d7553ab3e0ad994de6a88c96a401ff5"],["Light Against the Grey (Remastered)","4:04","light-against-the-grey-remastered.mp3","e9f38d8c5b1017f11e19c92cc0d6bffc34c9f1024cfabfeb0d07db7137c092fd"]]};
+const datedMusic={'2026-12-07':[["The Hanging Question", "6:45", "https://mayhem82.github.io/bellbrook-advocacy-flying-fox-form/the-hanging-question.mp3", "3566a9cde4bee9c580154c7ba597dfd1ce597022f3a820b983a653e706dd83b1"], ["Light Against the Grey", "4:59", "https://mayhem82.github.io/bellbrook-advocacy-flying-fox-form/light-against-the-grey.mp3", "ee223de5eccbf1212882b7a47e0843f202860c9f9bebe2bea0d955ef336a316b"]],'2026-12-05':[["We Build the Bridge (Remastered)","3:16","we-build-the-bridge-remastered.mp3","21d35b996cc8b5c21a601adf480a54284d7553ab3e0ad994de6a88c96a401ff5"],["Light Against the Grey (Remastered)","4:04","light-against-the-grey-remastered.mp3","e9f38d8c5b1017f11e19c92cc0d6bffc34c9f1024cfabfeb0d07db7137c092fd"]]};
 function musicForEdition(date){return datedMusic[date]??null;}
 function bindEditionSongs(bulletin,players){
   const defaults=players.map(player=>{

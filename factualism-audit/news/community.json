@@ -57,11 +57,11 @@
         "durationSeconds": 73.090612
       },
       "interlude": {
-        "audio": "music/a-little-closer-to-home.mp3",
-        "audioSha256": "d5026a445436af8f4404004206dbf3a01ff1fe53484d6022b8b91e4984a7352c",
-        "durationSeconds": 113.371429,
-        "title": "A Little Closer to Home",
-        "credit": "Original instrumental composed for this edition"
+        "audio": "https://mayhem82.github.io/bellbrook-advocacy-flying-fox-form/light-against-the-grey.mp3",
+        "audioSha256": "ee223de5eccbf1212882b7a47e0843f202860c9f9bebe2bea0d955ef336a316b",
+        "durationSeconds": 298.992,
+        "title": "Light Against the Grey",
+        "credit": "ARCHITECT of MAYHEM · Suno original"
       },
       "notices": {
         "audio": "audio/2026-12-07-local-notices.mp3",

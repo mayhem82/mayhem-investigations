@@ -57,14 +57,14 @@
         }
       ],
       "outro": "You can read the original sources on the Factualism News site.",
-      "audio": "audio/2026-12-07-daily-music-revision.mp3",
-      "audioSha256": "73939d7740e30adb860e6d9d3e790a3bc8bcd675770ad11ba90e731ab25f92ed",
-      "durationSeconds": 121.234286,
-      "spokenTranscript": "Good morning. This is Factualism News for Monday, the seventh of December. \n\nThe NSW Auditor-General’s original report explains the difference between 16 and 17 departures: 16 expense claims were late, and one annual declaration was late. The claims averaged 95 days beyond the deadline. Total departures fell from 32 the year before to 17. These are compliance findings from the reviewed claims and declarations, not a finding of fraud. Here’s Fence Line Signal. More news after this song.\n\nYou're back with Factualism News. The NSW Independent Commission Against Corruption found problems with workplace culture, reporting and the handling of misconduct complaints in Corrective Services NSW. It made ten prevention recommendations but did not find corrupt conduct by individuals. The commission said missing contemporaneous records limited some findings. Initial action plans are scheduled for February 2027, not yet delivered.\n\nA NSW parliamentary committee found that support to make decisions is limited and inconsistent for adults with disability and older people. It proposed a common framework to be designed with affected people, legislation and training. The response is due 24 May 2027; these recommendations have not changed the law.\n\nThe Law Enforcement Conduct Commission’s report counts initial triage within its investigation terminology. Of 133 complaints containing 154 allegations, 53 complaints containing 64 allegations were referred for further investigation. Those are different units and stages, not counts of proven misconduct. The watchdog says its complaint data are not representative.\n\nA NSW parliamentary committee found that evidence of effective implementation varied across seven selected higher-risk audits even where recommendations were marked complete. It sought independent checks of transport cybersecurity fixes, outcome measures for police domestic violence responses and public targets for the Aboriginal land claim backlog. These are recommendations, not confirmed changes.\n\nYou can read the original sources on the Factualism News site.",
+      "audio": "audio/2026-12-07-daily-catalogue.mp3",
+      "audioSha256": "08d8a226a016d4fe7e32534a1f88b592b80a6171951830f8b16d894e692cce8e",
+      "durationSeconds": 121.469388,
+      "spokenTranscript": "Good morning. This is Factualism News for Monday, the seventh of December. \n\nThe NSW Auditor-General’s original report explains the difference between 16 and 17 departures: 16 expense claims were late, and one annual declaration was late. The claims averaged 95 days beyond the deadline. Total departures fell from 32 the year before to 17. These are compliance findings from the reviewed claims and declarations, not a finding of fraud. Here’s The Hanging Question. More news after this song.\n\nYou're back with Factualism News. The NSW Independent Commission Against Corruption found problems with workplace culture, reporting and the handling of misconduct complaints in Corrective Services NSW. It made ten prevention recommendations but did not find corrupt conduct by individuals. The commission said missing contemporaneous records limited some findings. Initial action plans are scheduled for February 2027, not yet delivered.\n\nA NSW parliamentary committee found that support to make decisions is limited and inconsistent for adults with disability and older people. It proposed a common framework to be designed with affected people, legislation and training. The response is due 24 May 2027; these recommendations have not changed the law.\n\nThe Law Enforcement Conduct Commission’s report counts initial triage within its investigation terminology. Of 133 complaints containing 154 allegations, 53 complaints containing 64 allegations were referred for further investigation. Those are different units and stages, not counts of proven misconduct. The watchdog says its complaint data are not representative.\n\nA NSW parliamentary committee found that evidence of effective implementation varied across seven selected higher-risk audits even where recommendations were marked complete. It sought independent checks of transport cybersecurity fixes, outcome measures for police domestic violence responses and public targets for the Aboriginal land claim backlog. These are recommendations, not confirmed changes.\n\nYou can read the original sources on the Factualism News site.",
       "radioBulletin": {
-        "audio": "audio/2026-12-07-daily-music-revision.mp3",
-        "audioSha256": "73939d7740e30adb860e6d9d3e790a3bc8bcd675770ad11ba90e731ab25f92ed",
-        "durationSeconds": 121.234286,
+        "audio": "audio/2026-12-07-daily-catalogue.mp3",
+        "audioSha256": "08d8a226a016d4fe7e32534a1f88b592b80a6171951830f8b16d894e692cce8e",
+        "durationSeconds": 121.469388,
         "clips": [
           {
             "title": "Opening fanfare and slow station ad",
@@ -75,19 +75,19 @@
           },
           {
             "title": "Bulletin Part 1",
-            "audio": "audio/2026-12-07-bulletin-part1a-music-revision.mp3",
-            "audioSha256": "4e88194e9f9c8d5b0205c5d26e524499eba25e4d8936db43c7c4b83083b0c5a1",
-            "durationSeconds": 29.910204,
-            "transcript": "Here’s Fence Line Signal. More news after this song.",
+            "audio": "audio/2026-12-07-bulletin-part1a-catalogue.mp3",
+            "audioSha256": "4cb528371b59fa82d8cf0e0fbb34a8479569bf032e0d68d1e67ef1c50b44789a",
+            "durationSeconds": 30.119184,
+            "transcript": "Here’s The Hanging Question. More news after this song.",
             "transcriptLabel": "Read the song introduction"
           },
           {
-            "title": "Fence Line Signal",
-            "audio": "music/fence-line-signal.mp3",
-            "audioSha256": "4364e9726e25bc0aaa51306c18d6132121340914841cd6bef7c4706c036eb6de",
-            "durationSeconds": 99.918367,
+            "title": "The Hanging Question",
+            "audio": "https://mayhem82.github.io/bellbrook-advocacy-flying-fox-form/the-hanging-question.mp3",
+            "audioSha256": "3566a9cde4bee9c580154c7ba597dfd1ce597022f3a820b983a653e706dd83b1",
+            "durationSeconds": 404.904,
             "kind": "first-song",
-            "credit": "Original instrumental composed for this edition"
+            "credit": "ARCHITECT of MAYHEM · Suno original"
           },
           {
             "title": "Bulletin Part 1 continued",
@@ -124,15 +124,15 @@
           }
         ]
       },
-      "transcriptSha256": "495a36378ac900cee37b8c52a00741208ac7845b4f4999e58c711e46654356ca",
+      "transcriptSha256": "91f48c18cf870c11a14e37bd7b1580889493cf9714f67504edcf3d8a3953f0d6",
       "guestPresenter": true,
       "voiceModelName": "Paul - Australian Professional Presenter",
       "musicRevision": {
-        "reason": "Same-day requested music rotation and spoken cue correction.",
-        "supersedesAudio": "audio/2026-12-07-daily.mp3",
-        "originalMusic": [
-          "Read the Fine Print",
-          "Wielded Derangement"
+        "reason": "Replaced rejected instrumentals with two recordings from the Bellbrook community portal.",
+        "supersedesAudio": "audio/2026-12-07-daily-music-revision.mp3",
+        "retiredTracks": [
+          "Fence Line Signal",
+          "A Little Closer to Home"
         ]
       }
     },
