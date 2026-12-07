@@ -250,7 +250,7 @@ async function loadLocalProgramme(day){
     communityProgramme=programme;
     function load(id,relative){const a=get(id);a.dataset.programmeDate=day;a.src=relative;}
     load('community-audio',programme.audio);
-    get('community-player-date').textContent=date(day)+' · Read by Old Trucker Girl';
+    get('community-player-date').textContent=date(day)+(programme.voice?' · Read by '+programme.voice:'');
     if(programme.radio?.stories?.audio&&programme.radio?.notices?.audio){
       load('community-stories-audio',programme.radio.stories.audio);
       load('local-notices-audio',programme.radio.notices.audio);

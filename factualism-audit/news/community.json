@@ -38,7 +38,7 @@
   ],
   "programme": {
     "date": "2026-12-07",
-    "voice": "Old Trucker Girl",
+    "voice": "Rachel",
     "intro": "Around the Macleay: two examples of what locals achieved, followed by a fresh community notice.",
     "outro": "This is a dated programme, not a live alerts feed.",
     "itemIds": [
@@ -46,15 +46,15 @@
       "lilli-pilli-kempsey-ultrasound-lookback",
       "our-kids-count-kempsey-dec8"
     ],
-    "audio": "audio/2026-12-07-around-the-macleay.mp3",
-    "audioSha256": "b5ae40704e2554222e7199c222500d06652a6fbaeeb95637d48da95c04fecf7a",
-    "durationSeconds": 97.906939,
+    "audio": "audio/2026-12-07-around-the-macleay-rachel.mp3",
+    "audioSha256": "c33fe2497c269ebeebea59ec124e95f9579e3ceb90f287c2938dff66cb402405",
+    "durationSeconds": 70.713469,
     "spokenTranscript": "Looking back at what locals got done in 2026, Macleay Landcare Network says it gave more than 2,500 koala food trees to landowners across the valley. Landcare officer Louis Marree explained that the giveaway helps farmers and landowners put in paddock trees, shelter belts or habitat without buying the trees. That is the number handed out, not the number planted. More from Around the Macleay. In February, the Mid North Coast Local Health District reported that the Lilli Pilli Ladies donated $70,740.83, enabling the Kempsey Outreach Clinic to buy an ultrasound machine and train 22 nurses. Nurse unit manager Nikki Rooimans explained that better access to veins can make treatment more comfortable for patients who have difficulty with it. Original sources and the full written audit findings are on the station site.\n\n First, a notice for Kempsey families. Tomorrow, Tuesday the eighth, the New South Wales Registry will be at Kempsey Neighbourhood Centre from ten in the morning until two in the afternoon. Staff can help families and carers register a child's birth and get a free birth certificate for eligible children. That's at number two Geoffrey Debenham Street.",
     "radio": {
       "stories": {
-        "audio": "audio/2026-12-07-community-stories.mp3",
-        "audioSha256": "a259d4f01fb4f1c38a60f4a21863a71201ff96495b4b11a6c225c99d73037aba",
-        "durationSeconds": 73.090612
+        "audio": "audio/2026-12-07-community-stories-rachel.mp3",
+        "audioSha256": "4643e6ab104cebc9afea2ffc4d916fbc4d5d6c471cd4d089954b1c93431a9aa1",
+        "durationSeconds": 50.938776
       },
       "interlude": {
         "audio": "https://mayhem82.github.io/bellbrook-advocacy-flying-fox-form/light-against-the-grey.mp3",
@@ -64,11 +64,17 @@
         "credit": "ARCHITECT of MAYHEM · Suno original"
       },
       "notices": {
-        "audio": "audio/2026-12-07-local-notices.mp3",
-        "audioSha256": "04c18295f3eb24dc8f4b62469ef82196a12c57924dd08b1a1437fb17abbf962d",
-        "durationSeconds": 24.868571
+        "audio": "audio/2026-12-07-community-notices-rachel.mp3",
+        "audioSha256": "31a7075aa0545b6f5981d7a4621d6c323b21e59a64cdbc7e5b1a5fe0df13f421",
+        "durationSeconds": 19.826939
       }
     },
-    "transcriptSha256": "b6f5c4c5fbfd0856b0bcc763e719500abbd1276e68f3cfbe4a8eaa2065120b26"
+    "transcriptSha256": "b6f5c4c5fbfd0856b0bcc763e719500abbd1276e68f3cfbe4a8eaa2065120b26",
+    "voiceRevision": {
+      "supersedesAudio": "audio/2026-12-07-around-the-macleay.mp3",
+      "supersedesStories": "audio/2026-12-07-community-stories.mp3",
+      "supersedesNotices": "audio/2026-12-07-local-notices.mp3"
+    },
+    "voiceModelName": "Rachel - Warm"
   }
 }

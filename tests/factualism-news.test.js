@@ -126,9 +126,9 @@ test('community notices have separate dated, attributed sources',()=>{
 test('the community recording matches its dated script and ordered source ledger',()=>{
   const {items,programme}=get(path.join(news,'community.json'));
   if(!programme)return;
-  const expectedPath='audio/'+programme.date+'-around-the-macleay.mp3';
-  assert.equal(programme.audio,expectedPath);
-  assert.equal(programme.voice,'Old Trucker Girl');
+  const expectedPath='audio/'+programme.date+'-around-the-macleay';
+  assert.ok(programme.audio.startsWith(expectedPath)&&programme.audio.endsWith('.mp3'));
+  assert.ok(programme.voice,'recorded programme has a named voice');
   assert.ok(Number.isFinite(programme.durationSeconds)&&programme.durationSeconds>0);
   assert.ok(programme.itemIds.length>0);
   assert.equal(programme.itemIds.length,new Set(programme.itemIds).size);
@@ -221,7 +221,7 @@ test('Monday has Paul narration, a slow Rob ad and a distinct local programme wi
   assert.equal(clips[2].audioSha256,'3566a9cde4bee9c580154c7ba597dfd1ce597022f3a820b983a653e706dd83b1');
   for(const c of clips.filter(c=>!c.audio.startsWith('https://')))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(news,c.audio))).digest('hex'),c.audioSha256);
   const local=get(path.join(news,'programmes','2026-12-07.json'));
-  assert.equal(local.programme.voice,'Old Trucker Girl');
+  assert.equal(local.programme.voice,'Rachel');
   assert.equal(local.programme.radio.interlude.title,'Light Against the Grey');
   assert.deepEqual(require('../factualism-audit/news/queue-music.js').musicForEdition('2026-12-07').map(x=>x[0]),['The Hanging Question','Light Against the Grey']);
   assert.equal(local.programme.radio.interlude.audio,'https://mayhem82.github.io/bellbrook-advocacy-flying-fox-form/light-against-the-grey.mp3');
