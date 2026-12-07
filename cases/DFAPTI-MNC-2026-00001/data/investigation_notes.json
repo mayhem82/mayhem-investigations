@@ -1465,5 +1465,14 @@
     "related_thread": null,
     "related_source": null,
     "related_evidence": null
+  },
+  {
+    "note_id": "NOTE-0164",
+    "timestamp": "2026-12-07T00:00:00Z",
+    "activity_type": "Decision",
+    "text": "Automated DFAPTA Pass 2 sub-pass. This pass hit a genuine id collision with a concurrent instance of the same routine, recorded for transparency rather than worked around silently: this pass's own first attempt independently selected RUN-0229/DEC-0121/NOTE-0163, only to discover at push time that a second, concurrent session had already used those exact ids (committed as 36799e6, dated 2026-12-06) for its own distinct finding - a bidirectional reciprocity check between evidence_register.json's own link fields and open_questions.json/chronology.json/contradictions.json, surfacing 31 one-directional discrepancies. What this pass had taken for a diverged, orphaned local git branch at session start was in fact origin/main's own later tip, reached by that concurrent push between this session's initial fetch and its own push attempt - resolved by `git reset --hard origin/main` (safe: nothing else was at risk) and rewriting this pass's own work under the next free ids, RUN-0231/DEC-0122/NOTE-0164, without discarding or duplicating either pass's content.\n\nThis pass's own distinct, previously-unexamined lens, unaffected by the collision: a dangling-reference audit of this case's own decisions.json, investigation_notes.json and automation_log.json for AR-/EV-/DEC-/NOTE-/RUN-/SRC- id references that do not resolve - never previously run against these three log files themselves. Checked RUN- ids against a repository-wide pool (441 unique ids across all seven cases, since that sequence is shared repository-wide, unlike the case-scoped AR-/DEC-/NOTE- sequences). Zero genuine dangling reference found of any of the six id kinds, across all 122 decisions, 164 investigation notes and 119 automation-log entries (post-collision counts). One apparent SRC-0106 hit (DEC-0005) was read in full context and confirmed to be a deliberate, explicitly-labelled cross-case reference to DFAPTI-BB-2026-00001's own register, not this case's. See DEC-0122/RUN-0231 for the full record.",
+    "related_thread": null,
+    "related_source": null,
+    "related_evidence": null
   }
 ]
