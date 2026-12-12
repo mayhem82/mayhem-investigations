@@ -2,6 +2,86 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-13-daily",
+      "publishedDate": "2026-12-13",
+      "label": "Sunday 13 December · Australian Factualism News (written archive edition)",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "corrects": [
+        "2026-12-04-daily"
+      ],
+      "intro": "This is the written Factualism News edition for Sunday, 13 December. No new full audit was available for today. We start with a detail omitted from our 4 December Toose Road bulletin, then return to previously unreported findings from the 4 December audit archive. This edition has no recording.",
+      "stories": [
+        {
+          "audit": "SR-675",
+          "candidate": "A01",
+          "title": "Toose Road: the three tender respondents",
+          "text": "Our 4 December bulletin omitted the names of the three companies that responded to Kempsey Shire Council’s tender for the design and construction of the proposed Toose Road bridge: Saunders Civilbuild Pty Ltd, Bielby Holdings Pty Ltd and Unyte Southern Pty Ltd. Council lists 22 October as the date it opened the received tenders. The list identifies bidders, not a winner, executed contract or construction price.",
+          "sources": [
+            "https://www.kempsey.nsw.gov.au/Business/Doing-business-with-Council/Current-tenders-EOI"
+          ]
+        },
+        {
+          "audit": "SR-673",
+          "candidate": "A01",
+          "title": "Hampden Bridge reopened to heavier vehicles after repairs",
+          "text": "On 3 December, the NSW Government reported that the load limit at Kangaroo Valley’s Hampden Bridge had risen from 23 to 44.5 tonnes after repairs, testing and engineering assessment. A 10 km/h heavy-vehicle limit stayed in place. Monitoring continues and the long-term strengthening plan was still being developed. This is a staged reopening at this bridge, not an engineering finding about Toose Road or any other site.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/key-freight-route-restored-as-hampden-bridge-reopens-to-heavy-vehicles"
+          ]
+        },
+        {
+          "audit": "SR-673",
+          "candidate": "A02",
+          "title": "Six million dollars for rail trail design, not construction",
+          "text": "On 3 December, NSW announced A$6 million for detailed design of the Northern Rivers Rail Trail gap between Lismore and Crabbes Creek. Design is a step toward joining the existing sections; it is not construction funding or evidence of a completed route. The release describes the gap as 75 km and the existing sections as 24 km and 30 km, which sum to 129 km, not the headline 132 km. The audit did not reconcile the measurement boundaries.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/a-pathway-forward-for-northern-rivers-rail-trail-missing-link"
+          ]
+        },
+        {
+          "audit": "SR-672",
+          "candidate": "A01",
+          "title": "Suppliers must keep specified equipment compliance records longer",
+          "text": "Australia’s communications regulator says suppliers must keep specified equipment compliance records for seven years after an item was last supplied in Australia, up from two. Updated mobile-equipment standards cover emergency-call access and have transition provisions. The rules are not proof that a particular handset meets them or that emergency calls will connect in any particular location.",
+          "sources": [
+            "https://www.acma.gov.au/consultations/2026-07/proposal-update-telco-customer-equipment-regulation",
+            "https://www.legislation.gov.au/F2026L01635/asmade/text"
+          ]
+        },
+        {
+          "audit": "SR-673",
+          "candidate": "A03",
+          "title": "NSW digital birth certificates remain optional",
+          "text": "Service NSW says eligible 16- to 21-year-olds can obtain a free digital birth certificate if they hold a NSW driver licence or photo card and meet the agency’s record requirements. The state reported more than 12,000 additions to the app and plans to extend access to parents of eligible children in early 2027. That is planned access, not an available service for all parents today. Paper certificates remain available.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/making-it-easier-for-nsw-parents-digital-birth-certificates",
+            "https://www.service.nsw.gov.au/transaction/nsw-digital-birth-certificate"
+          ]
+        },
+        {
+          "audit": "SR-674",
+          "candidate": "A01",
+          "title": "Welded steel mesh inquiry partially ended",
+          "text": "On 3 December, Australia’s Anti-Dumping Commission terminated the Malaysian portion of investigation 692. It found no dumping by three Malaysian exporters; for the others assessed, margins were below the two per cent threshold. Those are different findings with the same procedural result. The notice did not terminate the China portion or settle whether duties would be imposed.",
+          "sources": [
+            "https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-12/692-82-report-termination-report-692.pdf#page=5",
+            "https://www.industry.gov.au/australian-trade-remedies-commission/current-cases-and-electronic-public-record-epr/692?order=field_date&sort=desc"
+          ]
+        },
+        {
+          "audit": "SR-673",
+          "candidate": "A04",
+          "title": "Star Investment proceeding: December hearing and next listing",
+          "text": "ASIC reports that a case management hearing took place on 3 December and that a further hearing was listed for 18 March 2027. This is an update on the Federal Court proceedings, not a finding of liability or a prediction of what investors may recover.",
+          "sources": [
+            "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-219mr-asic-takes-action-to-protect-investors-in-star-investment-group-australia-scheme"
+          ]
+        }
+      ],
+      "outro": "The original records and dates are linked with each item. This written edition does not replace a radio broadcast."
+    },
+    {
       "id": "2026-12-07-daily",
       "publishedDate": "2026-12-07",
       "label": "Monday 7 December · Australian Factualism News",
