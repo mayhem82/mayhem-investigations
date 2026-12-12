@@ -77,7 +77,7 @@ This is the record of what's been found. It does not draw conclusions.</p>
 <a class="stage-tile" href="dfapta/index.html">
 <p class="step">Stage 2 — Analysis &middot; In progress</p>
 <h3>DFAPTA</h3>
-<p>Deep Forensic All Paths Taken Analysis - not a single-pass synthesis. Now on Pass 61 (92 analysis paths, up from
+<p>Deep Forensic All Paths Taken Analysis - not a single-pass synthesis. Now on Pass 62 (93 analysis paths, up from
 Pass 1's 22), after going back to the eight preserved primary-source documents directly - this surfaced a
 lodgement-status contradiction and a three-way discrepancy over the colony's actual continuity that summary-level
 reading had missed. Two rounds of correction followed: three paths that didn't belong in DFAPTA at all - advocacy-
@@ -345,6 +345,14 @@ definition is a genuine single-level list with a custom bullet and indent; the o
 unmodified nine-level default bullet template - the two do not match at any level, a third channel,
 after Pass 55's and Pass 58's findings, where this same pair diverges from each other rather than
 matching.
+Pass 62 opened a layer of one shared file - word/settings.xml - that two earlier passes' own check
+of it had not: its declared behaviour-level elements and root namespace declarations, as distinct
+from the one rsid-list element and overall file size those two passes each report. One document
+group declares font-embedding, tab-stop and theme-colour elements the other group lacks entirely;
+the other group declares a background-shape flag and an even/odd-headers setting the first group
+lacks entirely; and each group's own namespace declarations differ in a distinct, non-overlapping
+way. One shared sub-element - a compatibility-mode value - is identical across both groups and does
+not track this split.
 Still explicitly not
 final: further passes continue until the operator states the analysis itself is frozen. Downstream gates are not built
 until then - a first attempt at them was removed 2026-08-25 for having been built on an insufficient pass. See

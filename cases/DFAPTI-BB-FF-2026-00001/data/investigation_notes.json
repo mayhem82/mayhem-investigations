@@ -1096,5 +1096,14 @@
     "related_thread": "THR-01",
     "related_source": "SRC-0006",
     "related_evidence": "EV-0002"
+  },
+  {
+    "note_id": "NOTE-0123",
+    "timestamp": "2026-12-12T00:00:00Z",
+    "activity_type": "Researching",
+    "text": "Automated DFAPTA pass (scripts/automated-dfapta-prompt.md). Confirmed status was 'In Progress - Pass 61' before proceeding. Git HEAD was detached but matched origin/main exactly (fec6837); checked out local 'main' to that commit, no recovery needed. Read README.md, SPEC.md, decisions.json (last three entries), investigation_notes.json, automation_log.json and source_register.json in full (21 entries, unchanged) first, as the routine requires. Confirmed evidence_register.json (25), contradictions.json (3), open_questions.json (12), chronology.json (14) and threads.json (8) all unchanged since DEC-0122. AR-070 (Pass 35) and AR-082 (Pass 47) each examine word/settings.xml for one element only - the <w:rsids> session-list, absent in both document groups - and report only this file's overall byte size/hash, not what it otherwise declares or its own root namespace set. Opened both layers directly across all eight preserved .docx files with Python's zipfile module: the two-document group's settings.xml (byte-identical between the Facts Insert and the droppings briefing) declares embedTrueTypeFonts, defaultTabStop and a full theme-colour mapping the six-document group's settings.xml (byte-identical across all six) does not carry at all; the six-document group's copy instead declares displayBackgroundShape and evenAndOddHeaders the two-document group's does not carry at all; and each group's root declares a distinct, non-overlapping set of extra namespaces, with only the six-document group's root carrying an mc:Ignorable attribute. One sub-element - the shared compatibilityMode value inside w:compatSetting - is identical across both groups and does not track the split. A genuine, specific, new finding on a layer neither prior path opens - filed as AR-097, this case's 93rd analysis path, anchored to EV-0002/EV-0004/EV-0006/EV-0007/EV-0008/EV-0009/EV-0010. Updated dfapta/analysis.json's status to 'In Progress - Pass 62', its counts to 93 paths/93 determinations, and its evidence_basis_note; updated dfapta/index.html's and this case's own index.html's Pass-61/92-path text to Pass 62/93 paths in the three locations every prior path-adding pass keeps in sync, then re-read all three edited files to confirm no drift remained. Checked threads.json's own eight outstanding-work entries again independently: all remain DFAPTI-stage sourcing gaps. Ran node scripts/validate.js (123 pre-existing errors, baseline unchanged), node --test tests/*.test.js (32 passing) and node scripts/audit-report.js --gate (no additional errors) before committing. See DEC-0123/RUN-0240.",
+    "related_thread": "THR-01",
+    "related_source": "SRC-0006",
+    "related_evidence": "EV-0002"
   }
 ]

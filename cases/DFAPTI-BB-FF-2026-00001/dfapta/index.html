@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="description" content="DFAPTA (Deep Forensic All Paths Taken Analysis) for DFAPTI-BB-FF-2026-00001: Pass 61, ninety-two analysis paths on the Bellbrook flying-fox camp management failure, Kempsey Shire, NSW. Not yet frozen." />
+<meta name="description" content="DFAPTA (Deep Forensic All Paths Taken Analysis) for DFAPTI-BB-FF-2026-00001: Pass 62, ninety-three analysis paths on the Bellbrook flying-fox camp management failure, Kempsey Shire, NSW. Not yet frozen." />
 <title>MAYHEM - DFAPTA - DFAPTI-BB-FF-2026-00001</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%A7%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="../../../style.css" />
@@ -48,7 +48,7 @@
     Reads across the frozen DFAPTI-BB-FF-2026-00001 evidence register (EV-0001-EV-0023, frozen 2026-08-25 per
     DEC-0006) for patterns, contradictions, and open questions. Adds no new evidence — every path states what it
     does and does not conclude.</p>
-    <p class="section-intro"><strong>This is Pass 61, not a frozen analysis.</strong> A prior nine-path pass was
+    <p class="section-intro"><strong>This is Pass 62, not a frozen analysis.</strong> A prior nine-path pass was
     removed 2026-08-25 for compressing distinct claims into generic findings (DEC-0007). Pass 1 (22 paths) worked
     from the evidence register's own summaries; Pass 2 (AR-024 onward) went back to the eight
     preserved primary-source documents and re-read them directly, surfacing real granularity - including a
@@ -455,6 +455,17 @@
     third channel, after Pass 55's section properties and Pass 58's fontTable content, where this
     same pair diverges from each other rather than reproducing the six-document/two-document split
     every other channel draws.
+    Pass 62 (AR-097; 93 paths total), also automated, opened a layer of word/settings.xml that
+    neither Pass 35's nor Pass 47's own check of that file reached - its declared behaviour-level
+    elements and root namespace declarations, as distinct from the single rsid-list element and
+    overall byte size/hash those two passes each report. The two-document group declares font-
+    embedding, default-tab-stop and theme-colour-mapping elements the six-document group lacks
+    entirely; the six-document group declares a background-shape flag and an even/odd-headers
+    setting the two-document group lacks entirely; and each group's root declares a distinct,
+    non-overlapping set of extra namespaces. One sub-element - the shared compatibility-mode value -
+    is identical across both groups and does not track the split. A further channel reproducing the
+    established six-document/two-document line, this time from this file's own content and namespace
+    layer rather than its rsid attribute or overall size.
     Further passes continue
     until the operator explicitly states DFAPTA itself is
     frozen - a separate, later event from the evidence-register freeze (DEC-0006). No downstream gate is built
