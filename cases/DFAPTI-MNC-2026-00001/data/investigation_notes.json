@@ -1510,5 +1510,14 @@
     "related_thread": null,
     "related_source": null,
     "related_evidence": null
+  },
+  {
+    "note_id": "NOTE-0169",
+    "timestamp": "2026-12-12T00:00:00Z",
+    "activity_type": "Decision",
+    "text": "Session opened with HEAD detached at 0fbcd1a, 8 commits ahead of local main's then-stale tip. Confirmed via `git merge-base --is-ancestor origin/main 0fbcd1a` that this was a clean fast-forward descendant of origin/main, not a divergence - the same recurring pattern this case's own DEC-0124/DEC-0125 already document, carrying a prior session's own unpushed work (RUN-0238 through RUN-0240 on the DFAPTI-BB-FF-2026-00001 sibling, RUN-0239 on this case, and DFAPTI-NSW-AIS-2026-00001 source-monitoring commits) rather than any new edit. A fetch immediately before merging found origin/main had already moved to that exact tip - a concurrent instance had already pushed it. Fast-forwarded local main to match; nothing discarded, nothing new pushed by this step.\n\nRead source_register.json in full (96 entries, unchanged since 2026-08-25) and DEC-0122 through DEC-0126/NOTE-0164 through NOTE-0168/RUN-0233 through RUN-0239 in full before treating anything as new. Independently recomputed: 848 evidence items; 103 paths; 46 cross-path observations; 347 determinations; 740/848 anchors (87.3%); the 108-item unanchored set (first EV-0033, last EV-0845) byte-for-byte unchanged from RUN-0239's own re-derivation.\n\nThis pass's own new lens: checked every repository location outside this case's own directory that cites it (eight found by a repository-wide grep) for drift against this case's current live content. Two had never been checked this way before: catalogue/index.html's \"Standing Without Discoverability\" glossary entry (citing path AR-016) matches AR-016's current text exactly; public-interest/index.html's two MNC audit-log entries (citing DEC-0017's 102/827/12.3% coverage-failure finding and DEC-0013's Enforcement Notice review) match both decisions' current text exactly and are correctly framed in the past tense as historical record, not a live claim. No drift found; no edit needed. The remaining six citing locations carry no DFAPTA-specific figure requiring this check. See DEC-0127/RUN-0241 for the full record.",
+    "related_thread": null,
+    "related_source": null,
+    "related_evidence": null
   }
 ]
