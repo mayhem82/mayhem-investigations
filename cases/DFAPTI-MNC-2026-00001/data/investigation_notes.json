@@ -1519,5 +1519,11 @@
     "related_thread": null,
     "related_source": null,
     "related_evidence": null
+  },
+  {
+    "note_id": "NOTE-0170",
+    "timestamp": "2026-12-13T00:00:00Z",
+    "activity_type": "Decision",
+    "text": "Automated DFAPTA Pass 2 sub-pass. Git state at session start: local main already at origin/main's own tip (3bffb0e), clean, no divergence. RUN-0242 (the DFAPTI-BB-FF-2026-00001 sibling's own Pass 62, same day) is the highest run_id anywhere in the repository, so this pass continues the shared sequence as RUN-0243.\n\nRead source_register.json in full (96 entries, unchanged since 2026-08-25) and DEC-0123 through DEC-0127/NOTE-0165 through NOTE-0169/RUN-0233 through RUN-0241 in full before treating anything as new. Independently recomputed: 848 evidence items; 103 paths; 46 cross-path observations; 347 determinations; 740/848 anchors (87.3%); the 108-item unanchored set byte-for-byte unchanged.\n\nSampled a first-principles re-verification across the full unanchored range rather than trusting prior passes' own characterisation: the F-051-090 Operation Soteria/KPI-critique cluster (EV-0092/0097-0099/0104-0120/0128-0129) against AR-102's own text, the Q694-733 AE Primary Record Acquisition Register cluster (EV-0788-0821) against AR-079/AR-094/AR-100/AR-101/AR-103, and the three ANALYTICAL GATE meta-summary items (EV-0189-0191). All confirmed already individually dispositioned, not newly open.\n\nFor the two outlying items, EV-0033 (Justice and Equity Centre submission to NSW Police) and EV-0845 (independent published commentary on the same organisation's privacy-risk concern), drafted a new path AR-104 anchoring EV-0845 as corroboration of AR-100's Privacy Impact Assessment finding - modelled on AR-096's own precedent for the ASPI commentaries. Re-reading dfapta/analysis.json's own evidence_basis_note in full before finalising surfaced DEC-0061's own prior, explicit ruling that EV-0033/EV-0845 are 'cited in CPO-035's own anchors list, outside the path-anchor count by design' - a settled decision, not an oversight. Reverted the draft in full; `git diff` confirmed dfapta/analysis.json unchanged. No new path, determination, cross-path observation, or evidence anchor was committed this pass. See DEC-0128/RUN-0243 for the full record."
   }
 ]
