@@ -2,6 +2,98 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-14-daily",
+      "publishedDate": "2026-12-14",
+      "label": "Monday 14 December · Australian Factualism News (written archive edition)",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is the written Factualism News edition for Monday, 14 December. No new full audit was available for this edition. These are nine findings from the 4 December audit archive, not nine new events today. Start with the Federal Court’s Jayco judgment, then look at what transport figures, funding announcements and construction milestones do and don’t establish.",
+      "stories": [
+        {
+          "audit": "SR-678",
+          "candidate": "A01",
+          "title": "Jayco ruling: what the ads promised and what the court found",
+          "text": "The Federal Court found 16 specified ads and the use of the All Terrain range name misrepresented the off-road capability of the relevant Jayco caravans. Some limited travel on graded unsealed roads was within their design scope. The court also gave an expert’s reports substantially less weight after finding he misdescribed his use of ChatGPT. A separate decision to exclude particular archived web pages turned on provenance, not a blanket ban. No penalty was set in that judgment.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1878"
+          ]
+        },
+        {
+          "audit": "SR-677",
+          "candidate": "A01",
+          "title": "Transport hospitalisation rates differ sharply by remoteness",
+          "text": "The Australian Institute of Health and Welfare reported that in 2024–25 the age-standardised rate of transport-accident hospitalisation for very remote residents was 2.3 times the major-city rate. The data count hospital episodes, not individual people, and include transport beyond roads. They do not establish the cause of the gap or allow a finding about any one road.",
+          "sources": [
+            "https://www.aihw.gov.au/reports/injury/transport-accidents"
+          ]
+        },
+        {
+          "audit": "SR-676",
+          "candidate": "A01",
+          "title": "Six crisis units planned for the Southern Highlands",
+          "text": "New South Wales announced A$6.9 million for a domestic and family violence refuge in Wingecarribee. Plans specify six self-contained crisis units, one fully wheelchair accessible. The announcement is a commitment, not evidence that the refuge is open, staffed or serving residents.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-to-deliver-new-69-million-refuge-southern-highlands"
+          ]
+        },
+        {
+          "audit": "SR-678",
+          "candidate": "A02",
+          "title": "New Richmond Bridge: initial works, not a completed crossing",
+          "text": "On 4 December, governments reported that initial site work was underway on the A$658 million New Richmond Bridge project. The design includes a higher four-lane crossing and improvements to approaches. The government’s assessment of how the design would have performed in past floods is not a guarantee of future performance or evidence about Toose Road.",
+          "sources": [
+            "https://www.pm.gov.au/media/construction-begins-landmark-new-richmond-bridge"
+          ]
+        },
+        {
+          "audit": "SR-677",
+          "candidate": "A02",
+          "title": "Central Coast grants include work at an emergency refuge",
+          "text": "A NSW allocation of about A$8.28 million names 15 projects. The Mangrove Mountain Memorial Club was allocated A$427,431 for work including its roof and kitchen, intended to support its emergency-refuge role. The list includes projects spanning more than one local government area; it records allocations, not completed work or proven emergency capacity.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/828-million-boost-for-active-central-coast-communities"
+          ]
+        },
+        {
+          "audit": "SR-677",
+          "candidate": "A03",
+          "title": "South Australian sports clubs receive energy upgrade allocations",
+          "text": "The Commonwealth announced about A$2.3 million across 28 South Australian clubs for projects including solar, battery storage and lighting. National beneficiary counts include clubs in joint projects, so dividing those counts by application numbers would not measure the grant success rate. The award list does not establish that upgrades are complete or that a venue can operate through a blackout.",
+          "sources": [
+            "https://minister.dcceew.gov.au/wilson/media-releases/joint-media-release-game-changing-upgrades-cut-bills-sa-sports-clubs"
+          ]
+        },
+        {
+          "audit": "SR-679",
+          "candidate": "A01",
+          "title": "Corrimal Pattern Book homes reached lock-up, not completion",
+          "text": "NSW reported four Corrimal row homes reached lock-up less than 13 months after lodgement. The release anticipated completion before Christmas. It did not establish that the homes were finished, certified for occupation or occupied.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/first-pattern-book-homes-delivered-just-13-months"
+          ]
+        },
+        {
+          "audit": "SR-679",
+          "candidate": "A02",
+          "title": "Gymea electrical workshops reported complete",
+          "text": "NSW reported an A$1.2 million electrical training upgrade at TAFE Gymea had been completed, with 18 wiring bays and two laboratory classrooms. The reported 20 per cent increase in student capacity is an expectation, not a measured increase in enrolments or qualified electricians.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-invests-12-million-tafe-nsw-to-boost-electrical-training-sutherland-shire-as-demand-for-sparkies-grows"
+          ]
+        },
+        {
+          "audit": "SR-679",
+          "candidate": "A03",
+          "title": "Warilla surf club funding comes with conditions",
+          "text": "NSW announced an A$3 million commitment supporting a Warilla-Barrack Point Surf Life Saving Club upgrade, with upstairs training space planned. The commitment is subject to state grant administration requirements. The announcement does not establish an executed grant agreement, payment or completed works.",
+          "sources": [
+            "https://www.nsw.gov.au/departments-and-agencies/office-of-sport/news-media/warilla-barrack-point-surf-life-saving-club-upgrade"
+          ]
+        }
+      ],
+      "outro": "The original records and audit references are linked with each story. This written edition has no station recording."
+    },
+    {
       "id": "2026-12-13-daily",
       "publishedDate": "2026-12-13",
       "label": "Sunday 13 December · Australian Factualism News (written archive edition)",
