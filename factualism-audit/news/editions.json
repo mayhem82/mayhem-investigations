@@ -2,6 +2,93 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-15-daily",
+      "publishedDate": "2026-12-15",
+      "label": "Tuesday 15 December · Australian Factualism News (written archive edition)",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is the written Factualism News edition for Tuesday, 15 December. It draws on eight previously unreported findings from the 4 December audit archive. Start in Kempsey, where the grant register shows what was approved but not what was built.",
+      "stories": [
+        {
+          "audit": "SR-671",
+          "candidate": "A02",
+          "title": "Kempsey bike skills park listed for $85,000 grant",
+          "text": "The NSW sport grant register records A$85,000 approved in November for the Macleay Valley Mountain Bikers Club to build an inclusive mountain bike skills park in Kempsey. The register records an approval, not payment, completed construction or an opening date.",
+          "sources": [
+            "https://www.nsw.gov.au/grants-and-funding/clubgrants-category-3-fund/clubgrants-infrastructure-sport/recipients"
+          ]
+        },
+        {
+          "audit": "SR-669",
+          "candidate": "A01",
+          "title": "Water reform inquiry calls for a national minimum service benchmark",
+          "text": "The Productivity Commission’s final report, released on 3 December, identifies regional and remote service gaps, including unreliable access to water safety information in some places. It recommends a minimum national drinking water and wastewater service benchmark, better local reporting and funding that covers ongoing operation and renewal, rather than capital works alone. These are recommendations, not new requirements or a finding about Bellbrook’s water quality.",
+          "sources": [
+            "https://www.pc.gov.au/inquiries-and-research/water-reform-2026/report/",
+            "https://assets.pc.gov.au/2026-12/water-reform-2026-summary.pdf?VersionId=3h41cB_z8y37LBMcgEUCCYZAs9W6FYFd"
+          ]
+        },
+        {
+          "audit": "SR-671",
+          "candidate": "A01",
+          "title": "NSW sets deadlines for eligible minor housing variations",
+          "text": "NSW says its new pathway will start on 1 February 2027. Eligible variations may be deemed approved if not determined within the applicable period. Guidance lists 14 calendar days for private-certifier referrals and 20 where council assesses both the variation and the complying development certificate, starting at fee payment and subject to applicable exclusions. Only the eligible variation is deemed approved; the rest of the development still has to be assessed.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/new-planning-rules-to-make-building-homes-easier-nsw",
+            "https://www.planning.nsw.gov.au/the-planning-system/development-assessment/planning-approval-pathways/complying-development/complying-development-variations"
+          ]
+        },
+        {
+          "audit": "SR-668",
+          "candidate": "A02",
+          "title": "WA offers different incentives for new and existing granny flats",
+          "text": "Western Australia lists applications opening 18 January 2027, with A$10,000 for eligible new granny flats and A$5,000 for existing ones. Both require at least 12 months of rental. New builds have staged evidence requirements including a permit, a building contract and deposit, habitable completion, and a signed tenancy. Bringing an existing flat into rental use is different from building another home. Neither amount shows money has yet been paid or a tenant housed.",
+          "sources": [
+            "https://www.wa.gov.au/organisation/department-of-local-government-industry-regulation-and-safety/granny-flat-rental-incentive-scheme-gfris"
+          ]
+        },
+        {
+          "audit": "SR-668",
+          "candidate": "A01",
+          "title": "Federal childcare register now shows the Hinchinbrook entry",
+          "text": "The December audit saw different counts in direct and indexed versions of the same official register and could not reconcile them. The department page checked for this edition does show Live Wires Preschool in Hinchinbrook and the condition to be assessed as Meeting the National Quality Standard by 30 September 2027. This confirms the entry is visible on the page checked, not why earlier counts differed or that the condition has been met.",
+          "sources": [
+            "https://www.education.gov.au/early-childhood/providers/compliance-and-enforcement/enforcement-action-register"
+          ]
+        },
+        {
+          "audit": "SR-668",
+          "candidate": "A03",
+          "title": "NT and Commonwealth guidance describe different stages of environment reform",
+          "text": "The Northern Territory’s 3 December information page described all reform measures as set to begin by 1 December. The Commonwealth confirms the new assessment pathways began on 1 December but identifies final changes for early 2027. Existing referrals may also stay under transitional arrangements. The differing descriptions do not establish that every provision has begun or determine the rules for any particular project.",
+          "sources": [
+            "https://environment.nt.gov.au/news/2026/information-on-national-environmental-law-reforms-for-nt-stakeholders",
+            "https://www.dcceew.gov.au/environment/epbc/epbc-act-reform",
+            "https://www.dcceew.gov.au/environment/epbc/epbc-act-reform/transitional-arrangements"
+          ]
+        },
+        {
+          "audit": "SR-670",
+          "candidate": "A01",
+          "title": "Full Federal Court distinguishes legal review from factual disagreement",
+          "text": "The Full Federal Court dismissed a migration appeal after finding the alleged reasoning defects were not established. It separately discussed how courts review a power that depends on a decision-maker reaching a legally required state of satisfaction. The judges said that broader discussion was not needed to decide the appeal. The dismissal does not establish that every underlying fact was independently verified or make disagreement itself a legal defect.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2026/2026fcafc0156"
+          ]
+        },
+        {
+          "audit": "SR-671",
+          "candidate": "A03",
+          "title": "ACT firearms bill passed; passage is not commencement",
+          "text": "The ACT Government says its public safety amendments passed on 2 December and gives 1 July 2028 as the latest commencement date. It describes the registry bill separately. That official summary confirms passage of the first bill, not that each provision is already in force. The legislation-register entries were not independently reopened for this edition.",
+          "sources": [
+            "https://www.act.gov.au/law-and-justice/law-reforms/strengthening-gun-laws"
+          ]
+        }
+      ],
+      "outro": "Each story links to its original sources and audit reference. This is a written edition, with no station recording."
+    },
+    {
       "id": "2026-12-14-daily",
       "publishedDate": "2026-12-14",
       "label": "Monday 14 December · Australian Factualism News (written archive edition)",
