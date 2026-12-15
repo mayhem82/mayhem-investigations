@@ -2,6 +2,96 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-16-daily",
+      "publishedDate": "2026-12-16",
+      "label": "Wednesday 16 December · Australian Factualism News (written archive edition)",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is the written Factualism News edition for Wednesday, 16 December. First a correction to yesterday’s Kempsey grant story, then seven findings from the 4 December audit archive, including a feedback deadline this Friday.",
+      "stories": [
+        {
+          "audit": "SR-671",
+          "candidate": "A02",
+          "title": "Correction: the bike skills park grant register lists the recipient’s location",
+          "text": "In Tuesday’s edition we said the grant register placed the planned bike skills park in Kempsey. The register lists Kempsey as the location of the recipient, the Macleay Valley Mountain Bikers Club. It does not give the park site. The A$85,000 approval stands; this record does not establish the site, payment, construction or opening.",
+          "sources": [
+            "https://www.nsw.gov.au/grants-and-funding/clubgrants-category-3-fund/clubgrants-infrastructure-sport/recipients"
+          ]
+        },
+        {
+          "audit": "SR-686",
+          "candidate": "A01",
+          "title": "Kempsey is listed in a statewide upper-catchment flood programme",
+          "text": "The National Emergency Management Agency lists Kempsey among the areas for a Landcare-led NSW programme covering seven catchments. The published project total is about A$11.83 million: A$9.21 million Commonwealth funding and A$2.62 million in co-contributions. That is for the whole programme, not a Kempsey or Bellbrook allocation. Planting and erosion-control works are part of the scope; the announcement does not establish local work sites, completed work or reduced flood levels.",
+          "sources": [
+            "https://www.nema.gov.au/about-us/media-centre/supporting-stronger-communities-through-disaster-ready-fund",
+            "https://www.nema.gov.au/our-work/key-programs/disaster-ready-fund",
+            "https://www.nsw.gov.au/ministerial-releases/disaster-ready-fund-round-4-supports-nsw-to-get-disaster-ready"
+          ]
+        },
+        {
+          "audit": "SR-686",
+          "candidate": "A02",
+          "title": "Disaster Ready Fund feedback due Friday",
+          "text": "The National Emergency Management Agency says feedback must be received by Friday 18 December to be considered for Round Five, which covers 2027–28. People who have not previously received a grant can contribute. This is a chance to comment on how the fund works, not an application for funding or a promise that eligibility will change.",
+          "sources": [
+            "https://www.nema.gov.au/about-us/media-centre/supporting-stronger-communities-through-disaster-ready-fund",
+            "https://www.nema.gov.au/our-work/key-programs/disaster-ready-fund"
+          ]
+        },
+        {
+          "audit": "SR-681",
+          "candidate": "A01",
+          "title": "Federal Court finds 12 Woolworths discount tickets misleading",
+          "text": "The Federal Court found all 12 sample Prices Dropped tickets it examined misleading. The products had been offered at their higher comparison prices for 19 to 45 days, which the Court found insufficient in context. It accepted the price rises were commercially justified and did not find Woolworths chose artificially high comparison prices. The decision does not decide every one of the 266 products in the case or establish household losses.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1855"
+          ]
+        },
+        {
+          "audit": "SR-681",
+          "candidate": "A02",
+          "title": "Ausnew ordered to pay A$800,000 over promotions, refunds and approval claims",
+          "text": "The Federal Court ordered home-care retailer Ausnew to pay A$800,000 to the Commonwealth over misleading promotions and NDIS product-approval claims, and refund restrictions inconsistent with consumer law. The registration scheme applies to providers, not products. The order also includes restraints on specified practices. The penalty is not a refund to customers, and the order alone does not show it has been paid.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1866"
+          ]
+        },
+        {
+          "audit": "SR-680",
+          "candidate": "A01",
+          "title": "Filled jobs fell in the September quarter but were higher than a year earlier",
+          "text": "The Australian Bureau of Statistics estimates 67,900 fewer filled jobs in the September quarter, down 0.4 per cent seasonally adjusted. Retail fell while health care and social assistance rose. Filled jobs were still 1.5 per cent higher than a year earlier, and the quarterly trend measure rose 0.3 per cent. The quarterly figure is a net change in jobs, not a count of people dismissed, and does not establish the cause.",
+          "sources": [
+            "https://www.abs.gov.au/media-centre/media-releases/largest-fall-filled-jobs-five-years",
+            "https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/sep-2026"
+          ]
+        },
+        {
+          "audit": "SR-682",
+          "candidate": "A02",
+          "title": "Four WA councils awarded A$1.94 million for bushfire mitigation",
+          "text": "Western Australia announced grants totalling A$1.94 million for Armadale, Pingelly, Waroona and Manjimup. The funds support 595 planned activities over three years, including firebreaks, access tracks and fuel reduction burns. The award list identifies planned work, not completed treatments or measured risk reduction.",
+          "sources": [
+            "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/%241.9-million-in-grants-awarded-to-strengthen-bushfire-preparedness-20261204"
+          ]
+        },
+        {
+          "audit": "SR-682",
+          "candidate": "A03",
+          "title": "Two seized tree monitors are receiving specialist care at Perth Zoo",
+          "text": "A joint government statement says two emerald tree monitors seized on suspicion of illegal import are receiving specialist care at Perth Zoo. A charge has been filed in relation to possession, and the investigation is ongoing. The placement is a reported animal-care outcome, not a court finding or evidence that the monitors can safely be released.",
+          "sources": [
+            "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Joint-media-statement---From-illegal-possession-to-conservation%3A-emerald-tree-monitors-find-new-home-at-Perth-Zoo-20261204"
+          ]
+        }
+      ],
+      "outro": "That’s the written edition. The source records are listed with each item. The project announcements, court orders and statistical estimates above each establish different things.",
+      "corrects": [
+        "2026-12-15-daily"
+      ]
+    },
+    {
       "id": "2026-12-15-daily",
       "publishedDate": "2026-12-15",
       "label": "Tuesday 15 December · Australian Factualism News (written archive edition)",
