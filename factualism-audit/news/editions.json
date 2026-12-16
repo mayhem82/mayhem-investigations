@@ -2,6 +2,91 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-17-daily",
+      "publishedDate": "2026-12-17",
+      "label": "Thursday 17 December · Australian Factualism News (written archive edition)",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is the written Factualism News edition for Thursday 17 December. These seven archive findings cover a Kempsey landslip contract, disability pricing, medical and consumer safety, wellbeing data, teacher training and space cooperation. They are dated findings, not announcements made today.",
+      "stories": [
+        {
+          "audit": "SR-684",
+          "candidate": "A03",
+          "area": "Macleay Valley",
+          "title": "Kempsey register sets out a separate $2.15 million landslip package",
+          "text": "Kempsey Shire Council’s contracts register, dated 11 November, lists Alliance Construction Group for an eight-month landslip remediation package. The estimated value is $2,150,241.05 including GST. The listed works include stabilising several slip sites with mesh and soil nails, realigning pavement and reinstating culverts. This is a dated record of a separate contract, not a December award, the final cost, or proof that the same design would work at Toose Road.",
+          "sources": [
+            "https://www.kempsey.nsw.gov.au/files/sharedassets/public/v/1/docs/departments/governance/access-information/register-govt-contracts/2026-2027-register-of-government-contracts_4.pdf#page=5"
+          ]
+        },
+        {
+          "audit": "SR-684",
+          "candidate": "A01",
+          "area": "Disability",
+          "title": "New NDIS pricing limits announced for some unregistered supports",
+          "text": "The National Disability Insurance Agency says that from 1 January 2027 upcoming price limits for certain supports from unregistered providers will be 20 per cent below registered-provider limits for social, economic and civic participation, and six per cent below for help with daily living. The announced change concerns plan-managed participants, and excludes services including therapy, disability-related nursing, supported independent living and group participation. These are price ceilings, not actual charges or evidence that access will improve.",
+          "sources": [
+            "https://www.ndis.gov.au/news/11789-pricing-changes-improve-quality-and-accountability-ndis",
+            "https://www.ndis.gov.au/providers/pricing-and-payments/pricing/pricing-arrangements"
+          ]
+        },
+        {
+          "audit": "SR-685",
+          "candidate": "A01",
+          "area": "Health",
+          "title": "Australia reviews wireless fetal monitoring after United Kingdom alert",
+          "text": "The Therapeutic Goods Administration began reviewing wireless fetal-monitoring systems after the United Kingdom regulator identified risks of interference and lost signals. In rare situations a heart-rate signal from one patient can appear on another monitor. The Australian review is assessing whether the risks apply to devices supplied here and whether existing safeguards are adequate. The review is not a blanket recall or a finding of Australian patient harm.",
+          "sources": [
+            "https://www.tga.gov.au/safety/safety-monitoring-and-information/medical-device-post-market-monitoring-and-safety-updates/post-market-review-cardiotocography-ctg-monitoring-systems",
+            "https://www.gov.uk/drug-device-alerts/radiofrequency-rf-safety-considerations-for-wireless-cardiotocography-ctg-monitoring-systems-dsi-slash-2026-slash-012"
+          ]
+        },
+        {
+          "audit": "SR-683",
+          "candidate": "A04",
+          "area": "Consumer safety",
+          "title": "Voluntary equipment-safety pledge adds a seventh signatory",
+          "text": "The Australian Communications and Media Authority says Digicom Wireless joined six existing signatories to its voluntary Equipment Safety Pledge. The regulator says its April and May 2026 audit found 69 per cent fewer noncompliant device listings than in its earlier comparison. The result concerns listings sampled, not the number of unsafe devices sold or in use, and does not show what caused the decline.",
+          "sources": [
+            "https://www.acma.gov.au/articles/2026-12/acma-expands-scheme-protect-australians-dodgy-devices",
+            "https://www.acma.gov.au/equipment-safety-pledge"
+          ]
+        },
+        {
+          "audit": "SR-684",
+          "candidate": "A02",
+          "area": "Statistics",
+          "title": "Wellbeing dashboard refreshed, but ten headline figures were not updated",
+          "text": "The Australian Bureau of Statistics updated data on 47 of 50 wellbeing indicator pages on 4 December. Only 40 received new headline data. Seven pages received other updates without replacing the headline figure, and three got no data update. The figures show how much of the dashboard was refreshed, not whether wellbeing improved.",
+          "sources": [
+            "https://www.abs.gov.au/statistics/measuring-what-matters"
+          ]
+        },
+        {
+          "audit": "SR-685",
+          "candidate": "A02",
+          "area": "Education",
+          "title": "Teacher-training dashboard compares courses on retention and employment",
+          "text": "The federal Education Minister announced a dashboard for comparing teacher-training courses by retention, graduates’ own assessment of their preparedness, and employment after graduation. The minister says a pilot found that providers met minimum core content requirements, but quality and consistency varied. Those measures can inform course choice, but self-reported preparedness is not a direct test of teaching skill.",
+          "sources": [
+            "https://ministers.education.gov.au/clare/new-dashboard-help-future-teachers-compare-teacher-training-courses"
+          ]
+        },
+        {
+          "audit": "SR-685",
+          "candidate": "A03",
+          "area": "Science",
+          "title": "Australia–US civil space agreement in force, agency says",
+          "text": "The Australian Space Agency says the civil space framework with the United States is now in force. It allows work on individual projects, but each country is responsible for funding its own contributions, and US export controls still apply. The government points to Australia’s planned lunar rover as one project the framework can support. The agreement is not funding for every project or a guaranteed mission date.",
+          "sources": [
+            "https://www.space.gov.au/international-partnerships/australian-us-space-framework-agreement-key-facts",
+            "https://www.space.gov.au/news-and-media/australian-us-space-framework-agreement-enters-into-force"
+          ]
+        }
+      ],
+      "outro": "The original records and audit references are listed with each story. This edition is written only; no recording has been published."
+    },
+    {
       "id": "2026-12-16-daily",
       "publishedDate": "2026-12-16",
       "label": "Wednesday 16 December · Australian Factualism News (written archive edition)",
