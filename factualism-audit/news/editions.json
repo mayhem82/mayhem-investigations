@@ -2,6 +2,118 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-18-daily",
+      "publishedDate": "2026-12-18",
+      "label": "Friday 18 December · Australian Factualism News (written archive edition)",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News for Friday 18 December. Ten distinct findings recovered from the audit archive, dated as recorded. These are archive findings, not ten announcements made today.",
+      "stories": [
+        {
+          "audit": "SR-689",
+          "candidate": "A01",
+          "area": "Northern Rivers",
+          "title": "NSW announces $500,000 for two wildlife hospitals",
+          "text": "On 4 December, NSW announced $250,000 each for the Northern Rivers Koala Hospital in East Lismore and the Northern Rivers Wildlife Hospital in Wollongbar. The money is for ongoing operations, including veterinary or staffing support. The announcement identifies the recipients and purpose, but not when the funds were paid or what outcomes the funding delivered.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/extra-500000-to-protect-koalas-and-restore-habitat-northern-rivers"
+          ]
+        },
+        {
+          "audit": "SR-687",
+          "candidate": "A01",
+          "area": "Workplace",
+          "title": "Court penalty and worker compensation are separate orders",
+          "text": "The Fair Work Ombudsman said on 4 December that Fabs Utilities, formerly Absolute QSEC, was penalised $85,000 for failing to comply with a compensation order for an unfairly dismissed Cairns worker. The original order was for $9,333 plus superannuation. The regulator says the court also ordered the outstanding amounts and interest to be paid. That establishes the regulator’s account of the orders, not that the worker received payment.",
+          "sources": [
+            "https://www.fairwork.gov.au/newsroom/media-releases/2026-media-releases/december-2026/20261204-absolute-qsec-penalty-media-release"
+          ]
+        },
+        {
+          "audit": "SR-687",
+          "candidate": "A02",
+          "area": "Research",
+          "title": "ABS research access has reduced holiday capacity",
+          "text": "The Australian Bureau of Statistics’ myDATA notice lists reduced capacity for DataLab, myDATA and Data Integration through 29 January 2027, with staff unavailable from 25 December to 3 January. It advises allowing longer for clearance requests. This is the schedule displayed in the notice, not a live outage finding or a suspension of public statistical releases.",
+          "sources": [
+            "https://mydataportal.abs.gov.au/"
+          ]
+        },
+        {
+          "audit": "SR-688",
+          "candidate": "A01",
+          "area": "ACT justice",
+          "title": "ACT Police set out proposed timing for new family violence notices",
+          "text": "After the ACT Assembly passed the reforms in December, ACT Policing said it was preparing to introduce Family Violence Safety Notices in mid-2027. The notices are designed to provide immediate, short-term protection for up to 14 days and sit alongside existing powers. The December statement does not establish that the notices are already available or that the reform has improved safety.",
+          "sources": [
+            "https://police.act.gov.au/news/2026-media-releases/december/act-policing-welcomes-family-violence-safety-notice-legislation-passing"
+          ]
+        },
+        {
+          "audit": "SR-688",
+          "candidate": "A02",
+          "area": "Economy",
+          "title": "Tourism grew overall as domestic consumption slipped in volume",
+          "text": "The Australian Bureau of Statistics estimates direct tourism GDP reached $88.6 billion in 2025–26, up 6.1 per cent in current prices and 2.3 per cent after accounting for price changes. Domestic tourism consumption rose 3.3 per cent in dollars but fell 0.3 per cent in volume. International consumption rose 11 per cent in volume. The national figures do not establish what happened to any one regional tourism market.",
+          "sources": [
+            "https://www.abs.gov.au/statistics/economy/national-accounts/tourism-satellite-account/2025-26"
+          ]
+        },
+        {
+          "audit": "SR-690",
+          "candidate": "A01",
+          "area": "Public consultation",
+          "title": "Two official sources describe the same deadline an hour apart",
+          "text": "Food Standards Australia New Zealand opened consultation on a proposed cheese-making processing aid. The formal call says 11:59 pm Canberra time on 8 January 2027. The consultations index says 11:59 pm Australian Eastern Standard Time that day. Canberra observes daylight time in January, so taken literally the two times differ by an hour. The earlier formal time is the safer one to use. No portal cutoff or final approval was verified.",
+          "sources": [
+            "https://www.foodstandards.gov.au/sites/default/files/2026-11/A1352%20Call%20for%20submissions.pdf",
+            "https://www.foodstandards.gov.au/food-standards-code/consultations"
+          ]
+        },
+        {
+          "audit": "SR-690",
+          "candidate": "A02",
+          "area": "Food regulation",
+          "title": "Administrative acceptance is not permission to use a food additive",
+          "text": "The December circular lists administrative acceptance for applications concerning konjac additives and a separate cheese-making enzyme. It lists mid-November 2027 for commencement of the konjac assessment and 24 November 2026 for the enzyme assessment. These are the regulator’s published milestones, not completed assessments, final safety conclusions or permission to use either proposal.",
+          "sources": [
+            "https://www.foodstandards.gov.au/food-standards-code/circulars/notification-circular-423-26"
+          ]
+        },
+        {
+          "audit": "SR-691",
+          "candidate": "A01",
+          "area": "Communications",
+          "title": "Patrick Gunning appointed to the communications regulator",
+          "text": "The Commonwealth announced on 4 December that Patrick Gunning had been appointed as a member of the Australian Communications and Media Authority for four years. The announcement describes experience in telecommunications, technology, privacy and consumer protection. It establishes the government’s appointment announcement, not subsequent decisions or regulatory performance.",
+          "sources": [
+            "https://minister.infrastructure.gov.au/wells/media-release/new-appointment-acma"
+          ]
+        },
+        {
+          "audit": "SR-691",
+          "candidate": "A02",
+          "area": "Infrastructure",
+          "title": "Dampier reports the first construction stage complete, not the whole port upgrade",
+          "text": "On 4 December, the Commonwealth and Western Australia reported that construction of the Dampier Bulk Handling Facility was complete, the link bridge had begun, and cargo wharf reconstruction was still another stage. The stated $494 million joint investment covers all three stages. The first-stage milestone does not establish completed commissioning, actual exports or the final cost.",
+          "sources": [
+            "https://minister.infrastructure.gov.au/m-king/media-release/construction-complete-dampier-bulk-handling-facility"
+          ]
+        },
+        {
+          "audit": "SR-691",
+          "candidate": "A03",
+          "area": "Community infrastructure",
+          "title": "Alkimos opening ceremony and public access had different dates",
+          "text": "The City of Wanneroo reported an official opening on 3 December for the $88 million Alkimos recreation centre. It listed community open days for 12 and 13 December and regular public opening for 14 December. Those are different milestones. The council notice reports plans for public access, not independently verified operation, accessibility or final expenditure.",
+          "sources": [
+            "https://www.wanneroo.wa.gov.au/city-and-council/latest-news/a-new-chapter-for-alkimos-as-aarc-officially-opens"
+          ]
+        }
+      ],
+      "outro": "The written source links show what each finding establishes and where the evidence stops."
+    },
+    {
       "id": "2026-12-17-daily",
       "publishedDate": "2026-12-17",
       "label": "Thursday 17 December · Australian Factualism News (written archive edition)",
