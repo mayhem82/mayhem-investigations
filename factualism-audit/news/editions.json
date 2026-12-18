@@ -2,6 +2,118 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-19-daily",
+      "publishedDate": "2026-12-19",
+      "label": "Saturday 19 December · Australian Factualism News (written archive edition)",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News for Saturday 19 December. This written archive edition covers distinct findings from the 3–4 December records, not new announcements made today.",
+      "stories": [
+        {
+          "audit": "SR-700",
+          "candidate": "A01",
+          "area": "NSW mining",
+          "title": "New diesel exposure limits use different measures",
+          "text": "On 4 December, the NSW Resources Regulator reported a diesel particulate limit of 0.05 milligrams per cubic metre for coal mines and underground mine areas, measured as submicron elemental carbon. For surface areas of non-coal mines, including quarries, it reported a transitional 0.05 limit measured as respirable elemental carbon until 30 June 2028, followed by 0.01 on that same basis. Underground polymeric-process licensing also extends beyond coal mines, with a transition to 1 July 2027 for non-coal mines. Matching numbers are not matching measurement methods; publication does not establish any site's actual exposure or compliance.",
+          "sources": [
+            "https://www.resources.nsw.gov.au/news-articles/commencement-of-work-health-and-safety-mines-and-petroleum-sites-amendment-regulation"
+          ]
+        },
+        {
+          "audit": "SR-683",
+          "candidate": "A01",
+          "area": "Federal Court",
+          "title": "Visa decision set aside after reliance on an unsupported assumption",
+          "text": "In reasons dated 4 December, the Federal Court set aside a 2024 visa cancellation. The Court found the risk assessment materially assumed rehabilitation circumstances had not changed since an earlier tribunal decision, without obtaining current information. The reasons distinguish relying on older evidence from assuming no change without a sound basis. The order did not settle any later visa decision or rule out using historical evidence in other cases.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1891"
+          ]
+        },
+        {
+          "audit": "SR-683",
+          "candidate": "A02",
+          "area": "Federal Court",
+          "title": "Border-directions challenge did not reach the merits",
+          "text": "On 4 December, the Federal Court found no live controversy it could decide in a challenge concerning Western Australian emergency powers and historical border directions. It declined to answer the five substantive questions. No remedy was granted, but that is not a new ruling that every historical restriction was valid.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1889"
+          ]
+        },
+        {
+          "audit": "SR-683",
+          "candidate": "A03",
+          "area": "Online safety",
+          "title": "Early online-safety powers are separate from the broader duty",
+          "text": "On 4 December, the Commonwealth announced early powers to remove or block services primarily used to create fake nude images. It also described a 24-hour platform response window before escalation of certain cyberbullying and abuse reports, with exceptions. The department describes a separate transition for the broader Digital Duty of Care, beginning twelve months after royal assent. Neither an announced power nor a response deadline shows how quickly harmful material was taken down in practice.",
+          "sources": [
+            "https://minister.infrastructure.gov.au/wells/media-release/new-powers-and-penalties-tackle-online-abuse",
+            "https://www.infrastructure.gov.au/media-communications/internet/online-safety/digital-duty-care"
+          ]
+        },
+        {
+          "audit": "SR-683",
+          "candidate": "A07",
+          "area": "Western Sydney",
+          "title": "Horsley Drive upgrade begins with preparatory work",
+          "text": "On 4 December, governments reported the start of preparatory work on the $190 million Horsley Drive upgrade between the M7 and Wallgrove Road. The roughly 650-metre project includes four intersections, with funding shared equally by NSW and the Commonwealth. The work described included utility checks, surveys, clearing and demolition. That is a start-of-works milestone, not a final cost, completion or measured travel benefit.",
+          "sources": [
+            "https://minister.infrastructure.gov.au/c-king/media-release/shovels-ground-deliver-190-million-horsley-drive-upgrade"
+          ]
+        },
+        {
+          "audit": "SR-683",
+          "candidate": "A05",
+          "area": "Northern Territory",
+          "title": "Tennant Creek radar moves to site preparation",
+          "text": "On 4 December, governments said site preparation had begun at the Bureau of Meteorology's Tennant Creek Airport station and the radar had been built off-site. Installation and testing were still ahead, with operation expected by mid-2027. The $100.5 million figure is for the wider Barkly Regional Deal, not the radar contract. The announcement does not confirm operational coverage or improved warnings.",
+          "sources": [
+            "https://minister.infrastructure.gov.au/chisholm/media-release/siteworks-begin-new-nt-weather-radar-tennant-creek"
+          ]
+        },
+        {
+          "audit": "SR-683",
+          "candidate": "A06",
+          "area": "Queensland",
+          "title": "Carseldine overpass opening was scheduled",
+          "text": "On 4 December, the Commonwealth announced a 7 December opening to traffic for the new four-lane Beams Road overpass at Carseldine. The $235 million project replaces a two-lane level crossing and includes walking and cycling paths. This audit confirms the announcement and project scope, not the actual opening date, final expenditure or post-opening safety results.",
+          "sources": [
+            "https://minister.infrastructure.gov.au/c-king/media-release/new-four-lane-overpass-beams-road-open-traffic-monday"
+          ]
+        },
+        {
+          "audit": "SR-667",
+          "candidate": "A02",
+          "area": "National economy",
+          "title": "October goods surplus narrowed, but the trend rose",
+          "text": "The Australian Bureau of Statistics reported on 3 December that the seasonally adjusted October goods surplus fell by $1.237 billion to $1.538 billion. The trend estimate instead rose from $3.500 billion to $3.949 billion. Both remained positive. The two measures answer different questions about goods trade; neither is the combined goods and services balance or a measure of household income.",
+          "sources": [
+            "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026"
+          ]
+        },
+        {
+          "audit": "SR-667",
+          "candidate": "A03",
+          "area": "National economy",
+          "title": "Securitiser assets grew, not a measure of all new mortgages",
+          "text": "On 3 December, the Australian Bureau of Statistics reported $267.006 billion in securitiser assets at the end of September, up 11.5% from the previous quarter. Residential mortgage assets rose from $175.753 billion to $201.058 billion. These are balances held at quarter-end by securitisation vehicles, not new mortgages issued to households or a reading of borrower distress.",
+          "sources": [
+            "https://www.abs.gov.au/statistics/economy/finance/assets-and-liabilities-australian-securitisers/sep-2026"
+          ]
+        },
+        {
+          "audit": "SR-686",
+          "candidate": "A03",
+          "area": "Western Australia",
+          "title": "Bushfire taskforce reports investigations and charges separately",
+          "text": "Western Australia said its seasonal bushfire investigation operation began on 1 December with staff from fire and biodiversity agencies working with police. Its update said 114 bushfires were investigated in 2025–26, with 88 people charged in connection with 111 offences. These are different counts; charges are allegations and the figures do not establish convictions, a clearance rate or that every investigated fire was deliberately lit.",
+          "sources": [
+            "https://www.wa.gov.au/government/announcements/strike-force-vulcan-202627"
+          ]
+        }
+      ],
+      "outro": "The original audits and source links are listed above. Announced dates, finished work and verified outcomes are different things."
+    },
+    {
       "id": "2026-12-18-daily",
       "publishedDate": "2026-12-18",
       "label": "Friday 18 December · Australian Factualism News (written archive edition)",
