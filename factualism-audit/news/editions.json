@@ -2,6 +2,120 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-20-daily",
+      "publishedDate": "2026-12-20",
+      "label": "Sunday 20 December · Australian Factualism News (written archive edition)",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is Factualism News for Sunday 20 December. These findings come from the 3 December archive, with the current childcare register checked again. They are not announcements made today.",
+      "stories": [
+        {
+          "audit": "SR-662",
+          "candidate": "A01",
+          "area": "Energy and consumer protection",
+          "title": "Centrepay appeal can proceed; earlier penalty remains set aside",
+          "text": "On 3 December the Australian Energy Regulator said it had been granted special leave to appeal in the AGL Centrepay case. The Full Federal Court had set aside the earlier overcharging findings and ordered repayment of the $25 million penalty with interest. That judgment records an acknowledged systems problem identifying payments accumulating on inactive accounts; it did not uphold the statutory contraventions as pleaded. Special leave does not reinstate the penalty, decide the appeal or establish what customers were refunded.",
+          "sources": [
+            "https://www.aer.gov.au/news/articles/news-releases/high-court-grants-aer-special-leave-appeal-centrepay-decision",
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2026/2026fcafc0106"
+          ]
+        },
+        {
+          "audit": "SR-665",
+          "candidate": "A04",
+          "area": "Hunter industry",
+          "title": "Hunter hydrogen financing is a loan, not a grant",
+          "text": "The National Reconstruction Fund Corporation describes its $150 million commitment to Orica's Hunter Valley Hydrogen Hub as a loan. Its forecast breaks the roughly 170 roles cited in the ministerial announcement into up to 160 temporary construction jobs and up to 10 ongoing operational roles. The proposed 50-megawatt plant is expected to start production in early 2029. The announcement does not establish actual jobs, production or emissions reductions.",
+          "sources": [
+            "https://minister.dcceew.gov.au/bowen/media-releases/joint-media-release-accelerating-job-creation-hunter",
+            "https://www.nrf.gov.au/our-investments/orica"
+          ]
+        },
+        {
+          "audit": "SR-666",
+          "candidate": "A01",
+          "area": "NSW Police oversight",
+          "title": "Police watchdog records sustained findings and calls for prevention",
+          "text": "The Law Enforcement Conduct Commission reviewed 133 information-access or disclosure complaints involving 126 NSW Police officers. It says 59 officers were investigated and findings were sustained concerning 23. Domestic violence and police operations featured prominently. Police implemented a body-camera access acknowledgement and supported consolidated guidance in principle, but did not support several proposed training, audit and repeat-offender risk measures, citing existing controls. Complaints cannot show overall prevalence; affected people may not know their information was accessed.",
+          "sources": [
+            "https://www.lecc.nsw.gov.au/publications/publications/unauthorised-access-and-disclosure-of-information-by-nsw-police-force-officers-december-2026/%40%40download/file#page=3"
+          ]
+        },
+        {
+          "audit": "SR-666",
+          "candidate": "A03",
+          "area": "Regional NSW services",
+          "title": "Mathoura replacement station planned beside the existing one",
+          "text": "On 3 December NSW announced a prefabricated replacement on an adjoining block. The government says the old building is to be demolished only after the new station is operational. The announced schedule anticipated a contract in early 2027 and possible completion by mid-year, subject to weather. The $7.9 million quoted for the Moama station is not a budget for Mathoura. The announcement establishes planned sequencing, not construction, staffing or uninterrupted service.",
+          "sources": [
+            "https://www.nsw.gov.au/ministerial-releases/new-mathoura-police-station-coming"
+          ]
+        },
+        {
+          "audit": "SR-664",
+          "candidate": "A01",
+          "area": "Financial-sector resilience",
+          "title": "APRA proposes reporting on indirect suppliers",
+          "text": "APRA's 3 December draft would require reporting of known fourth parties, service providers that sit behind direct suppliers, while reducing six tables to five. It also proposes reporting geographic exposure and critical-operation test dates, and broader change notifications. Some accountability and exception fields would leave this collection, which does not itself remove underlying duties. Submissions were invited by 26 February 2027, with commencement proposed for 31 October 2027. This is not a final standard.",
+          "sources": [
+            "https://www.apra.gov.au/news-and-publications/apra-consults-new-reporting-standard-material-service-providers-and-critical",
+            "https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information"
+          ]
+        },
+        {
+          "audit": "SR-666",
+          "candidate": "A02",
+          "area": "Commonwealth integrity",
+          "title": "Agency heads begin receiving integrity survey results",
+          "text": "The National Anti-Corruption Commission said on 3 December it had begun distributing agency-level integrity survey reports, with a combined report still forthcoming at that point. More than 32,000 Commonwealth officials took part between August and September. The survey captures what staff observed about risks and how their organisations manage integrity. Participation and distribution do not establish representativeness, confirmed corruption or changes made in response.",
+          "sources": [
+            "https://www.nacc.gov.au/news-and-media/monthly-update-december-2026"
+          ]
+        },
+        {
+          "audit": "SR-663",
+          "candidate": "A01",
+          "area": "Federal Court",
+          "title": "JAG Traffic creditors' meeting period extended",
+          "text": "A Federal Court order moved the end of the period for convening JAG Traffic's second creditors' meeting from 4 December to 29 January, with an earlier meeting permitted. The reasons published on 3 December weighed potential prejudice to creditors against time to reconcile accounts and pursue a possible sale or restructuring. The order did not establish a sale, creditor recovery or job retention, or decide the separate winding-up application.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1882"
+          ]
+        },
+        {
+          "audit": "SR-663",
+          "candidate": "A02",
+          "area": "Regulatory transparency",
+          "title": "ACMA lists partial release of seven wagering investigation documents",
+          "text": "The communications regulator's 1 December disclosure log records seven documents released in part in response to a request about completed wagering investigations. The request included approvals for instances where investigators had identified a breach and a warning or no enforcement was selected. The log establishes the scope and redacted release, not how many breaches or enforcement decisions there were, nor whether a particular decision was justified. The underlying documents were not examined for this item.",
+          "sources": [
+            "https://www.acma.gov.au/foi/2026-12/log-223-request-document-relating-investigations-under-part-7b-and-section-15c-iga"
+          ]
+        },
+        {
+          "audit": "SR-663",
+          "candidate": "A03",
+          "area": "Childcare records",
+          "title": "Childcare register confirms a Punchbowl approval condition",
+          "text": "The 3 December audit found the Punchbowl listing for Bankstown Childcare Academy in the current register, rather than the historical index. The current listing confirms a condition effective 30 September 2026 that the service be assessed as meeting the National Quality Standard by 30 May 2027. The current register also lists Live Wires Preschool, which the audit's earlier retrieval did not find. The two observations do not establish whether either listing was ever removed, nor whether the conditions have been met.",
+          "sources": [
+            "https://www.education.gov.au/early-childhood/providers/compliance-and-enforcement/enforcement-action-register"
+          ]
+        },
+        {
+          "audit": "SR-665",
+          "candidate": "A03",
+          "area": "NDIS service access",
+          "title": "Nine-hour NDIS maintenance notice covered eleven services",
+          "text": "An archived NDIS notice scheduled maintenance across eleven digital services from 11:30 pm on 4 December to 8:30 am the next morning, NSW time. It listed participant and provider portals, the app and several gateways and interfaces. It is an example of shared downtime being scheduled in advance, not a current outage or evidence that every system was unavailable for the full window. Actual downtime and effects on users were not verified.",
+          "sources": [
+            "https://ndis.gov.au/news/11788-planned-system-updates-4-5-december-2026"
+          ]
+        }
+      ],
+      "outro": "The original audits and source links are listed above. A proposed change or a recorded decision is not proof of the result."
+    },
+    {
       "id": "2026-12-19-daily",
       "publishedDate": "2026-12-19",
       "label": "Saturday 19 December · Australian Factualism News (written archive edition)",
