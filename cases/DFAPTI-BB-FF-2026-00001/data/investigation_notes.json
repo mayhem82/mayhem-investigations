@@ -1150,5 +1150,14 @@
     "related_thread": "THR-08",
     "related_source": "SRC-0021",
     "related_evidence": "EV-0024"
+  },
+  {
+    "note_id": "NOTE-0129",
+    "timestamp": "2026-12-19T00:00:00Z",
+    "activity_type": "Researching",
+    "text": "Automated DFAPTA pass (scripts/automated-dfapta-prompt.md). Confirmed status was 'In Progress - Pass 62' before proceeding. Git HEAD was detached, matched origin/main exactly (f83991d); local 'main' was thirteen commits behind, confirmed as a strict ancestor before fast-forwarding and checking it out - no divergence, no work at risk. Read README.md, SPEC.md, decisions.json (last several entries, DEC-0124 through DEC-0128), investigation_notes.json's and automation_log.json's last entries, and source_register.json in full (21 entries, unchanged) first, as the routine requires. Confirmed evidence_register.json (25), contradictions.json (3), open_questions.json (12), chronology.json (14) and threads.json (8) all unchanged since DEC-0128. Re-confirmed EV-0001 through EV-0023 all cited; EV-0024/EV-0025 remain correctly excluded per DEC-0006's Cycle 1 freeze, pending an operator freeze-cycle command. Read threads.json's eight outstanding-work entries and open_questions.json's twelve entries in full again: every open item still requires new material this case does not yet hold - DFAPTI-stage sourcing gaps, not DFAPTA analysis gaps. Made a genuine, independent attempt at two fresh channels: word/document.xml's own bookmark/hyperlink/field-code markup across all eight files (zero occurrences anywhere, so no variance exists for this channel to report) and the six core.xml-bearing documents' own <w:sectPr> page-size/margin content, extracted and SHA-256-compared directly rather than assumed from AR-090's own finding (byte-identical across all six, reproducing rather than extending AR-090's own boundary). Also re-verified word/comments.xml's own established empty-stub signature directly rather than relying on memory of prior passes' own findings - reproduces, not extends, AR-083. No genuinely new, evidence-groundable, non-remedy, in-scope finding available this pass. Recursive-audit follow-up per SPEC.md section 4: index.html and dfapta/index.html still correctly read 'Pass 62'/'93 paths' - no drift found. Seventh consecutive null pass (RUN-0242, RUN-0244, RUN-0246, RUN-0248, RUN-0250, and this pass) - noted for the operator's own awareness only, not a self-authorised recommendation to freeze or re-cycle DFAPTA (DEC-0007), but flagged outside this record given the length of the streak and that every substantive thread independently still shows the same sourcing-gap pattern. Ran node scripts/validate.js, node --test tests/*.test.js and node scripts/audit-report.js --gate before committing. See DEC-0129/RUN-0252.",
+    "related_thread": "THR-08",
+    "related_source": "SRC-0021",
+    "related_evidence": "EV-0024"
   }
 ]
