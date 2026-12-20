@@ -2,6 +2,150 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-21-daily",
+      "publishedDate": "2026-12-21",
+      "label": "Monday 21 December 2026 · Written edition",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "This is the 21 December written edition of Factualism News. Today’s archive desk revisits independently checked records from 1 to 3 December. These are dated findings, not newly announced decisions.",
+      "stories": [
+        {
+          "audit": "SR-657",
+          "candidate": "A01",
+          "area": "Community radio",
+          "title": "Voice FM’s membership and governance practices limited local participation",
+          "text": "On 1 December the Australian Communications and Media Authority reported that Ballarat’s Voice FM breached community participation rules and its code in its handling of membership, discipline and director appointments. The regulator accepted a two-year court-enforceable undertaking with measurable volunteer and local-programming targets, listener surveys and reporting. The investigation recorded recent improvements too. The undertaking is a commitment, not evidence that participation has been restored.",
+          "sources": [
+            "https://www.acma.gov.au/articles/2026-11/acma-accepts-court-enforceable-undertakings-community-radio-broadcasters",
+            "https://www.acma.gov.au/publications/2026-12/report/investigation-report-and-enforceable-undertaking-ballarat-community-fm-radio-co-operative-limited"
+          ]
+        },
+        {
+          "audit": "SR-657",
+          "candidate": "A02",
+          "area": "Community radio",
+          "title": "Juice 107.3 commits to local input after a change in control",
+          "text": "The regulator separately accepted a three-year undertaking after Sydney-based Hope Media became the sole member of the Gold Coast broadcaster’s licensee. It provides for a local advisory committee, a recorded board response to its recommendations, and reporting on local involvement. The undertaking does not establish a breach like Voice FM’s or prove the safeguards are already working.",
+          "sources": [
+            "https://www.acma.gov.au/articles/2026-11/acma-accepts-court-enforceable-undertakings-community-radio-broadcasters",
+            "https://www.acma.gov.au/publications/2026-12/report/enforceable-undertaking-juice-media-ltd"
+          ]
+        },
+        {
+          "audit": "SR-657",
+          "candidate": "A03",
+          "area": "Regional news",
+          "title": "Triple M Newcastle aired 13 local bulletins against a requirement of 17",
+          "text": "On 2 December the regulator published a finding covering business days in the examined October to December 2025 period. Triple M Newcastle aired four fewer eligible local bulletins per business day than its benchmark. The regulator said the station added four. This was a finding for one licensee and period; it was not a review of every regional station or a measurement of sustained compliance.",
+          "sources": [
+            "https://www.acma.gov.au/articles/2026-11/newcastle-radio-station-breaches-local-news-obligations",
+            "https://www.acma.gov.au/publications/2026-12/report/investigation-report-triple-m-newcastle"
+          ]
+        },
+        {
+          "audit": "SR-659",
+          "candidate": "A01",
+          "area": "Medicines",
+          "title": "Regulator reports longer notice for planned discontinuations",
+          "text": "The Therapeutic Goods Administration said on 3 December that amendments standardise notice for a reportable medicine’s discontinuation at 12 months, or as soon as practicable after the decision. Sponsors are to report changed or withdrawn decisions. It says it can obtain supply information for all approved medicines, which is broader than the group subject to mandatory shortage reporting. The announcement does not demonstrate restored stock or fewer shortages; the precise commencement provisions were not independently established in this audit.",
+          "sources": [
+            "https://www.tga.gov.au/news/news-articles/medicine-shortages-and-discontinuations-recent-amendments-therapeutic-goods-act-1989"
+          ]
+        },
+        {
+          "audit": "SR-659",
+          "candidate": "A02",
+          "area": "Medicines",
+          "title": "A shelf-life certification and the evidence held when it was made",
+          "text": "The Therapeutic Goods Administration reported on 3 December that Caruso’s Natural Health paid a $19,800 infringement notice. It alleged the company certified a listed medicine before determining its shelf life. The question was whether evidence was held at certification, not whether it could be produced later. Payment is not a court finding or an admission; the notice does not establish the medicine was unsafe or that any consumer was harmed.",
+          "sources": [
+            "https://www.tga.gov.au/news/media-releases/carusos-natural-health-paid-19800-infringement-notice-alleged-false-certification"
+          ]
+        },
+        {
+          "audit": "SR-661",
+          "candidate": "A01",
+          "area": "Complaints oversight",
+          "title": "Court upheld closure at screening, not a decision on the discrimination claim",
+          "text": "On 3 December the Federal Court dismissed review of a Human Rights Commission delegate’s decision to terminate a complaint because the subject matter had been adequately dealt with through another remedy. The Court distinguished preliminary screening from a full assessment of discrimination. An alternative remedy did not have to grant equivalent relief. The decision did not determine whether discrimination occurred or establish that any prior complaint is enough to justify closure.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1861"
+          ]
+        },
+        {
+          "audit": "SR-659",
+          "candidate": "A03",
+          "area": "Public service standards",
+          "title": "Patent service target was not a statutory deadline",
+          "text": "In a 3 December patent appeal, the Federal Court recorded three examination reports taking 29, 32 and 34 business days against a 20-working-day service target for 85 per cent of applications. The Court dismissed the appeal: the target was not a statutory time limit and it did not find the delays caused the application to fail. That conclusion concerns this application, not service performance across the agency.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1885"
+          ]
+        },
+        {
+          "audit": "SR-655",
+          "candidate": "A01",
+          "area": "Markets oversight",
+          "title": "Shaw and Partners paid $2,000,220 under a disciplinary notice",
+          "text": "On 3 December the Australian Securities and Investments Commission reported the payment. The Markets Disciplinary Panel notice describes 31 premature disclosures of deal information and misleading responses to four clients, whose assurances then reached the exchange. Payment is not an admission or a court finding. Neither investor loss nor any client’s independent culpability is established by the notice.",
+          "sources": [
+            "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-302mr-shaw-and-partners-fined-2-million-for-repeatedly-leaking-client-deals-to-media"
+          ]
+        },
+        {
+          "audit": "SR-658",
+          "candidate": "A01",
+          "area": "Corporate accountability",
+          "title": "Noumi ruling imposed a civil penalty but declined disqualification",
+          "text": "On 2 December the Federal Court declared three contraventions and ordered the former Noumi chief executive to pay a single $300,000 civil penalty. The regulator had sought $500,000 and a six-year disqualification. The Court distinguished deterrence from the need to protect the public through disqualification, and did not uphold the more serious allegation discussed in the costs reasons. The order does not show whether the penalty was paid or investors recovered losses.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1854"
+          ]
+        },
+        {
+          "audit": "SR-658",
+          "candidate": "A03",
+          "area": "Markets disclosure",
+          "title": "ASIC’s substantial holding transition changes the forms, not where they go",
+          "text": "The regulator’s instructions give a transition from 4 December 2026 to 3 June 2027 in which the consolidated Substantial Holding Notice or transitional forms can be used. The notice goes to the listed entity and relevant securities exchange, not to ASIC. These are the published instructions, not verification that individual notices have been lodged correctly or that a planned portal is operating.",
+          "sources": [
+            "https://www.asic.gov.au/regulatory-resources/forms/forms-folder/substantial-holding-notice"
+          ]
+        },
+        {
+          "audit": "SR-661",
+          "candidate": "A02",
+          "area": "Corporate insolvency",
+          "title": "Court pooled 33 liquidations with a safeguard for one creditor",
+          "text": "On 3 December the Federal Court ordered pooling after the liquidators reported difficulties separating assets and liabilities. They estimated $945,000 in savings, not an achieved result. One creditor with an admitted debt of $129,425.87 was estimated to receive $31,486 without the safeguard. The Court ordered full payment for that creditor on the agreed basis. A benefit to the group did not remove the need to address an individual disadvantage.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1867"
+          ]
+        },
+        {
+          "audit": "SR-656",
+          "candidate": "A01",
+          "area": "Corporate insolvency",
+          "title": "Potential tax incentive did not demonstrate funds were available",
+          "text": "The Federal Court ordered Cornerstone Wealth Management Australia wound up on 3 December after a statutory demand for about $188,000 was not complied with or set aside. It declined another adjournment: even if the company’s proposed $115,000 research and development tax credit became available, it would not discharge the tax liabilities. The judgment did not decide the software’s merits or the ultimate fate of the incentive application.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1880"
+          ]
+        },
+        {
+          "audit": "SR-655",
+          "candidate": "A02",
+          "area": "Economy",
+          "title": "Output rose but the quarterly per-person measure was flat",
+          "text": "The Australian Bureau of Statistics’ 2 December release estimated real GDP grew 0.3 per cent in the September quarter and 1.9 per cent over the year. Real GDP per person was flat to the published precision for the quarter and up 0.5 per cent over the year. The household saving ratio fell from 5.3 to 5.1 per cent. These are aggregate estimates, not changes in each household’s income or savings.",
+          "sources": [
+            "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2026"
+          ]
+        }
+      ],
+      "outro": "That’s the written archive desk for 21 December. Each item links to the original record and audit candidate. This edition has no recording."
+    },
+    {
       "id": "2026-12-20-daily",
       "publishedDate": "2026-12-20",
       "label": "Sunday 20 December · Australian Factualism News (written archive edition)",
