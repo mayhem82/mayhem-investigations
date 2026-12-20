@@ -1159,5 +1159,14 @@
     "related_thread": "THR-08",
     "related_source": "SRC-0021",
     "related_evidence": "EV-0024"
+  },
+  {
+    "note_id": "NOTE-0176",
+    "timestamp": "2026-12-20T00:00:00Z",
+    "activity_type": "Researching",
+    "text": "Automated DFAPTA pass (scripts/automated-dfapta-prompt.md). Confirmed status was 'In Progress - Pass 62' before proceeding. Git HEAD was detached, matched origin/main exactly (3cc96a5); local 'main' was thirty-one commits behind, confirmed as a strict ancestor before fast-forwarding and checking it out - no divergence, no work at risk. Read README.md, SPEC.md, decisions.json (DEC-0125 through DEC-0129), investigation_notes.json's and automation_log.json's last entries, threads.json in full, and source_register.json in full (21 entries, unchanged) first, as the routine requires. EV-0024/EV-0025's own investigation_relevance fields invite a future DFAPTA pass at the 'next freeze cycle' to reconcile them against AR-042 and CPO-013 - drafted two candidate paths doing exactly that, then abandoned both after checking decisions.json: DEC-0128/DEC-0129 already confirm both items remain correctly excluded from DFAPTA Cycle 1's own frozen basis (DEC-0006, fixed 2026-08-25 at EV-0001-EV-0023) pending an operator freeze-cycle command, not a future pass's own discretion - exactly the source_register.json/decisions.json cross-check DEC-0009/DEC-0010 exists to require. Re-read all eight preserved documents and this case's own contradictions.json/open_questions.json for a genuine gap within the frozen EV-0001-EV-0023 basis instead; found none a careful independent read could support. Found two internal-consistency gaps while re-reading dfapta/analysis.json in full for the anchor-coverage check: CPO-013 had never been updated to include AR-055 (Pass 20), and AR-087/AR-091/AR-097 had never received their own overreach_controls line, with the list's closing sentence stuck on 'Pass 61' after Pass 62 added AR-097 - all corrected (SPEC.md section 4, Recursive Audit). Checked this case's own index.html/dfapta/index.html - still correctly read 'Pass 62'/'93 paths', no edit needed since no new path or count changed. Ran node scripts/validate.js, node --test tests/*.test.js and node scripts/audit-report.js --gate before committing; reverted the incidental audit/results.json diff. See DEC-0134/RUN-0254.",
+    "related_thread": "THR-01",
+    "related_source": "SRC-0021",
+    "related_evidence": "EV-0025"
   }
 ]
