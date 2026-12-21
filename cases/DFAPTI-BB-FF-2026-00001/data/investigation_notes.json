@@ -1168,5 +1168,14 @@
     "related_thread": "THR-01",
     "related_source": "SRC-0021",
     "related_evidence": "EV-0025"
+  },
+  {
+    "note_id": "NOTE-0177",
+    "timestamp": "2026-12-21T00:00:00Z",
+    "activity_type": "Researching",
+    "text": "Automated DFAPTA pass (scripts/automated-dfapta-prompt.md). Confirmed status was 'In Progress - Pass 62' before proceeding; git on branch main, matched origin/main exactly, clean. Read README.md and SPEC.md sections 4 and 7 in full, then decisions.json (DEC-0129 through DEC-0134), investigation_notes.json's and automation_log.json's last entries, threads.json in full, and source_register.json in full (21 entries, unchanged) first, as the routine requires. Confirmed evidence_register.json (25), contradictions.json (3), open_questions.json (12), chronology.json (14) and threads.json (8) all unchanged since DEC-0134. Read contradictions.json's three entries, open_questions.json's twelve entries and threads.json's eight outstanding-work entries in full, independently: every one still requires material this case does not hold - council minutes, grants guidelines, the original letter, resident/health-district testimony, the Code of Practice text, the June 2026 report, or DCCEEW/CSIRO follow-up. Directly re-listed each of the eight preserved documents' own zip-internal part tables against every existing AR- path's own claimed channel; every part present is already covered by AR-068 through AR-095, including word/comments.xml, footnotes.xml, endnotes.xml and their relationship stubs. Re-read all eight preserved documents' own text in full for a genuine gap within the frozen EV-0001-EV-0023 basis; found none a careful independent read could support. Checked this case's own index.html/dfapta/index.html - still correctly read 'Pass 62'/'93 paths', no edit needed since no new path or count changed. This pass made no correction of its own, so no Recursive Audit follow-up was required beyond DEC-0134's own sweep yesterday. Ran node scripts/validate.js, node --test tests/*.test.js and node scripts/audit-report.js --gate before committing; reverted the incidental audit/results.json diff. See DEC-0135/RUN-0256.",
+    "related_thread": "THR-07",
+    "related_source": "SRC-0021",
+    "related_evidence": "EV-0024"
   }
 ]
