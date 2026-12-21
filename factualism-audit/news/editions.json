@@ -2,6 +2,98 @@
   "schema": 1,
   "editions": [
     {
+      "id": "2026-12-22-daily",
+      "publishedDate": "2026-12-22",
+      "label": "Tuesday 22 December 2026",
+      "voice": "Old Trucker Girl",
+      "format": "text",
+      "intro": "Tuesday 22 December 2026. This written edition brings forward previously unreported findings from the 3 December audits, including two court decisions, a regulatory review and public consultation requirements. The dates below are the dates of the evidence, not new events today.",
+      "stories": [
+        {
+          "audit": "SR-654",
+          "candidate": "A01",
+          "area": "Environment",
+          "title": "Court acknowledged an error but upheld the wind-farm approval on review",
+          "text": "On 2 December the Federal Court dismissed the challenge to the Robbins Island wind farm approval. It found the Minister had wrongly summarised expert evidence about collision deaths of orange-bellied parrots, but that correcting the error would not realistically have changed the approval or its conditions. The Minister had already assessed a threat of serious or irreversible harm. The decision distinguishes factual accuracy from an error material enough to overturn the approval. It does not verify compliance with the conditions or ecological outcomes.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1849"
+          ]
+        },
+        {
+          "audit": "SR-653",
+          "candidate": "A01",
+          "area": "Financial regulation",
+          "title": "ASIC found gaps in advice files for separately managed accounts",
+          "text": "ASIC’s 2 December review identified potential conflicts involving portfolio managers related to the companies offering the products, inflow commitments and fees. Of 50 files deliberately selected for review, 26 did not demonstrate compliance with best-interests and related duties. Of the 919 portfolios with comparable five-year data, 54% underperformed their chosen benchmark. Comparable data were available for only 919 of 4,239 portfolios. Neither figure shows a sector-wide failure rate or what any investor lost.",
+          "sources": [
+            "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-298mr-asic-flags-conflict-risks-in-burgeoning-separately-managed-account-market"
+          ]
+        },
+        {
+          "audit": "SR-652",
+          "candidate": "A01",
+          "area": "Public administration",
+          "title": "Finishing a child-support review did not show the process had been fixed",
+          "text": "Records released on 30 November show Services Australia reported completing its review of the change-of-assessment process. An agency slide says a requirement to exchange information was a potential barrier in 58% of the calls in which a change of assessment was offered within a listening exercise on 120 calls involving financial abuse. The number of calls in that subset was not reported on the slide. Two agency records also use different recommendation numbers for the review milestone. These documents show the agency completed a review and proposed further work, not that reforms reached families or improved outcomes.",
+          "sources": [
+            "https://www.servicesaustralia.gov.au/sites/default/files/2026-11/lex-94892-documents.pdf",
+            "https://www.ombudsman.gov.au/complaints/case-studies/weaponising-child-support"
+          ]
+        },
+        {
+          "audit": "SR-651",
+          "candidate": "A02",
+          "area": "Community consultation",
+          "title": "An environmental engagement standard distinguishes feedback from influence",
+          "text": "The registered federal community engagement standard describes ways to show that public input was considered, including giving the decision-maker a summary of what people said and identifying which feedback, if any, led to changes in proposal design. It calls for active steps to address participation barriers. One route uses a reasonable comment period of at least ten business days, subject to longer periods where applicable; other evidence can demonstrate consistency. This does not give participants a veto or automatically apply the standard to Kempsey Council decisions.",
+          "sources": [
+            "https://www.legislation.gov.au/F2026L01091/asmade/2026-08-21/text/original/epub/OEBPS/document_1/document_1.html"
+          ]
+        },
+        {
+          "audit": "SR-652",
+          "candidate": "A02",
+          "area": "NSW early learning",
+          "title": "Some early-learning grant decisions were scheduled after delivery could begin",
+          "text": "NSW’s 2027 Start Strong Pathways guidelines give eligible existing not-for-profit providers until 14 January to apply. For applications lodged from 3 December, the guide lists decisions as anticipated in the week of 1 February, after the 1 January start of the delivery period. Providers who start before notification bear the risk. These are published programme dates and terms, not evidence that decisions were late or that any service was interrupted.",
+          "sources": [
+            "https://education.nsw.gov.au/early-childhood-education/operating-an-early-childhood-education-service/grants-and-funded-programs/start-strong-pathways/2027-start-strong-pathways-program-guidelines"
+          ]
+        },
+        {
+          "audit": "SR-653",
+          "candidate": "A02",
+          "area": "Local government",
+          "title": "Toodyay records showed outstanding audit actions and mismatched recommendations",
+          "text": "A Toodyay agenda for 3 December reproduced audit committee records marking earlier actions incomplete, including corrections to the public record, meeting-recording controls and grant reporting. In item 10.6.3 the committee cited an earlier grant-related resolution and an explicit financial-management risk category; the officer recommendation on the same page cited a different resolution and omitted that risk category. This is a difference in published agenda recommendations, not a finding of intent or proof of what Council later decided.",
+          "sources": [
+            "https://www.toodyay.wa.gov.au/council-meetings/ordinary-council-meetings/ordinary-council-meeting/680/documents/12-03-dec-2026-ocm-agenda.pdf#page=67"
+          ]
+        },
+        {
+          "audit": "SR-654",
+          "candidate": "A05",
+          "area": "Courts",
+          "title": "Patent court refused interim restraints after taking undertakings",
+          "text": "On 3 December the Federal Court refused interim injunctions sought against Nova in the macitentan patent dispute after noting undertakings restricting parts of generic supply and product information before 29 August 2027. The Court was considering what protection was needed before final resolution. It did not decide final patent rights, establish actual generic availability or confirm a reduction in medicine prices.",
+          "sources": [
+            "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1870"
+          ]
+        },
+        {
+          "audit": "SR-651",
+          "candidate": "A01",
+          "area": "NSW public audit",
+          "title": "The parliamentary expense audit tested a sample, not every claim",
+          "text": "The NSW Audit Office’s 2 December report separates 37,889 entitlement payments worth $57.5 million from the 33,502 claims worth $14.9 million in the compliance-review population. It reports 16 departures among 46 sampled claims and separately reports that one of 136 declarations was late. The report’s headline figure of 17 departures should not be read as 17 sampled claims or turned into a rate for all claims, dollars or members. The audit does not establish fraud or individual losses.",
+          "sources": [
+            "https://www.audit.nsw.gov.au/our-work/reports/members-additional-entitlements-2026"
+          ]
+        }
+      ],
+      "outro": "This is a written edition, not a broadcast. The links take you to the original records; the audit references retain what was accepted, what was not, and why."
+    },
+    {
       "id": "2026-12-21-daily",
       "publishedDate": "2026-12-21",
       "label": "Monday 21 December 2026 · Written edition",
