@@ -1177,5 +1177,14 @@
     "related_thread": "THR-07",
     "related_source": "SRC-0021",
     "related_evidence": "EV-0024"
+  },
+  {
+    "note_id": "NOTE-0178",
+    "timestamp": "2026-12-22T00:00:00Z",
+    "activity_type": "Researching",
+    "text": "Automated DFAPTA pass (scripts/automated-dfapta-prompt.md). Confirmed status was 'In Progress - Pass 62' before proceeding; git on branch main, matched origin/main exactly (d1bf14e), clean. Read README.md and SPEC.md sections 4 and 7 in full, then decisions.json (DEC-0129 through DEC-0135), investigation_notes.json's and automation_log.json's last entries, threads.json in full, and source_register.json in full (21 entries, unchanged) first, as the routine requires. Confirmed evidence_register.json (25), contradictions.json (3), open_questions.json (12), chronology.json (14) and threads.json (8) all unchanged since DEC-0135. Read contradictions.json's three entries, open_questions.json's twelve entries and threads.json's eight outstanding-work entries in full, independently: every one still requires material this case does not hold - council minutes, grants guidelines, the original letter, resident/health-district testimony, the Code of Practice text, the June 2026 report, or DCCEEW/CSIRO follow-up. Made a genuine, independent attempt at a content-level channel (not just part-existence): md5-compared word/comments.xml, word/footnotes.xml and word/endnotes.xml and their three relationship stubs across all six documents that carry them - all six are byte-identical on every one of these six parts, and comments.xml is an empty w:comments stub with no comment content. This restates the already-filed byte-identical template-stub signature (AR-068, AR-069, AR-082, AR-083, AR-084, AR-093) on three more parts rather than opening a genuinely new channel, so no path was filed. Directly re-listed each of the eight preserved documents' own zip-internal part tables against every existing AR- path's own claimed channel again; every part present remains covered by AR-068 through AR-097. Re-read all eight preserved documents' own text in full for a genuine gap within the frozen EV-0001-EV-0023 basis; found none a careful independent read could support. Checked this case's own index.html/dfapta/index.html - still correctly read 'Pass 62'/'93 paths', no edit needed since no new path or count changed. This pass made no correction of its own, so no Recursive Audit follow-up was required beyond DEC-0134's own sweep. Ran node scripts/validate.js, node --test tests/*.test.js and node scripts/audit-report.js --gate before committing; reverted the incidental audit/results.json diff. See DEC-0136/RUN-0258.",
+    "related_thread": "THR-07",
+    "related_source": "SRC-0021",
+    "related_evidence": "EV-0024"
   }
 ]
