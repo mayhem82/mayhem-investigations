@@ -1186,5 +1186,14 @@
     "related_thread": "THR-07",
     "related_source": "SRC-0021",
     "related_evidence": "EV-0024"
+  },
+  {
+    "note_id": "NOTE-0179",
+    "timestamp": "2026-12-23T00:00:00Z",
+    "activity_type": "Researching",
+    "text": "Automated DFAPTA pass (scripts/automated-dfapta-prompt.md). Confirmed status was 'In Progress - Pass 62' before proceeding; git on branch main, matched origin/main exactly (1fe6b71), clean. Read README.md and SPEC.md sections 4 and 7 in full, then decisions.json (DEC-0129 through DEC-0136), investigation_notes.json's and automation_log.json's last entries, threads.json in full, and source_register.json in full (21 entries, unchanged) first, as the routine requires. Confirmed evidence_register.json (25), contradictions.json (3), open_questions.json (12), chronology.json (14) and threads.json (8) all unchanged since DEC-0136. Read contradictions.json's three entries, open_questions.json's twelve entries and threads.json's eight outstanding-work entries in full, independently: every one still requires material this case does not hold - council minutes, grants guidelines, the original letter, resident/health-district testimony, the Code of Practice text, the June 2026 report, or DCCEEW/CSIRO follow-up. Made a genuine, independent attempt to find an uncovered channel: ran unzip -l against all eight preserved documents' own zip-internal part tables and compared the resulting part lists against every existing AR- path's own claimed channel - every part in every file remains covered by AR-001 through AR-097. Re-read all eight preserved documents' own text in full for a genuine gap within the frozen EV-0001-EV-0023 basis; found none a careful independent read could support. Given both the primary-source material and every structural channel are exhausted, did not manufacture a further metadata path to produce a count. Checked this case's own index.html/dfapta/index.html - still correctly read 'Pass 62'/'93 paths', no edit needed. Directly re-verified CPO-013's 'Five lenses' correction and AR-087/AR-091/AR-097's own overreach_controls lines against the live file - all remain correct, no fresh drift found; no further Recursive Audit follow-up required. Ran node scripts/validate.js, node --test tests/*.test.js and node scripts/audit-report.js --gate before committing; reverted the incidental audit/results.json diff. See DEC-0137/RUN-0260.",
+    "related_thread": "THR-08",
+    "related_source": "SRC-0021",
+    "related_evidence": "EV-0023"
   }
 ]
