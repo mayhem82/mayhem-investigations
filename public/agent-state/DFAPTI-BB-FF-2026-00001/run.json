@@ -62,9 +62,9 @@
   },
   "continuation_policy": "AUTONOMOUS_BOUNDED_CONTINUATION",
   "authority_state": "CANDIDATE COLLECTION ONLY - NO EVIDENCE ACCEPTED",
-  "workflow_run_id": "51307768473",
-  "workflow_commit": "01fa6179181ed4e83667e743d15ebc2bee859fb2",
+  "workflow_run_id": "51314575423",
+  "workflow_commit": "f59dd1b35e6cd31553da68b833593814fcc0a87b",
   "workflow_event": "schedule",
-  "workflow_updated_at": "2026-12-23T10:19:26.141032Z",
+  "workflow_updated_at": "2026-12-23T10:55:04.389906Z",
   "workflow_state": "COMPLETED"
 }
