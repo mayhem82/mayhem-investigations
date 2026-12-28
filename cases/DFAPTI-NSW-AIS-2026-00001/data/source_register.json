@@ -24,9 +24,9 @@
     "current_version": "Web source reviewed 2026-10-10; statutory currency and local applicability subject to further verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "1228108da222c14da84522f6fffd3507bd4c5a85597ee9eda514e3a34a6560de",
+    "document_hash": "3643407f141bf7404f451157f3ea40bb9f34b21b8d3b522c8da2f6fb2bd93d2b",
     "associated_thread": "THR-04",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0002/1228108da222c14da84522f6fffd3507bd4c5a85597ee9eda514e3a34a6560de.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0002/3643407f141bf7404f451157f3ea40bb9f34b21b8d3b522c8da2f6fb2bd93d2b.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0003",
@@ -39,9 +39,9 @@
     "current_version": "Web source reviewed 2026-10-10; statutory currency and local applicability subject to further verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "9fbab8648134ab8e0f700a91424bbbc071184cfcb9fcb65f5b96a4249ccf0c88",
+    "document_hash": "d73f4b6c8e4b59bf3df660eb1ddbfc2b317602e4de8b3efa67f168a07f890f22",
     "associated_thread": "THR-10",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0003/9fbab8648134ab8e0f700a91424bbbc071184cfcb9fcb65f5b96a4249ccf0c88.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0003/d73f4b6c8e4b59bf3df660eb1ddbfc2b317602e4de8b3efa67f168a07f890f22.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0004",
@@ -54,9 +54,9 @@
     "current_version": "Web source reviewed 2026-10-10; statutory currency and local applicability subject to further verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "4055173f331750cbf5cb9c6fd180a88aeb877ba322aa9faeff8dad0993a53203",
+    "document_hash": "eb62f22bc5c8aaeb46bbef4e7b46c2b59ea13bfafc70fa53dc0f90a8fd22cf8a",
     "associated_thread": "THR-02",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0004/4055173f331750cbf5cb9c6fd180a88aeb877ba322aa9faeff8dad0993a53203.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0004/eb62f22bc5c8aaeb46bbef4e7b46c2b59ea13bfafc70fa53dc0f90a8fd22cf8a.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0005",
@@ -69,9 +69,9 @@
     "current_version": "Web source reviewed 2026-10-10; statutory currency and local applicability subject to further verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "97980d9e8f2e3a8bcd7e49057b0fc6bc5c7236df79d572bcb94823f6511ae602",
+    "document_hash": "f09d20056215a7808fc9c34528e42ce1bf97a4df9709ec467cdece2ca9f64075",
     "associated_thread": "THR-09",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0005/97980d9e8f2e3a8bcd7e49057b0fc6bc5c7236df79d572bcb94823f6511ae602.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0005/f09d20056215a7808fc9c34528e42ce1bf97a4df9709ec467cdece2ca9f64075.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0006",
@@ -174,9 +174,9 @@
     "current_version": "Web-retrieved research source; publication date and applicability recorded separately",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "59bcfd141775959fee53edd5157f06182e88e1f4269a09f426add1bac0dd7131",
+    "document_hash": "d618e653ee025c067290b286887d275a74f70e101c0e843be10e79ae122d56c6",
     "associated_thread": "THR-08",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0012/59bcfd141775959fee53edd5157f06182e88e1f4269a09f426add1bac0dd7131.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0012/d618e653ee025c067290b286887d275a74f70e101c0e843be10e79ae122d56c6.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0013",
@@ -189,9 +189,9 @@
     "current_version": "Web-retrieved research source; publication date and applicability recorded separately",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "40c22d5215c5ae26fa2aea790bc4d8f8cc93a21f99ffef7b677ecd7808872836",
+    "document_hash": "f7566cf553f3f6df6d2d1cbc17382d55c26e06f034918257f43ebac2226b775a",
     "associated_thread": "THR-04",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0013/40c22d5215c5ae26fa2aea790bc4d8f8cc93a21f99ffef7b677ecd7808872836.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0013/f7566cf553f3f6df6d2d1cbc17382d55c26e06f034918257f43ebac2226b775a.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0014",
@@ -261,9 +261,9 @@
     "current_version": "Public notice reviewed; source byte capture pending",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "3eaf8140ef5bcc99733de23abd870e9f6a926a5069b8279a6a99dbf4709ab82f",
+    "document_hash": "362219a8425cf27d365db6ea8ede57b00fb5781c37f5cc2c2690ecc4b0db9cef",
     "associated_thread": "AI contractor procurement",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0018/3eaf8140ef5bcc99733de23abd870e9f6a926a5069b8279a6a99dbf4709ab82f.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0018/362219a8425cf27d365db6ea8ede57b00fb5781c37f5cc2c2690ecc4b0db9cef.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0019",
@@ -276,9 +276,9 @@
     "current_version": "Public notice reviewed; source byte capture pending",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "4ecc9e15bb0eac863188d32b8c3008bef6f1b2fcdcb587469a8e10aaa30a718a",
+    "document_hash": "494fe098b261192e8a5808742cb4b89f1af9f055efb73878b57e87302638ea8e",
     "associated_thread": "AI contractor procurement",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0019/4ecc9e15bb0eac863188d32b8c3008bef6f1b2fcdcb587469a8e10aaa30a718a.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0019/494fe098b261192e8a5808742cb4b89f1af9f055efb73878b57e87302638ea8e.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0020",
