@@ -20,13 +20,13 @@
     "type": "Policy",
     "url_or_file_location": "https://www.ipc.nsw.gov.au/resources/guide-guide-undertaking-privacy-impact-assessments-ai-systems-and-projects",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Web source reviewed 2026-10-10; statutory currency and local applicability subject to further verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "1bc4e695505f8b9910790c419ca326b67b92eb15552ee27d3e3fb508adb79eb3",
+    "document_hash": "faf59cabaa9442b72982410a5b97c61a6941144123a28fe16548afa365e7555d",
     "associated_thread": "THR-04",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0002/1bc4e695505f8b9910790c419ca326b67b92eb15552ee27d3e3fb508adb79eb3.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0002/faf59cabaa9442b72982410a5b97c61a6941144123a28fe16548afa365e7555d.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0003",
@@ -35,13 +35,13 @@
     "type": "Policy",
     "url_or_file_location": "https://www.ipc.nsw.gov.au/resources/fact-sheet-guide-section-121-gipa-act-private-sector-contractors",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Web source reviewed 2026-10-10; statutory currency and local applicability subject to further verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "ed92f02476785e35c5682a68467b496ea4fdec5f521200bc6d43525fb5f00415",
+    "document_hash": "f0446cb19325405b0cc6f2f7db470f75253f460e60770994ce256fcd36547158",
     "associated_thread": "THR-10",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0003/ed92f02476785e35c5682a68467b496ea4fdec5f521200bc6d43525fb5f00415.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0003/f0446cb19325405b0cc6f2f7db470f75253f460e60770994ce256fcd36547158.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0004",
@@ -50,13 +50,13 @@
     "type": "Policy",
     "url_or_file_location": "https://www.ipc.nsw.gov.au/resources/fact-sheet-local-councils-use-closed-circuit-tv-cctv-cameras-public-places",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Web source reviewed 2026-10-10; statutory currency and local applicability subject to further verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "4aba9edac5c0bdb164e8972c62a6807ef27abd41cc68f3a674b8b53ba60d191a",
+    "document_hash": "3d6a9d0a8b55c67bf5e7bff798265b5794bdbe002f38cdf07c398ae78259ef73",
     "associated_thread": "THR-02",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0004/4aba9edac5c0bdb164e8972c62a6807ef27abd41cc68f3a674b8b53ba60d191a.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0004/3d6a9d0a8b55c67bf5e7bff798265b5794bdbe002f38cdf07c398ae78259ef73.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0005",
@@ -65,13 +65,13 @@
     "type": "Policy",
     "url_or_file_location": "https://www.ipc.nsw.gov.au/resources/fact-sheet-managing-access-audio-visual-information-under-gipa-act",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Web source reviewed 2026-10-10; statutory currency and local applicability subject to further verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "ba09feb559d4bf08908e2d2bf9ccfd7b5bc927a78e782f49a300167eed6b0e22",
+    "document_hash": "0ba3d29f2aab5562e7f796403e696900bd05e15402b4a27999e1f0229f967c71",
     "associated_thread": "THR-09",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0005/ba09feb559d4bf08908e2d2bf9ccfd7b5bc927a78e782f49a300167eed6b0e22.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0005/0ba3d29f2aab5562e7f796403e696900bd05e15402b4a27999e1f0229f967c71.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0006",
@@ -80,7 +80,7 @@
     "type": "Manufacturer documentation",
     "url_or_file_location": "https://help.axis.com/en-US/axis-object-analytics",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Research lead; source version and substantive claims require verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
@@ -95,7 +95,7 @@
     "type": "Manufacturer documentation",
     "url_or_file_location": "https://developer.axis.com/analytics/axis-scene-metadata/",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Research lead; source version and substantive claims require verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
@@ -110,7 +110,7 @@
     "type": "Manufacturer documentation",
     "url_or_file_location": "https://developer.axis.com/analytics/axis-scene-metadata/reference/definitions/object-track/",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Research lead; source version and substantive claims require verification",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
@@ -125,7 +125,7 @@
     "type": "Official government guidance or publication",
     "url_or_file_location": "https://digital.nsw.gov.au/policy/artificial-intelligence/ai-governance-assurance-and-frameworks/nsw-ai-assessment-framework",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Web-retrieved research source; publication date and applicability recorded separately",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
@@ -140,7 +140,7 @@
     "type": "Official government guidance or publication",
     "url_or_file_location": "https://digital.nsw.gov.au/policy/artificial-intelligence/nsw-artificial-intelligence-assessment-framework/identifying-ai",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Web-retrieved research source; publication date and applicability recorded separately",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
@@ -155,13 +155,13 @@
     "type": "Official government guidance or publication",
     "url_or_file_location": "https://www.nsw.gov.au/departments-and-agencies/customer-service/media-releases/nsw-strengthens-ai-oversight-modernised-framework",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Web-retrieved research source; publication date and applicability recorded separately",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "e1ef66dc1e9f1026359faea371630a8ce846c2bac26ed7fbcd685213f79243e9",
+    "document_hash": "bd1f2f5aa326a03ddba6a6c3aa53297d7ff533d7bdc4d5b129e7241650ac661d",
     "associated_thread": "THR-08",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0011/e1ef66dc1e9f1026359faea371630a8ce846c2bac26ed7fbcd685213f79243e9.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0011/bd1f2f5aa326a03ddba6a6c3aa53297d7ff533d7bdc4d5b129e7241650ac661d.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0012",
@@ -170,13 +170,13 @@
     "type": "Official government guidance or publication",
     "url_or_file_location": "https://www.ipc.nsw.gov.au/news-events/news/national-framework-assurance-artificial-intelligence-government",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Web-retrieved research source; publication date and applicability recorded separately",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "af882a2246db168a1a0a9230d9fbf3117f2b8e467659e923680feb73cc599326",
+    "document_hash": "24f16bbb88cfe10cd4940ea7e1fc9623d729ecb20e1803e27507060f171118ad",
     "associated_thread": "THR-08",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0012/af882a2246db168a1a0a9230d9fbf3117f2b8e467659e923680feb73cc599326.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0012/24f16bbb88cfe10cd4940ea7e1fc9623d729ecb20e1803e27507060f171118ad.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0013",
@@ -185,13 +185,13 @@
     "type": "Official government guidance or publication",
     "url_or_file_location": "https://www.ipc.nsw.gov.au/guide",
     "first_checked": "2026-10-10",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Web-retrieved research source; publication date and applicability recorded separately",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "655a2588924cc7e269704cdb6ab1be4acbc892625acdf5ecb503b5acb16c4a02",
+    "document_hash": "196b3435042729e14cf4dd09071aeabc1f28256798ec3396fe5c118e5b35b1ae",
     "associated_thread": "THR-04",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0013/655a2588924cc7e269704cdb6ab1be4acbc892625acdf5ecb503b5acb16c4a02.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0013/196b3435042729e14cf4dd09071aeabc1f28256798ec3396fe5c118e5b35b1ae.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0014",
@@ -257,13 +257,13 @@
     "type": "Official NSW procurement notice or guidance",
     "url_or_file_location": "https://www.info.buy.nsw.gov.au/schemes/ict-services-scheme/update-history",
     "first_checked": "2026-10-12",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Public notice reviewed; source byte capture pending",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "800ef9f7c3b50d269875d5347345c5b884080c3111d2a1bb1bc74ec3c0a44f56",
+    "document_hash": "afcc7c0742ce19a2410e2bf95a89ec77c221cd813e250d757488f6308065ebed",
     "associated_thread": "AI contractor procurement",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0018/800ef9f7c3b50d269875d5347345c5b884080c3111d2a1bb1bc74ec3c0a44f56.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0018/afcc7c0742ce19a2410e2bf95a89ec77c221cd813e250d757488f6308065ebed.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0019",
@@ -272,13 +272,13 @@
     "type": "Official NSW procurement notice or guidance",
     "url_or_file_location": "https://www.info.buy.nsw.gov.au/resources/artificial-intelligence-ai-procurement-essentials",
     "first_checked": "2026-10-12",
-    "last_checked": "2026-12-30",
+    "last_checked": "2026-12-31",
     "current_version": "Public notice reviewed; source byte capture pending",
     "preservation_status": "Preserved",
     "hash_status": "Hashed",
-    "document_hash": "38e375f733d8acdeb09b083155443ac719a67ab4858dfb37469c9b7a09287d6d",
+    "document_hash": "3ad9310db2ddfb95597af1ad905a07d64929b0a92d84d9911ab1dac61afae9d0",
     "associated_thread": "AI contractor procurement",
-    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0019/38e375f733d8acdeb09b083155443ac719a67ab4858dfb37469c9b7a09287d6d.html; source contents and applicability still require review."
+    "availability_notes": "Captured response: cases/DFAPTI-NSW-AIS-2026-00001/source-archive/SRC-0019/3ad9310db2ddfb95597af1ad905a07d64929b0a92d84d9911ab1dac61afae9d0.html; source contents and applicability still require review."
   },
   {
     "source_id": "SRC-0020",
