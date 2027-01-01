@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Bringing Bellbrook Brigade Into the Future</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  button, [role="button"], select, summary, input:not([type="checkbox"],[type="radio"]){ min-height:2.25rem; }
+  body{ padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+  :root{
+    --bg:#eef0f1;
+    --surface:#ffffff;
+    --surface-2:#f7f8f8;
+    --ink:#171b1f;
+    --ink-2:#4a535c;
+    --ink-3:#6b767f;
+    --line:#d6dade;
+    --line-strong:#b9c0c6;
+    --ember:#c23a17;
+    --ember-dark:#9c2d10;
+    --ember-soft:#fdf0ec;
+    --navy:#1c2a33;
+    --navy-2:#243842;
+    --gold:#b7791f;
+    --radius:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101315;
+      --surface:#191e22;
+      --surface-2:#1f262b;
+      --ink:#eceff1;
+      --ink-2:#b8c0c6;
+      --ink-3:#8d979f;
+      --line:#2e363c;
+      --line-strong:#3d484f;
+      --ember:#ff6a3d;
+      --ember-dark:#ff8a63;
+      --ember-soft:#2b1d18;
+      --navy:#0d1418;
+      --navy-2:#162228;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,-apple-system,Segoe UI,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--ember)}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--navy);color:#eef2f4;margin:0}
+  .hero-inner{max-width:920px;margin:0 auto;padding:36px 20px 34px}
+  .hero-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 12px 6px 8px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#dbe6eb}
+  .hero-badge i{width:8px;height:8px;border-radius:50%;background:#ff6a3d;display:block;flex:none}
+  .hero-badge span{opacity:.85;font-weight:500;text-transform:none;letter-spacing:0}
+  .hero h1{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(2.6rem,7vw,4.4rem);line-height:.95;letter-spacing:.01em;text-transform:uppercase;margin:0 0 16px;max-width:14ch}
+  .hero h1 em{font-style:normal;color:#ff8a63}
+  .hero-lede{font-size:1.14rem;line-height:1.5;color:#c9d6dc;max-width:62ch;margin:0 0 20px}
+  .hero-lede strong{color:#fff;font-weight:600}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;border-top:1px solid rgba(255,255,255,.16);padding-top:16px;font-size:.92rem;color:#9fb2bc}
+  .hero-meta b{color:#e6eef2;font-weight:600}
+
+  .quickfacts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:-22px 0 0;position:relative;z-index:2;box-shadow:0 10px 28px rgba(0,0,0,.08)}
+  .qf{background:var(--surface);padding:16px 16px 14px}
+  .qf strong{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.9rem;line-height:1;font-weight:700;letter-spacing:.01em}
+  .qf span{display:block;margin-top:6px;font-size:.86rem;line-height:1.35;color:var(--ink-2)}
+  @media(max-width:640px){ .quickfacts{grid-template-columns:1fr 1fr} }
+
+  /* ---------- Sections ---------- */
+  main{padding:34px 0 8px}
+  section{margin:0 0 40px}
+  .sec-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
+  .sec-num{flex:none;width:44px;height:44px;border-radius:10px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.35rem;line-height:1}
+  @media (prefers-color-scheme: dark){ .sec-num{background:#eceff1;color:#101315} }
+  .sec-head h2{font-family:"Barlow Condensed",sans-serif;font-size:1.95rem;line-height:1.05;text-transform:uppercase;letter-spacing:.015em;margin:2px 0 4px;font-weight:700}
+  .sec-head p{margin:0;color:var(--ink-2);max-width:62ch}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .card-pad{padding:20px 22px}
+  @media(max-width:560px){ .card-pad{padding:16px} }
+
+  /* Where things stand */
+  .fact-list{list-style:none;margin:0;padding:0}
+  .fact-list li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:15px 22px;border-top:1px solid var(--line)}
+  .fact-list li:first-child{border-top:0}
+  @media(max-width:560px){ .fact-list li{padding:14px 16px} }
+  .fact-dot{width:22px;height:22px;margin-top:2px;border-radius:50%;border:2px solid var(--line-strong);display:grid;place-items:center;flex:none}
+  .fact-dot::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--ember)}
+  .fact-list h3{margin:0 0 3px;font-size:1.02rem;font-weight:700;line-height:1.3}
+  .fact-list p{margin:0;color:var(--ink-2);font-size:.97rem}
+  .fact-list p + p{margin-top:6px}
+  .plain-note{background:var(--ember-soft);border-left:4px solid var(--ember);padding:12px 14px;border-radius:0 8px 8px 0;margin-top:10px;color:var(--ink)}
+  .plain-note strong{display:block;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ember);margin-bottom:3px}
+  @media (prefers-color-scheme: dark){ .plain-note strong{color:var(--ember)} }
+
+  /* Paperwork */
+  .paper-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
+  @media(max-width:640px){ .paper-grid{grid-template-columns:1fr} }
+  .paper-item{background:var(--surface);padding:18px 20px}
+  .paper-item.wide{grid-column:1 / -1;background:var(--surface-2)}
+  .paper-icon{width:38px;height:38px;border-radius:9px;background:var(--navy);color:#fff;display:grid;place-items:center;margin-bottom:10px}
+  @media (prefers-color-scheme: dark){ .paper-icon{background:#2a3942} }
+  .paper-icon svg{width:20px;height:20px}
+  .paper-item h3{margin:0 0 5px;font-size:1.03rem;line-height:1.3}
+  .paper-item p, .paper-item ul{margin:0;color:var(--ink-2);font-size:.96rem}
+  .paper-item ul{padding-left:18px}
+  .paper-item li{margin:2px 0}
+  .copies{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+  .copy-chip{flex:1 1 200px;border:1px dashed var(--line-strong);border-radius:10px;padding:12px 14px;background:var(--surface)}
+  .copy-chip b{display:block;font-size:.95rem}
+  .copy-chip span{font-size:.9rem;color:var(--ink-2)}
+
+  /* Phases */
+  .phases{display:grid;gap:14px}
+  .phase{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;display:grid;grid-template-columns:110px 1fr;gap:18px}
+  @media(max-width:640px){ .phase{grid-template-columns:1fr;gap:10px;padding:16px} }
+  .phase-label{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase}
+  .phase-label .p-no{display:block;font-size:.82rem;letter-spacing:.1em;color:var(--ember);font-weight:700}
+  .phase-label .p-name{display:block;font-size:1.55rem;line-height:1.05;font-weight:700;margin-top:2px}
+  .phase-label .p-when{display:block;margin-top:8px;font-family:"Barlow",sans-serif;text-transform:none;letter-spacing:0;font-size:.88rem;color:var(--ink-2);line-height:1.4}
+  .phase ul{margin:0;padding:0;list-style:none}
+  .phase li{display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+  .phase li:first-child{border-top:0;padding-top:0}
+  .phase li::before{content:"→";color:var(--ember);font-weight:700;flex:none}
+  .phase li p{margin:0}
+  .phase li b{font-weight:700}
+  .phase li span{color:var(--ink-2)}
+
+  /* Who does what */
+  .who{width:100%;border-collapse:collapse}
+  .who tr{border-top:1px solid var(--line)}
+  .who tr:first-child{border-top:0}
+  .who td{padding:15px 22px;vertical-align:top}
+  @media(max-width:640px){ .who td{padding:13px 16px} .who tr{display:block;padding:4px 0} .who td{display:block;padding-top:2px;padding-bottom:2px} .who td:first-child{padding-top:12px} .who td:last-child{padding-bottom:12px} }
+  .who td:first-child{width:190px;font-weight:700;white-space:nowrap}
+  .who td:last-child{color:var(--ink-2)}
+  .who .role-sub{display:block;font-weight:500;font-size:.85rem;color:var(--ink-3)}
+
+  /* Measures */
+  .measures{list-style:none;margin:0;padding:0}
+  .measures li{display:flex;gap:14px;align-items:flex-start;padding:14px 22px;border-top:1px solid var(--line)}
+  .measures li:first-child{border-top:0}
+  @media(max-width:560px){ .measures li{padding:13px 16px} }
+  .check{flex:none;width:24px;height:24px;border:2px solid var(--line-strong);border-radius:6px;margin-top:1px}
+  .measures h3{margin:0;font-size:1rem}
+  .measures p{margin:2px 0 0;color:var(--ink-2);font-size:.95rem}
+  .measures .target{margin-left:auto;flex:none;text-align:right;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.05rem;line-height:1.2;color:var(--ink);padding-left:12px}
+  .measures .target small{display:block;font-family:"Barlow",sans-serif;font-weight:500;font-size:.78rem;color:var(--ink-3);letter-spacing:.02em}
+  @media(max-width:560px){ .measures .target{display:none} }
+
+  .closing{background:var(--navy);color:#dbe6eb;border-radius:var(--radius);padding:22px}
+  .closing h2{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:1.5rem;margin:0 0 6px;color:#fff}
+  .closing p{margin:0;max-width:62ch}
+
+  footer{padding:22px 0 34px;color:var(--ink-3);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
+  footer b{color:var(--ink-2);font-weight:600}
+
+  .toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+  .toc a{display:inline-flex;align-items:center;min-height:36px;padding:7px 13px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:600}
+  .toc a:hover{border-color:var(--ember);color:var(--ember)}
+
+  /* ---------- Volunteers' booklet ---------- */
+  .booklet{margin:6px 0 44px}
+  .booklet-cover{background:var(--navy);color:#eef2f4;border-radius:var(--radius);padding:28px 22px 24px;margin-bottom:14px}
+  .booklet-cover .bk-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#dbe6eb;margin-bottom:16px}
+  .booklet-cover .bk-badge i{width:8px;height:8px;border-radius:50%;background:#ff6a3d;display:block;flex:none}
+  .booklet-cover h2{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(2rem,5.5vw,3.1rem);line-height:1;text-transform:uppercase;margin:0 0 12px;color:#fff}
+  .booklet-cover h2 em{font-style:normal;color:#ff8a63}
+  .booklet-cover p{margin:0;color:#c9d6dc;max-width:62ch}
+  .booklet-cover p + p{margin-top:8px}
+  .booklet-cover .bk-by{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16);font-size:.92rem;color:#9fb2bc}
+  .booklet-cover .bk-by b{color:#e6eef2;font-weight:600}
+  .bk-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+  .bk-nav a{display:inline-flex;align-items:center;min-height:36px;padding:7px 13px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:600}
+  .bk-nav a:hover{border-color:var(--ember);color:var(--ember)}
+  .bk-sec{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin-bottom:14px}
+  @media(max-width:560px){ .bk-sec{padding:16px} }
+  .bk-sec-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:10px}
+  .bk-num{flex:none;width:38px;height:38px;border-radius:9px;background:var(--ember);color:#fff;display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.2rem;line-height:1}
+  .bk-sec h3{font-family:"Barlow Condensed",sans-serif;font-size:1.55rem;line-height:1.05;text-transform:uppercase;letter-spacing:.015em;margin:3px 0 0;font-weight:700}
+  .bk-sec h4{margin:18px 0 8px;font-size:1rem;font-weight:700}
+  .bk-sec p{margin:0 0 10px}
+  .bk-sec p:last-child{margin-bottom:0}
+  .bk-sec ul.topics{margin:0 0 10px;padding-left:20px}
+  .bk-sec ul.topics li{margin:3px 0}
+  .bk-carries{list-style:none;margin:0;padding:0}
+  .bk-carries li{display:flex;gap:12px;padding:13px 0;border-top:1px solid var(--line)}
+  .bk-carries li:first-child{border-top:0;padding-top:2px}
+  .bk-carries li:last-child{padding-bottom:2px}
+  .bk-carries .bk-dot{flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;border:2px solid var(--line-strong);display:grid;place-items:center}
+  .bk-carries .bk-dot::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--ember)}
+  .bk-carries h4{margin:0 0 3px;font-size:1.02rem;font-weight:700;line-height:1.3}
+  .bk-carries p{margin:0;color:var(--ink-2);font-size:.97rem}
+
+  @media print{
+    body{background:#fff;color:#000;font-size:12pt}
+    .wrap{max-width:none;padding:0}
+    .bk-nav{display:none !important}
+    .booklet-cover{background:#fff;color:#000;border:2px solid #000;page-break-after:avoid}
+    .booklet-cover h2{color:#000}
+    .booklet-cover h2 em{color:#000}
+    .booklet-cover p{color:#222}
+    .booklet-cover .bk-badge{border-color:#000;color:#000}
+    .booklet-cover .bk-by{color:#333;border-top-color:#999}
+    .booklet-cover .bk-by b{color:#000}
+    .bk-sec{border-color:#999;page-break-inside:avoid}
+    .bk-num{background:#fff;color:#000;border:2px solid #000}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-top">
+      <span class="hero-badge"><i></i><span class="hero-badge-text">Bellbrook Rural Fire Brigade <span>· A practical plan</span></span></span>
+    </div>
+    <h1>Bringing Bellbrook Brigade <em>into the future</em></h1>
+    <p class="hero-lede">The brigade runs on local knowledge held in people's heads. Almost none of it is written down where someone else can pick it up. <strong>This plan gets the paperwork into a modern, written, keepable form</strong> — so the next captain can pick it up and run.</p>
+    <div class="hero-meta">
+      <span>By <b>The Architect of Mayhem</b></span>
+      <span>For <b>brigade members and locals</b></span>
+      <span>Built from <b>the published record only</b></span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="quickfacts" aria-label="Bellbrook at a glance">
+    <div class="qf"><strong>1</strong><span>reservoir supplies the town — its volume is stated in no published document</span></div>
+    <div class="qf"><strong>2.5 km</strong><span>of water mains in the town supply</span></div>
+    <div class="qf"><strong>0</strong><span>published lists of Bellbrook's hydrants — number, place, condition, flow or pressure</span></div>
+    <div class="qf"><strong>8 days</strong><span>without power and phone service in November 2019, when fire surrounded the town</span></div>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <a href="#where-things-stand">1 · Where things stand</a>
+    <a href="#paperwork">2 · The paperwork</a>
+    <a href="#phases">3 · Three phases</a>
+    <a href="#who">4 · Who does what</a>
+    <a href="#working">5 · How you know it's working</a>
+    <a href="#booklet">Volunteers' Booklet ↓</a>
+  </nav>
+</div>
+
+<main class="wrap">
+
+  <!-- 1 -->
+  <section id="where-things-stand">
+    <div class="sec-head">
+      <div class="sec-num">1</div>
+      <div>
+        <h2>Where things stand</h2>
+        <p>What the published record shows today. Each point is a line or two — no more is in print.</p>
+      </div>
+    </div>
+    <div class="card">
+      <ul class="fact-list">
+        <li>
+          <span class="fact-dot" aria-hidden="true"></span>
+          <div>
+            <h3>The brigade and Bellbrook 7</h3>
+            <p>The brigade is at Bellbrook with a Category 7 appliance, “Bellbrook 7”. Its own post of 28 February 2026 records a training day covering hose deployment, village firefighting techniques, hydrant use for water extraction, fire ground safety, radio operations and water supply knowledge.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fact-dot" aria-hidden="true"></span>
+          <div>
+            <h3>Hydrants: nothing in print</h3>
+            <p>No published source states how many hydrants Bellbrook has, where they are, what condition they are in, or any flow or pressure figure for them.</p>
+            <div class="plain-note">
+              <strong>Clause 148, in plain words</strong>
+              Council holds a map of its water supply works. If you own or occupy land affected by those works, you may go to Council's office in office hours and look at that map. That is what clause 148 of the Local Government (General) Regulation 2021 provides.
+            </div>
+          </div>
+        </li>
+        <li>
+          <span class="fact-dot" aria-hidden="true"></span>
+          <div>
+            <h3>One reservoir, 2.5 km of mains</h3>
+            <p>The town water supply is one reservoir and 2.5 kilometres of mains. No published document states the reservoir's volume — how much water it holds.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fact-dot" aria-hidden="true"></span>
+          <div>
+            <h3>The Community Fire Unit: last word was 2015</h3>
+            <p>A Community Fire Unit was installed at Bellbrook in 2013 — pump, stand pipes and hoses. Nothing published since May 2015 states whether it still exists or whether it works.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fact-dot" aria-hidden="true"></span>
+          <div>
+            <h3>No Community Protection Plan, no safer place</h3>
+            <p>Five district villages — Arakoon, Crescent Head, Hat Head, South West Rocks and Valla Beach — have a Community Protection Plan. Bellbrook does not. Bellbrook also has no designated Neighbourhood Safer Place: the district risk plan states in terms there is none in the locality.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fact-dot" aria-hidden="true"></span>
+          <div>
+            <h3>Two treatments on paper, one still in future tense</h3>
+            <p>The district Bush Fire Risk Management Plan gives Bellbrook two treatments: Community Preparedness and a Pre-Incident Plan. The pre-incident plan is written in future tense, and no published copy of it exists.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fact-dot" aria-hidden="true"></span>
+          <div>
+            <h3>November 2019: eight days cut off</h3>
+            <p>In November 2019 fire surrounded the town. Power and phone service were cut for eight days. That is on the Coronial Inquiry record — and it is the reason a written communications plan matters here.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="paperwork">
+    <div class="sec-head">
+      <div class="sec-num">2</div>
+      <div>
+        <h2>The paperwork a brigade runs on</h2>
+        <p>Seven written records. Together they are the brigade on paper — everything a new member, or a new captain, needs without having to ask who remembers.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="paper-grid">
+        <div class="paper-item">
+          <div class="paper-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4.2 6 7.6 6 11a6 6 0 1 1-12 0c0-3.4 3-6.8 6-11z"/></svg></div>
+          <h3>1 · Water points list</h3>
+          <p>The core list. One entry for every water point in and around the village:</p>
+          <ul>
+            <li>every hydrant — its location and the date and result of its last flow test</li>
+            <li>every static water supply</li>
+            <li>every drafting site on the river, with access notes — track condition, turning room, seasonal limits</li>
+          </ul>
+        </div>
+        <div class="paper-item">
+          <div class="paper-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h10"/><path d="M19 16l2 2-4 4-2-2z"/></svg></div>
+          <h3>2 · Village pre-incident plan</h3>
+          <p>Finished — not in future tense — and held at the station. The plan for a fire in the village itself: water, access, exposures, and what happens first.</p>
+        </div>
+        <div class="paper-item">
+          <div class="paper-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5M9 11l2 2 4-4"/></svg></div>
+          <h3>3 · Appliance &amp; equipment check sheets</h3>
+          <p>For Bellbrook 7 and the station equipment. Checked, signed and dated — every time, by the person who did the check.</p>
+        </div>
+        <div class="paper-item">
+          <div class="paper-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5"/></svg></div>
+          <h3>4 · Training records</h3>
+          <p>Who trained, in what, and when — starting with the skills the brigade already practises, like the 28 February 2026 training day: hose work, hydrant use, radio operations and water supply.</p>
+        </div>
+        <div class="paper-item">
+          <div class="paper-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg></div>
+          <h3>5 · Community Fire Unit status</h3>
+          <p>Established and written down either way: the unit is there and working, or it is not. One dated statement replaces eleven years of silence since May 2015.</p>
+        </div>
+        <div class="paper-item">
+          <div class="paper-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a8 8 0 0 1 16 0M6.5 13.5a5 5 0 0 1 11 0"/><circle cx="12" cy="17" r="1.6" fill="currentColor" stroke="none"/></svg></div>
+          <h3>6 · Communications plan — power and phones down</h3>
+          <p>Written for the November 2019 case: eight days with no power and no phones. It names who holds the satellite phone or radio relay, how messages get in and out, and who checks on whom, street by street.</p>
+        </div>
+        <div class="paper-item wide">
+          <div class="paper-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h5M10 16h5"/></svg></div>
+          <h3>7 · Two copies of everything</h3>
+          <p>No record lives in one place only. Every document above is held twice:</p>
+          <div class="copies">
+            <div class="copy-chip"><b>Station copy</b><span>At the station, where the crew can reach it on the day.</span></div>
+            <div class="copy-chip"><b>Off-site copy</b><span>Held away from the station, so one fire cannot take the original and the copy together.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="phases">
+    <div class="sec-head">
+      <div class="sec-num">3</div>
+      <div>
+        <h2>Three phases</h2>
+        <p>In order. Write down what exists first, then fill the gaps, then keep the whole set current.</p>
+      </div>
+    </div>
+    <div class="phases">
+      <article class="phase">
+        <div class="phase-label"><span class="p-no">Phase 1</span><span class="p-name">Write down what exists</span><span class="p-when">Start with what is already here.</span></div>
+        <ul>
+          <li><p><b>Walk the village and list the water points.</b> <span>Every hydrant, static supply and river drafting site — location noted on the spot, access notes written while you are standing there.</span></p></li>
+          <li><p><b>Inspect Council's water map.</b> <span>Use the clause 148 right: attend Council's office in office hours as an owner or occupier of affected land, and check the brigade's list against the map of water supply works.</span></p></li>
+          <li><p><b>Ask the district office for the pre-incident plan's state.</b> <span>Does it exist in finished form? If it does, get a copy for the station. If it does not, record that answer and its date.</span></p></li>
+        </ul>
+      </article>
+      <article class="phase">
+        <div class="phase-label"><span class="p-no">Phase 2</span><span class="p-name">Fill the gaps</span><span class="p-when">The things Bellbrook does not have, chased until each one is settled.</span></div>
+        <ul>
+          <li><p><b>Community Protection Plan for Bellbrook, requested through the district.</b> <span>The five neighbouring villages have one. Bellbrook's request goes in writing and stays on the list until it is answered.</span></p></li>
+          <li><p><b>The Community Fire Unit's status resolved.</b> <span>Found and tested, or confirmed gone — and written down either way, with a date.</span></p></li>
+          <li><p><b>Drafting sites agreed and marked.</b> <span>Each river drafting site agreed with the landholder where needed, and marked so any crew — including a visiting crew — can find it at night.</span></p></li>
+        </ul>
+      </article>
+      <article class="phase">
+        <div class="phase-label"><span class="p-no">Phase 3</span><span class="p-name">Keep it current</span><span class="p-when">The habit that stops the paperwork going stale again.</span></div>
+        <ul>
+          <li><p><b>Annual water points check, every year before the fire season.</b> <span>Every hydrant and drafting site on the list is visited, and the list is re-dated.</span></p></li>
+          <li><p><b>Plan reviewed after every incident, and every year regardless.</b> <span>What the incident showed goes into the pre-incident plan while it is still fresh.</span></p></li>
+          <li><p><b>Records updated the week they change.</b> <span>New equipment, a moved hydrant, a changed phone holder — written in that week, not next season.</span></p></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="who">
+    <div class="sec-head">
+      <div class="sec-num">4</div>
+      <div>
+        <h2>Who does what</h2>
+        <p>Four parties, one ask each. Nothing in this plan needs anyone else to start it.</p>
+      </div>
+    </div>
+    <div class="card">
+      <table class="who">
+        <tr>
+          <td>Brigade captain<span class="role-sub">Owns the plan</span></td>
+          <td>Holds the plan, sets the dates for each phase, and signs off each record as it is completed — station copy and off-site copy kept together.</td>
+        </tr>
+        <tr>
+          <td>Brigade members<span class="role-sub">Do the ground work</span></td>
+          <td>Walk the village, list and test the water points, run the appliance and equipment checks, and keep their own training records up to date.</td>
+        </tr>
+        <tr>
+          <td>District office<span class="role-sub">States and processes</span></td>
+          <td>States where the village pre-incident plan stands, takes the request for a Community Protection Plan for Bellbrook, and advises on the Community Fire Unit's status.</td>
+        </tr>
+        <tr>
+          <td>Council<span class="role-sub">Holds the water map</span></td>
+          <td>Makes its map of water supply works available for inspection at its office during office hours, as clause 148 provides for owners and occupiers of affected land.</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="working">
+    <div class="sec-head">
+      <div class="sec-num">5</div>
+      <div>
+        <h2>How you know it's working</h2>
+        <p>No judgement calls — just counts and dates, read straight off the paperwork. If the numbers and dates are there, the plan is working.</p>
+      </div>
+    </div>
+    <div class="card">
+      <ul class="measures">
+        <li>
+          <span class="check" aria-hidden="true"></span>
+          <div><h3>Hydrants listed and tested</h3><p>Count of hydrants on the water points list, and the date of the most recent flow test against each one.</p></div>
+          <div class="target">Count + date<small>per hydrant</small></div>
+        </li>
+        <li>
+          <span class="check" aria-hidden="true"></span>
+          <div><h3>Water points mapped</h3><p>Count of water points — hydrants, static supplies and drafting sites — with a location and access notes recorded.</p></div>
+          <div class="target">Count<small>fully noted</small></div>
+        </li>
+        <li>
+          <span class="check" aria-hidden="true"></span>
+          <div><h3>Pre-incident plan dated and reviewed</h3><p>The date on the plan held at the station, and the date of its last review — after an incident, or at the annual review.</p></div>
+          <div class="target">2 dates<small>held at station</small></div>
+        </li>
+        <li>
+          <span class="check" aria-hidden="true"></span>
+          <div><h3>Community Fire Unit status on paper</h3><p>One dated statement: working, or not. Either answer counts — what matters is that it is written.</p></div>
+          <div class="target">1 statement<small>dated</small></div>
+        </li>
+        <li>
+          <span class="check" aria-hidden="true"></span>
+          <div><h3>Checks signed</h3><p>Appliance and equipment check sheets signed and dated, with no gaps in the run.</p></div>
+          <div class="target">Signed<small>every check</small></div>
+        </li>
+        <li>
+          <span class="check" aria-hidden="true"></span>
+          <div><h3>Two copies, both current</h3><p>Station copy and off-site copy carry the same dates. If they differ, the plan is behind.</p></div>
+          <div class="target">2 copies<small>same dates</small></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="closing">
+    <h2>The test</h2>
+    <p>Hand the folder to a captain who has never been to Bellbrook. If they can find the water, run the checks, and work the plan for a fire in the village — without ringing anyone to ask who remembers — the brigade is into the future. Until then, it runs on memory, and memory retires, moves away, and is not always home when the pager goes.</p>
+  </div>
+
+</main>
+
+<!-- ================= Volunteers' Booklet ================= -->
+<div class="wrap">
+  <div class="booklet" id="booklet">
+    <div class="booklet-cover">
+      <span class="bk-badge"><i></i>For brigade volunteers</span>
+      <h2>Bellbrook Brigade — <em>Volunteers' Booklet</em></h2>
+      <p>The volunteers' booklet will be produced when the brigade's data is complete. It will be generated from that data — finished, with nothing handwritten into it.</p>
+      <p>There is no booklet to fill in. When the data behind each item below exists, the booklet will be produced carrying that item in full.</p>
+      <div class="bk-by">By <b>The Architect of Mayhem</b></div>
+    </div>
+
+    <section class="bk-sec" id="bk-carries">
+      <div class="bk-sec-head"><div class="bk-num">§</div><h3>What the booklet will carry</h3></div>
+      <p>Each item below is named as something the booklet will carry once the data behind it exists. Until then, the booklet is not produced.</p>
+      <ul class="bk-carries">
+        <li>
+          <span class="bk-dot" aria-hidden="true"></span>
+          <div>
+            <h4>The brigade's water points</h4>
+            <p>Every hydrant, with its location and its flow test results; the static water supplies; and the river drafting sites — carried once the water points list behind them exists.</p>
+          </div>
+        </li>
+        <li>
+          <span class="bk-dot" aria-hidden="true"></span>
+          <div>
+            <h4>The truck's water capacity</h4>
+            <p>The water capacity of Bellbrook 7 — carried once that figure is on record.</p>
+          </div>
+        </li>
+        <li>
+          <span class="bk-dot" aria-hidden="true"></span>
+          <div>
+            <h4>The check sheets</h4>
+            <p>The appliance and equipment check sheets for Bellbrook 7 and the station equipment — carried once those check sheets exist.</p>
+          </div>
+        </li>
+        <li>
+          <span class="bk-dot" aria-hidden="true"></span>
+          <div>
+            <h4>The communications plan for losing power and phones</h4>
+            <p>The written plan for working when power and phone service are lost — carried once that plan exists.</p>
+          </div>
+        </li>
+        <li>
+          <span class="bk-dot" aria-hidden="true"></span>
+          <div>
+            <h4>The Community Fire Unit's status</h4>
+            <p>The Community Fire Unit's status, stated either way — carried once that status is established and written down.</p>
+          </div>
+        </li>
+        <li>
+          <span class="bk-dot" aria-hidden="true"></span>
+          <div>
+            <h4>The key contacts</h4>
+            <p>The brigade's key contacts — carried once the contact list behind them exists.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span><b>The Architect of Mayhem</b></span>
+    <span>Bellbrook Rural Fire Brigade — a practical plan, from the published record.</span>
+  </div>
+</footer>
+
+</body>
+</html>
